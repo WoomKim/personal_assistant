@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:42:57.658838+09:00",
+  "briefing": "오늘 8건이 수집되었습니다. 가장 주목할 항목은 「pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts」입니다.",
+  "stats": {
+    "collected": 8,
+    "summarized": 8,
+    "picked": 8,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "ed56aac972a34714",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 13:38:11 +0530"
+    },
+    {
+      "id": "259243c742ec04c6",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.\nCollege Board is a nonprofit organization that provides ",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 12:45:59 -0500"
+    },
+    {
+      "id": "2607e0272e790e8e",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.\nAccording to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally s",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 10:32:49 -0500"
+    },
+    {
+      "id": "8b6b82f76dc9d661",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "Code-driven AI illustrations are more useful than images from dedicated image models\n28th November 2026\nAn interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these te",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-11-28T17:45:40+00:00"
+    },
+    {
+      "id": "03ae51522c063f07",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "28th November 2026\nI don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\nHere are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose.\nRecent articles\n- Code-dr",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-11-28T06:28:23+00:00"
+    },
+    {
+      "id": "82207b12919d663e",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.\n“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other ",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000"
+    },
+    {
+      "id": "5abb7c7837008dae",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.\nAccording to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by “by unlawfully pressuring vendo",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 17:46:47 +0000"
+    },
+    {
+      "id": "765ab0a36bed52be",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Sakana AI, a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies.\nSakana AI’s co-founder and CEO, Dav",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "8b6b82f76dc9d661",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "Code-driven AI illustrations are more useful than images from dedicated image models\n28th November 2026\nAn interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these te",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-11-28T17:45:40+00:00"
+    },
+    {
+      "id": "03ae51522c063f07",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "28th November 2026\nI don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\nHere are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose.\nRecent articles\n- Code-dr",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-11-28T06:28:23+00:00"
+    },
+    {
+      "id": "ed56aac972a34714",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 13:38:11 +0530"
+    },
+    {
+      "id": "259243c742ec04c6",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.\nCollege Board is a nonprofit organization that provides ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 12:45:59 -0500"
+    },
+    {
+      "id": "2607e0272e790e8e",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.\nAccording to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally s",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 10:32:49 -0500"
+    },
+    {
+      "id": "82207b12919d663e",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.\n“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000"
+    },
+    {
+      "id": "5abb7c7837008dae",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.\nAccording to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by “by unlawfully pressuring vendo",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 17:46:47 +0000"
+    },
+    {
+      "id": "765ab0a36bed52be",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Sakana AI, a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies.\nSakana AI’s co-founder and CEO, Dav",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+    }
+  ]
+}
