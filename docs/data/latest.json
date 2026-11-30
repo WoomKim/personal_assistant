@@ -1,199 +1,210 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T11:42:57.658838+09:00",
-  "briefing": "오늘 8건이 수집되었습니다. 가장 주목할 항목은 「pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts」입니다.",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:00:10.100601+09:00",
+  "briefing": "오늘 8건이 수집되었습니다. 가장 주목할 항목은 「New Balance Japan suffers breach exposing 3.7 million customer records」입니다.",
   "stats": {
-    "collected": 8,
-    "summarized": 8,
+    "collected": 9,
+    "summarized": 9,
     "picked": 8,
     "llm": "live"
   },
   "items": [
     {
-      "id": "ed56aac972a34714",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
-      "why": "",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sat, 28 Nov 2026 13:38:11 +0530"
-    },
-    {
-      "id": "259243c742ec04c6",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "id": "00939d404edad11c",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.\nCollege Board is a nonprofit organization that provides ",
+      "summary": "New Balance Japan suffered a third-party data breach that exposed 3.74 million customer records from its online store.\nThe company said the compromise came from a breach at KARTE, a customer analytics and marketing platform from Japanese software company PLAID, used by New Balance Japan.\nNew Balance",
       "why": "",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 12:45:59 -0500"
+      "published": "Sun, 29 Nov 2026 10:16:42 -0500"
     },
     {
-      "id": "2607e0272e790e8e",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "id": "efd756497fadcc75",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.\nAccording to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally s",
+      "summary": "An employee can have a strong password and multifactor authentication enabled and still lose control of an account. If malware steals a valid, reusable session cookie, an attacker may be able to access an already authenticated session. A password reset can also leave other credentials untouched, inc",
       "why": "",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 10:32:49 -0500"
+      "published": "Sun, 29 Nov 2026 09:20:29 -0500"
     },
     {
-      "id": "8b6b82f76dc9d661",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "id": "8ca8ad8d11133602",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Hackers infiltrated the Air Force’s cloud computing system in early 2026, but the breach was a minor nuisance and did not impact any mission critical or classified systems, according to a person familiar with the incident who was not authorized to discuss it publicly and spoke on condition of anonym",
+      "why": "",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Sun, 29 Nov 2026 08:30:58 +0000"
+    },
+    {
+      "id": "c14e84e29b082da2",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "Code-driven AI illustrations are more useful than images from dedicated image models\n28th November 2026\nAn interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these te",
+      "summary": "29th November 2026 - Link Blog\nLenny's Podcast: Coding is solved—now what do we do? - Simon Willison. I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software ",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-11-28T17:45:40+00:00"
+      "published": "2026-11-29T23:58:09+00:00"
     },
     {
-      "id": "03ae51522c063f07",
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "id": "ce156a41a2a42c06",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "28th November 2026\nI don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\nHere are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose.\nRecent articles\n- Code-dr",
+      "summary": "29th November 2026\nA pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\nRecent articles\n- Code-driven AI illustrat",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-11-28T06:28:23+00:00"
+      "published": "2026-11-29T22:28:22+00:00"
     },
     {
-      "id": "82207b12919d663e",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "id": "60df473c175f5612",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "28th November 2026\nAfter some extensive prototyping, I added three new chart types to Datasette Charts:\n- Calendar heatmaps, where density of dates over a year is represented as a heatmap calendar.\n- Box plots, capturing the variance of a numeric value by representing the quartiles, median, minimum ",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-11-28T02:50:55+00:00"
+    },
+    {
+      "id": "cc89761acfdce885",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.\n“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other ",
+      "summary": "As people turn to wearable devices like smart glasses and smart rings to monitor their health and better understand their bodies, two startups explored the next frontier of wearable health technology during a panel discussion with me at Dubai Future Week. They suggested that in the future, the human",
       "why": "",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 20:45:00 +0000"
+      "published": "Sun, 29 Nov 2026 21:54:57 +0000"
     },
     {
-      "id": "5abb7c7837008dae",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "id": "bffeba8e8f5bd0a8",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.\nAccording to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by “by unlawfully pressuring vendo",
+      "summary": "A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback.\nThat’s one of many startling details found in an eye-opening New York Times profile of a man who the story only ",
       "why": "",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 17:46:47 +0000"
-    },
-    {
-      "id": "765ab0a36bed52be",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Sakana AI, a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies.\nSakana AI’s co-founder and CEO, Dav",
-      "why": "",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+      "published": "Sun, 29 Nov 2026 21:29:31 +0000"
     }
   ],
   "all_items": [
     {
-      "id": "8b6b82f76dc9d661",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "id": "c14e84e29b082da2",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "Code-driven AI illustrations are more useful than images from dedicated image models\n28th November 2026\nAn interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these te",
+      "summary": "29th November 2026 - Link Blog\nLenny's Podcast: Coding is solved—now what do we do? - Simon Willison. I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software ",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-11-28T17:45:40+00:00"
+      "published": "2026-11-29T23:58:09+00:00"
     },
     {
-      "id": "03ae51522c063f07",
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "id": "ce156a41a2a42c06",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "28th November 2026\nI don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\nHere are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose.\nRecent articles\n- Code-dr",
+      "summary": "29th November 2026\nA pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\nRecent articles\n- Code-driven AI illustrat",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-11-28T06:28:23+00:00"
+      "published": "2026-11-29T22:28:22+00:00"
     },
     {
-      "id": "ed56aac972a34714",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
-      "importance": 2.4,
+      "id": "60df473c175f5612",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "28th November 2026\nAfter some extensive prototyping, I added three new chart types to Datasette Charts:\n- Calendar heatmaps, where density of dates over a year is represented as a heatmap calendar.\n- Box plots, capturing the variance of a numeric value by representing the quartiles, median, minimum ",
+      "importance": 2.6,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 13:38:11 +0530"
+      "published": "2026-11-28T02:50:55+00:00"
     },
     {
-      "id": "259243c742ec04c6",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "id": "00939d404edad11c",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.\nCollege Board is a nonprofit organization that provides ",
+      "summary": "New Balance Japan suffered a third-party data breach that exposed 3.74 million customer records from its online store.\nThe company said the compromise came from a breach at KARTE, a customer analytics and marketing platform from Japanese software company PLAID, used by New Balance Japan.\nNew Balance",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 12:45:59 -0500"
+      "published": "Sun, 29 Nov 2026 10:16:42 -0500"
     },
     {
-      "id": "2607e0272e790e8e",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "id": "efd756497fadcc75",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.\nAccording to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally s",
+      "summary": "An employee can have a strong password and multifactor authentication enabled and still lose control of an account. If malware steals a valid, reusable session cookie, an attacker may be able to access an already authenticated session. A password reset can also leave other credentials untouched, inc",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 10:32:49 -0500"
+      "published": "Sun, 29 Nov 2026 09:20:29 -0500"
     },
     {
-      "id": "82207b12919d663e",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "id": "cc89761acfdce885",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.\n“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other ",
+      "summary": "As people turn to wearable devices like smart glasses and smart rings to monitor their health and better understand their bodies, two startups explored the next frontier of wearable health technology during a panel discussion with me at Dubai Future Week. They suggested that in the future, the human",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 20:45:00 +0000"
+      "published": "Sun, 29 Nov 2026 21:54:57 +0000"
     },
     {
-      "id": "5abb7c7837008dae",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "id": "bffeba8e8f5bd0a8",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.\nAccording to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by “by unlawfully pressuring vendo",
+      "summary": "A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback.\nThat’s one of many startling details found in an eye-opening New York Times profile of a man who the story only ",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 17:46:47 +0000"
+      "published": "Sun, 29 Nov 2026 21:29:31 +0000"
     },
     {
-      "id": "765ab0a36bed52be",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "id": "ab5e1d380a43a759",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Sakana AI, a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies.\nSakana AI’s co-founder and CEO, Dav",
+      "summary": "Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market, is shutting down by the end of December, the company has informed its users.\nIn a notice emailed to its users, Rocket said it would shut down on December 31 and urged them to dow",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000"
+    },
+    {
+      "id": "8ca8ad8d11133602",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Hackers infiltrated the Air Force’s cloud computing system in early 2026, but the breach was a minor nuisance and did not impact any mission critical or classified systems, according to a person familiar with the incident who was not authorized to discuss it publicly and spoke on condition of anonym",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Sun, 29 Nov 2026 08:30:58 +0000"
     }
   ]
 }
