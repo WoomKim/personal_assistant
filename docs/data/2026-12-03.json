@@ -1,0 +1,609 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:05:41.548297+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction」입니다.",
+  "stats": {
+    "collected": 40,
+    "summarized": 40,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "a3ec891cb2cd13a0",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\nThey sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prote",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Wed, 02 Dec 2026 21:00:43 +0530"
+    },
+    {
+      "id": "4eefd27f1967b1e2",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\nThe vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4she",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Wed, 02 Dec 2026 19:00:23 +0530"
+    },
+    {
+      "id": "c91957f1152d9adb",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine o",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 01 Dec 2026 22:01:45 +0530"
+    },
+    {
+      "id": "b685aab28bc33f94",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers’ API keys to an attacker distributing malicious updates to third-party agent kits.\nThe flaw stems from how Docker Sandboxes reuses credential approvals and the lack of critical ch",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 01 Dec 2026 16:59:05 -0500"
+    },
+    {
+      "id": "22432daf09911222",
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Defense Critical Infrastructure Community Coordination Guide\nMilitary installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local governme",
+      "why": "",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Wed, 02 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "1892b127ca8ef8d1",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You\nMost existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that neve",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 02 Dec 2026 15:06:47 GMT"
+    },
+    {
+      "id": "9481c9bad7bc5229",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA\nTL;DR: How much can we improve an AI agent without changing its model? We tested CUGA, our open-source agent, on the VAKRA benchmark using GPT-OSS-120B. Instead of changing the model, we improved the agent harness: how it selects tool",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 01 Dec 2026 15:50:26 GMT"
+    },
+    {
+      "id": "073df83ef7825057",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent, which first launched in September in response to other popular AI assistants such as Instinct, Meta’s Muse, and Fo.\nUsers in the European Economic Area (EEA), the UK, and Switzerland will also be able to us",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 02 Dec 2026 14:35:00 +0000"
+    },
+    {
+      "id": "a599c67566d2e729",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Sponsored\nSecuring the enterprise with AI detection and response\nOrganizations need a new approach to runtime visibility, control, and accountability as AI agents turn ordinary requests into chains of high-stakes actions.\nIn association withCrowdStrike\nA sales manager asks an AI agent to prepare a c",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 01 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "id": "950eee3f42c89b6c",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "1st December 2026 - Link Blog\nLarge CSV imports in Datasette (Datasette Advent Day 1). My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day u",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-01T23:59:01+00:00"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "a3ec891cb2cd13a0",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\nThey sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prote",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Wed, 02 Dec 2026 21:00:43 +0530"
+    },
+    {
+      "id": "4eefd27f1967b1e2",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\nThe vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4she",
+      "importance": 3.4,
+      "matched": [
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Wed, 02 Dec 2026 19:00:23 +0530"
+    },
+    {
+      "id": "c91957f1152d9adb",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine o",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 01 Dec 2026 22:01:45 +0530"
+    },
+    {
+      "id": "b685aab28bc33f94",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers’ API keys to an attacker distributing malicious updates to third-party agent kits.\nThe flaw stems from how Docker Sandboxes reuses credential approvals and the lack of critical ch",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 01 Dec 2026 16:59:05 -0500"
+    },
+    {
+      "id": "1892b127ca8ef8d1",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You\nMost existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that neve",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 02 Dec 2026 15:06:47 GMT"
+    },
+    {
+      "id": "9481c9bad7bc5229",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA\nTL;DR: How much can we improve an AI agent without changing its model? We tested CUGA, our open-source agent, on the VAKRA benchmark using GPT-OSS-120B. Instead of changing the model, we improved the agent harness: how it selects tool",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 01 Dec 2026 15:50:26 GMT"
+    },
+    {
+      "id": "073df83ef7825057",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent, which first launched in September in response to other popular AI assistants such as Instinct, Meta’s Muse, and Fo.\nUsers in the European Economic Area (EEA), the UK, and Switzerland will also be able to us",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 02 Dec 2026 14:35:00 +0000"
+    },
+    {
+      "id": "a599c67566d2e729",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Sponsored\nSecuring the enterprise with AI detection and response\nOrganizations need a new approach to runtime visibility, control, and accountability as AI agents turn ordinary requests into chains of high-stakes actions.\nIn association withCrowdStrike\nA sales manager asks an AI agent to prepare a c",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 01 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "id": "22432daf09911222",
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Defense Critical Infrastructure Community Coordination Guide\nMilitary installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local governme",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Wed, 02 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "9620fa574c60c8bb",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Nextgen Healthcare Mirth Connect\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack.\nThe following versions of Nextgen Healthcare Mirth Connect a",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 01 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "a46c3832b06021f2",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "OFFIS DCMTK (DICOM Toolkit)\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product.\nThe following versions of OFFIS DCMTK (DICOM Toolkit) are affected:\n- Toolkit >=3.5.4|<=3.7.0 (",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 01 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "9cd64834af79fb4e",
+      "title": "WAGO OS Linux",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "The Web-Based Management (WBM) authorization model does not properly enforce permissions for all PROFIBUS configuration operations. A low-privileged remote attacker can abuse an exposed configuration function to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. Thi",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 01 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "90ac76e5f96e3e84",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "category": "security",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile",
+      "importance": 2.8,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 15:17:48 +0000"
+    },
+    {
+      "id": "950eee3f42c89b6c",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "1st December 2026 - Link Blog\nLarge CSV imports in Datasette (Datasette Advent Day 1). My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day u",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-01T23:59:01+00:00"
+    },
+    {
+      "id": "6b603d60703f95d7",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "1st December 2026\nThe big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas.\nAlso in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the ne",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-01T23:08:10+00:00"
+    },
+    {
+      "id": "65d50cc0e29f8cad",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "1st December 2026 - Link Blog\nty 1.0 (via) Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".\nty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-01T21:53:09+00:00"
+    },
+    {
+      "id": "a72faa6ecb7af703",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "1st December 2026 - Link Blog\nAT Protocol: The Spaces Public Beta is Now Live. Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new w",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-01T20:48:54+00:00"
+    },
+    {
+      "id": "84c55c0383d437a7",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "1st December 2026\nGrok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX\n— Josh Dunsterville, responding to Cursor is now Grok Bu",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-01T16:10:18+00:00"
+    },
+    {
+      "id": "be3ee2adc242329a",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.\nThe vulnerabilities are listed",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 20:27:04 +0530"
+    },
+    {
+      "id": "8448104dc2b835a4",
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thin",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 17:00:00 +0530"
+    },
+    {
+      "id": "dcf404bafbf05c03",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. tow",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 14:56:17 +0530"
+    },
+    {
+      "id": "3a51881186ac34b4",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\"The techniques were largely familiar, but the operation placed PHP shell",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 11:52:12 +0530"
+    },
+    {
+      "id": "72366b3fa03c2c2b",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\"A vulnerability in older versions of iOS allows malware to compromise y",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 01 Dec 2026 22:20:26 +0530"
+    },
+    {
+      "id": "eec77e5451bcd184",
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack.\nThe notification follows the company's initial disclosure on November 27, when pCloud confirmed email addresses of a small number of users were exposed in a cyberattack.\np",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 11:06:23 -0500"
+    },
+    {
+      "id": "40686c8f4e181a15",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices.\nThis process will take place over the coming weeks and will also affect new accounts, which will need to also use an updated, secure version of iOS.\nThe warning comes after",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 08:05:42 -0500"
+    },
+    {
+      "id": "f7c4262e9548cfbd",
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws.\nNetworking COP is built for organizations that cannot or choose not to use public cloud ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 06:31:04 -0500"
+    },
+    {
+      "id": "526667292128aaca",
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists.\nIn a public service announcement on Monday, the law enforcement agency said the main goal of this investment fraud scheme is to steal victims' cryptocurrency.\nThe ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 05:16:28 -0500"
+    },
+    {
+      "id": "5876b16a3c95e13c",
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks.\nThe main updates include new Advanced Protection security options, better scam detection in phone calls and messages, stronger defenses against ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 03:54:02 -0500"
+    },
+    {
+      "id": "55646f42a8eb4530",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November.\nIn a new report, researchers at Palo Alto Networks Unit 42 detailed four malicious apps that had hundreds of downloads before being re",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 01 Dec 2026 15:35:25 -0500"
+    },
+    {
+      "id": "4939d779215ebe12",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools.\nThe incident, described as a \"deliberate and malicious attack,\" was detected on November 26, and the ministerial department responded by taking public-",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 01 Dec 2026 14:59:41 -0500"
+    },
+    {
+      "id": "622a06fa28d80911",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning\n📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo\nToday, we’re introducing MolmoWeb 2, a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 15:59:23 GMT"
+    },
+    {
+      "id": "63473067b9999551",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "AI has made writing code easier than ever. The trickier bit has been how to determine whether that code is any good, and whether it works within a sprawling, complex codebase. That tension over the practical problems of AI-driven software development was a recurring theme this week at the AI Dev con",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 17:02:00 +0000"
+    },
+    {
+      "id": "28c6317fa2443555",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Nvidia CEO Jensen Huang testified for nearly 12 hours behind closed doors before House lawmakers on Tuesday, facing questions about his relationship with alleged Chinese spy Alice Huang, AI chip diversion to China, and his recent reinstatement as CEO.\nNvidia General Counsel Tim Teter is scheduled fo",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 16:55:23 +0000"
+    },
+    {
+      "id": "757639fcc2116ba2",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Instagram announced on Wednesday that it’s making changes to help designate content that seems real but was made with AI. The platform is also going to limit the reach of realistic AI-generated content that isn’t properly disclosed.\nAI-generated content that could be mistaken for an authentic photo ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "id": "b8d920698c57f338",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Amazon Web Services and its close partner Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers will be able to run Claude in their own data centers for the first time. The new on-premises offering will be available through AWS’s AI Factories service and its AI manage",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "id": "a05883d786b6e98b",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Jio Platforms, a subsidiary of Indian billionaire Mukesh Ambani’s Reliance Industries, is teaming up with Accenture to set up a $480 million joint venture that will develop AI products for automating operations at enterprises in the U.S. and Europe.\nAccenture and Jio said they would each commit $240",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 13:01:50 +0000"
+    },
+    {
+      "id": "e053feff5b2085ee",
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, is launching a fully driverless robotaxi service on Wednesday in Las Vegas through Uber.\nThe launch is more than just a commercial milestone for Motional. It’s the payoff from an existential decision made more than two y",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "id": "e16714a289787132",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As Silicon Valley races to build more capable AI agents, the internet itself needs to adapt to let them complete tasks on users’ behalf. Ora, a San Francisco-based startup, has emerged from stealth with $75 million in funding from marquee investors including Sequoia Capital, Index Ventures, and Bess",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 02 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "id": "a3190c09669c7c83",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Sponsored\nBuilding the next cognitive network\nAs advanced, probabilistic workloads arrive alongside classical silicon, networks must be fundamentally reimagined to become an active part of a cognitive ecosystem and also support quantum and physics-based compute.\nIn partnership withOutshift by Cisco\n",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 01 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "id": "9a96ec1d45358487",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Sponsored\nRaising the stakes for enterprise networks with AI modernization\nUnderstanding how NaaS architectures offer a flexible solution to enterprise network modernization efforts.\nIn partnership withTata Communications\nEnterprise networks are under severe strain. As companies rush to deploy artif",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000"
+    }
+  ]
+}
