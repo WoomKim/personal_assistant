@@ -1,621 +1,441 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:15:20.533391+09:00",
-  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds One Known Exploited Vulnerability to Catalog」입니다.",
+  "generated_at": "2026-12-04T19:51:47.436715+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs」입니다.",
   "stats": {
-    "collected": 40,
-    "summarized": 40,
+    "collected": 25,
+    "summarized": 25,
     "picked": 10,
     "llm": "live"
   },
   "items": [
     {
-      "id": "2d0677088b68e20a",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds One Known Exploited Vulnerability to Catalog\nCISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability\nThis type of vulnerability is a frequent a",
-      "why": "",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Thu, 03 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "e1d559ef09a52fd4",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "id": "f826bc33c8c8176e",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\nAs part of the National Cyber Action Plan due to be annou",
       "why": "",
       "importance": 3.4,
       "matched": [
-        "agent"
+        "ransomware"
       ],
-      "published": "Thu, 03 Dec 2026 22:34:49 +0530"
+      "published": "Fri, 04 Dec 2026 12:38:57 +0530"
     },
     {
-      "id": "7314e865e7f2cbe8",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "id": "bfc8b50758ad7c26",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher D",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user ",
       "why": "",
       "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Thu, 03 Dec 2026 15:03:45 +0530"
+      "published": "Thu, 03 Dec 2026 23:53:43 +0530"
     },
     {
-      "id": "b504084c2aeb5af3",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.\n\"In attem",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "agent"
-      ],
-      "published": "Thu, 03 Dec 2026 14:26:46 +0530"
-    },
-    {
-      "id": "13f39e10910aca65",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "id": "924e41f241bd22b9",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.\nThe vulnerability, tracked as CVE-2026-139281, has a CVSS severity score of 9.1 and affects the Linux kernel's Netfilter connection tracking (connt",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.\nThe Acronis Backup plugin connects cPanel, WHM, and Plesk web-hosting control panels to Acronis Cyber Protect Cloud for easy disaster recovery of websites, database",
       "why": "",
       "importance": 3.4,
       "matched": [
-        "CVE-2026"
+        "actively exploited"
       ],
-      "published": "Thu, 03 Dec 2026 14:21:39 -0500"
+      "published": "Fri, 04 Dec 2026 02:37:14 -0500"
     },
     {
-      "id": "c794660dc50f3523",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "category": "ai",
-      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model\n📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo | ✨ Explainer\nWe're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D gr",
+      "id": "6e430d660a7a7bd7",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "The UK government on Thursday outlined plans to ban public sector and critical infrastructure organizations from paying ransomware groups, describing the move as a world first.\nThe legislation aims to make essential services such as hospitals, schools, power companies, railway operators, and local a",
       "why": "",
-      "importance": 3.4,
+      "importance": 3.0,
       "matched": [
-        "open weights"
+        "ransomware"
       ],
-      "published": "Thu, 03 Dec 2026 15:55:32 GMT"
+      "published": "Fri, 04 Dec 2026 10:42:06 +0000"
     },
     {
-      "id": "d477ee79a8a9d96e",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "source": "Hugging Face Blog",
-      "category": "ai",
-      "summary": "Voice Code Bench joins the Open ASR Leaderboard\nWhat happens when a voice agent gets your email or member ID wrong?\nWord Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal. For critical entities like email addresses, commands, account iden",
+      "id": "3aae7f73c26836d7",
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "F5 has struck a deal to acquire Zenity, an AI agent security company with operations in Tel Aviv and New York, for roughly $700 million.\nZenity’s platform learns what each agent is supposed to do and enforces limits on its actions in SaaS, endpoint, and cloud environments. Once the deal is completed",
       "why": "",
-      "importance": 3.4,
+      "importance": 3.0,
       "matched": [
         "agent"
       ],
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+      "published": "Fri, 04 Dec 2026 08:54:17 +0000"
     },
     {
-      "id": "03329e0b5db78d06",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "why": "",
-      "importance": 3.2,
-      "matched": [
-        "supply chain"
-      ],
-      "published": "Thu, 03 Dec 2026 19:52:11 +0000"
-    },
-    {
-      "id": "b76bbd0cca2f15b1",
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "WordPress.com parent Automattic said on Thursday that it has acquired Miles, an AI design agent tool for WordPress.\nMiles is built by Andy Peatling, whose startup BuddyPress was also acquired by Automattic back in 2008. Peatling worked in various roles at the larger company for over 17 years after t",
-      "why": "",
-      "importance": 3.2,
-      "matched": [
-        "agent"
-      ],
-      "published": "Thu, 03 Dec 2026 14:20:33 +0000"
-    },
-    {
-      "id": "f1e3b90038dc1fab",
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "id": "f15f71e32aec1046",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "3rd December 2026\nDo not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n— Matthew Prince, Cloudfl",
+      "summary": "3rd December 2026 - Link Blog\nCreating tables and data entry in Datasette (Datasette Advent Day 3). Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the ",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-03T05:06:41+00:00"
+      "published": "2026-12-03T23:59:21+00:00"
+    },
+    {
+      "id": "63a15405048f384c",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "3rd December 2026\n    \n      Release\n    \n    datasette-graphql 3.1a0\n    — Datasette plugin providing an automatic GraphQL API for your SQLite databases\n  \nThe most notable features in this release for the Datasette GraphQL API endpoint plugin:\n- GraphQL queries now run as the signed-in actor, so t",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-03T19:04:57+00:00"
+    },
+    {
+      "id": "ee5abeb147123a85",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "url": "https://arxiv.org/abs/2612.04441",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 2 Dec 2026]\nTitle:SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills\nView PDF HTML (experimental)\n            Abstract:At Tencent, a large language model (LLM) agent automates training, evaluation, and deplo",
+      "why": "",
+      "importance": 2.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "ff14d9a65555f687",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 2 Dec 2026]\nTitle:ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments\nView PDF HTML (experimental)\n            Abstract:Can an agent carry out a full day of organizational work correctly without supe",
+      "why": "",
+      "importance": 2.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "dbb2285f26a4166a",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device\nQwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!\nFollowing the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
     }
   ],
   "all_items": [
     {
-      "id": "2d0677088b68e20a",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds One Known Exploited Vulnerability to Catalog\nCISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability\nThis type of vulnerability is a frequent a",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Thu, 03 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "e1d559ef09a52fd4",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "id": "f826bc33c8c8176e",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin",
-      "importance": 3.4,
-      "matched": [
-        "agent"
-      ],
-      "published": "Thu, 03 Dec 2026 22:34:49 +0530"
-    },
-    {
-      "id": "7314e865e7f2cbe8",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher D",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Thu, 03 Dec 2026 15:03:45 +0530"
-    },
-    {
-      "id": "b504084c2aeb5af3",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.\n\"In attem",
-      "importance": 3.4,
-      "matched": [
-        "agent"
-      ],
-      "published": "Thu, 03 Dec 2026 14:26:46 +0530"
-    },
-    {
-      "id": "13f39e10910aca65",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.\nThe vulnerability, tracked as CVE-2026-139281, has a CVSS severity score of 9.1 and affects the Linux kernel's Netfilter connection tracking (connt",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Thu, 03 Dec 2026 14:21:39 -0500"
-    },
-    {
-      "id": "63552b4885e779a1",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target.\nMicrosoft’s AI assistant is built into apps like Word, Excel, Ou",
-      "importance": 3.4,
-      "matched": [
-        "prompt injection"
-      ],
-      "published": "Thu, 03 Dec 2026 08:30:00 -0500"
-    },
-    {
-      "id": "0042b773395af905",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks.\nThe new legislation will apply to hospitals, councils, and schools, and will also require medium- and large-sized private-",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\nAs part of the National Cyber Action Plan due to be annou",
       "importance": 3.4,
       "matched": [
         "ransomware"
       ],
-      "published": "Thu, 03 Dec 2026 06:33:14 -0500"
+      "published": "Fri, 04 Dec 2026 12:38:57 +0530"
     },
     {
-      "id": "c794660dc50f3523",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "category": "ai",
-      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model\n📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo | ✨ Explainer\nWe're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D gr",
+      "id": "bfc8b50758ad7c26",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user ",
       "importance": 3.4,
       "matched": [
-        "open weights"
+        "CVE-2026"
       ],
-      "published": "Thu, 03 Dec 2026 15:55:32 GMT"
+      "published": "Thu, 03 Dec 2026 23:53:43 +0530"
     },
     {
-      "id": "d477ee79a8a9d96e",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "source": "Hugging Face Blog",
-      "category": "ai",
-      "summary": "Voice Code Bench joins the Open ASR Leaderboard\nWhat happens when a voice agent gets your email or member ID wrong?\nWord Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal. For critical entities like email addresses, commands, account iden",
+      "id": "924e41f241bd22b9",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.\nThe Acronis Backup plugin connects cPanel, WHM, and Plesk web-hosting control panels to Acronis Cyber Protect Cloud for easy disaster recovery of websites, database",
       "importance": 3.4,
       "matched": [
-        "agent"
+        "actively exploited"
       ],
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+      "published": "Fri, 04 Dec 2026 02:37:14 -0500"
     },
     {
-      "id": "03329e0b5db78d06",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "importance": 3.2,
-      "matched": [
-        "supply chain"
-      ],
-      "published": "Thu, 03 Dec 2026 19:52:11 +0000"
-    },
-    {
-      "id": "b76bbd0cca2f15b1",
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "WordPress.com parent Automattic said on Thursday that it has acquired Miles, an AI design agent tool for WordPress.\nMiles is built by Andy Peatling, whose startup BuddyPress was also acquired by Automattic back in 2008. Peatling worked in various roles at the larger company for over 17 years after t",
-      "importance": 3.2,
-      "matched": [
-        "agent"
-      ],
-      "published": "Thu, 03 Dec 2026 14:20:33 +0000"
-    },
-    {
-      "id": "d2b5260133126a98",
-      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-      "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "id": "6e430d660a7a7bd7",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "New Django security updates resolve a high-severity vulnerability that could lead to remote code execution (RCE).\nDjango is a free, open source Python-based web framework that uses a model-template-views (MTV) architecture to help developers easily build applications.\nOn Wednesday, the web framework",
-      "importance": 3.0,
-      "matched": [
-        "RCE"
-      ],
-      "published": "Thu, 03 Dec 2026 12:13:50 +0000"
-    },
-    {
-      "id": "f998a7d78b603624",
-      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Accenture is investigating a cybersecurity incident after the INC ransomware group claimed it stole company and client data.\nINC added Accenture to its leak website on December 1. It claimed to have stolen over 35 GB of Accenture data, along with files associated with the consulting giant’s clients.",
+      "summary": "The UK government on Thursday outlined plans to ban public sector and critical infrastructure organizations from paying ransomware groups, describing the move as a world first.\nThe legislation aims to make essential services such as hospitals, schools, power companies, railway operators, and local a",
       "importance": 3.0,
       "matched": [
         "ransomware"
       ],
-      "published": "Thu, 03 Dec 2026 12:01:49 +0000"
+      "published": "Fri, 04 Dec 2026 10:42:06 +0000"
     },
     {
-      "id": "f1e3b90038dc1fab",
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "3rd December 2026\nDo not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n— Matthew Prince, Cloudfl",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-03T05:06:41+00:00"
-    },
-    {
-      "id": "e8a2dcab469a8a42",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "2nd December 2026 - Link Blog\nDatasette Charts: Datasette Advent Day 2. Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.\nI recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using m",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-02T23:59:03+00:00"
-    },
-    {
-      "id": "0f0397f300935ad1",
-      "title": "datasette 1.0a47",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "2nd December 2026\nSeveral neat new features in today's Datasette alpha:\n- Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046.\n- You can now re-arrange the order in which columns are shown on the table in a way that mixes the relati",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-02T20:09:05+00:00"
-    },
-    {
-      "id": "c06cd82add6164fc",
-      "title": "Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries",
-      "url": "https://arxiv.org/abs/2612.02513",
-      "source": "arXiv cs.CR",
+      "id": "3aae7f73c26836d7",
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "source": "SecurityWeek",
       "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 30 Nov 2026]\nTitle:Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries\nView PDF HTML (experimental)\n            Abstract:The Model Context Protocol (MCP) lets l",
+      "summary": "F5 has struck a deal to acquire Zenity, an AI agent security company with operations in Tel Aviv and New York, for roughly $700 million.\nZenity’s platform learns what each agent is supposed to do and enforces limits on its actions in SaaS, endpoint, and cloud environments. Once the deal is completed",
+      "importance": 3.0,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 04 Dec 2026 08:54:17 +0000"
+    },
+    {
+      "id": "1e6bab83f990ca0c",
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Acronis on Thursday rolled out emergency patches for a high-severity vulnerability in the Backup plugin for cPanel & WHM that has been exploited in the wild as a zero-day.\nTracked as CVE-2026-87887 (CVSS score of 7.5), the security defect is described as an improper authorization issue that could le",
+      "importance": 3.0,
+      "matched": [
+        "zero-day",
+        "CVE-2026"
+      ],
+      "published": "Fri, 04 Dec 2026 08:02:45 +0000"
+    },
+    {
+      "id": "f15f71e32aec1046",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "3rd December 2026 - Link Blog\nCreating tables and data entry in Datasette (Datasette Advent Day 3). Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the ",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-03T23:59:21+00:00"
+    },
+    {
+      "id": "63a15405048f384c",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "3rd December 2026\n    \n      Release\n    \n    datasette-graphql 3.1a0\n    — Datasette plugin providing an automatic GraphQL API for your SQLite databases\n  \nThe most notable features in this release for the Datasette GraphQL API endpoint plugin:\n- GraphQL queries now run as the signed-in actor, so t",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-03T19:04:57+00:00"
+    },
+    {
+      "id": "ee5abeb147123a85",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "url": "https://arxiv.org/abs/2612.04441",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 2 Dec 2026]\nTitle:SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills\nView PDF HTML (experimental)\n            Abstract:At Tencent, a large language model (LLM) agent automates training, evaluation, and deplo",
       "importance": 2.6,
       "matched": [
         "agent"
       ],
-      "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
     },
     {
-      "id": "958f70a8eb98c649",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "id": "ff14d9a65555f687",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 2 Dec 2026]\nTitle:ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments\nView PDF HTML (experimental)\n            Abstract:Can an agent carry out a full day of organizational work correctly without supe",
+      "importance": 2.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "2ce1bfce29ede572",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\nThe one requirement is network access to the controller's online services, the in",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will se",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 23:13:10 +0530"
+      "published": "Fri, 04 Dec 2026 15:26:39 +0530"
     },
     {
-      "id": "a6e8cbd7c6ce9b77",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "id": "d90d73473f8a4743",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.\nThe campaign, according to Island, has been active since September 25, 2026, a",
+      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\nThe technique is one of nine vulnerabilities detailed in the report, five o",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 22:54:41 +0530"
+      "published": "Fri, 04 Dec 2026 12:56:58 +0530"
     },
     {
-      "id": "91ce0a264489b2ee",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "id": "00eb51171ea8a03c",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\"Instead of a bogus MSI installer, the infostealer now arrives ",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing ",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 19:43:09 +0530"
+      "published": "Fri, 04 Dec 2026 09:49:14 +0530"
     },
     {
-      "id": "e3a15fa83a765550",
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "id": "8ec3d30069e3d515",
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is si",
+      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\nSome are using AI to collect and sort stolen credentials. Others are hiding mal",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 18:04:55 +0530"
+      "published": "Thu, 03 Dec 2026 23:15:35 +0530"
     },
     {
-      "id": "ce0c4fb6008b8270",
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach ",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Thu, 03 Dec 2026 17:33:32 +0530"
-    },
-    {
-      "id": "9f890f5790486a08",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "id": "f1026d54089f90ed",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server.\nThe vulnerability has been dubbed vBulletin2Shell and impacts vBulletin versions before 6.2.2 Patch Level 1, 6.2.",
+      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions.\nThe Commission's investigation also found that Meta fail",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 16:04:26 -0500"
+      "published": "Fri, 04 Dec 2026 04:44:22 -0500"
     },
     {
-      "id": "47ce23f970db817c",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "id": "e4c28b463b9e6f42",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "ClickFix is most commonly known for tricking people into running a command that downloads a malicious script, loader, or infostealer. Huntress researchers have been tracking how these attacks go further, using it as the first step of intrusions that spread across a network.\nAttackers are changing bo",
+      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.\nFounded in 1924, Woolworths has over 190,000 employees and manages a network of nearly 1,900 store",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 10:01:11 -0500"
+      "published": "Fri, 04 Dec 2026 03:38:40 -0500"
     },
     {
-      "id": "aee3105fdb0ad521",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "id": "c7c62d4ce62d0947",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.\nThe operation started in November, and the attacker registered the devices to 326 Entra ID identities, allowing them to maintain access even",
+      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal users' information.\nIn a data breach notification shared with BleepingComputer, DoorDash says it discovered the unauthorized activity in November and immediately launche",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 09:14:17 -0500"
+      "published": "Thu, 03 Dec 2026 20:08:48 -0500"
     },
     {
-      "id": "52f54d8d9db38679",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "id": "8d874a183ff43976",
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043).\nThese issues affect systems running Windows 11 24H2 or later, and may cause problems when synchronizing updated files from the cloud usi",
+      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts.\nTwo of them, AdCampaign Analytics and Ads Manager Marketing Suite, appeared as paid App Store search results above Meta’s official app for more than one day.\nAcco",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 05:20:08 -0500"
+      "published": "Thu, 03 Dec 2026 17:14:03 -0500"
     },
     {
-      "id": "1d57e0dd38fe28fb",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "id": "7545287f0d708230",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.\nAs the entity that manages and operates Europe's largest seaport, the Port of Rotterdam Authority is owned by the Municipality of Rotterdam and the Dutch State, main",
+      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week.\nThe ABA is a national professional organization for lawyers that provides continuing legal education, develops ethical",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 04:08:34 -0500"
+      "published": "Thu, 03 Dec 2026 16:39:06 -0500"
     },
     {
-      "id": "89c5d2b005a4a44c",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "id": "dbb2285f26a4166a",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
       "source": "Hugging Face Blog",
       "category": "ai",
-      "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs\nToday, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family.\nUntil now, running vision-language models on edge devices meant choosing between poor quality or poor perfo",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device\nQwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!\nFollowing the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 05:01:31 GMT"
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "7f7949af0e25d08c",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "id": "8b6fa013cae634e7",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "The AI industry has been reeling in the wake of Nvidia’s scandals, raising concerns about a bubble-popping moment for the economics of GPUs. Investors looking for early warning are paying particular attention to GPU rental prices, watching for early signs of a market correction.\nBut while broader fi",
+      "summary": "Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability. Huang appeared visibly rattled during three hours of scathing ",
       "importance": 2.2,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 19:59:55 +0000"
+      "published": "Fri, 04 Dec 2026 00:35:52 +0000"
     },
     {
-      "id": "1c806ea541cdf09a",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "id": "65c68bfa98c8500e",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "While testifying before the Senate Banking Committee on Thursday, Nvidia CEO Jensen Huang claimed that he was not fired from Nvidia. Rather, he said he resigned because he broke the Nvidia code of conduct when he had an affair with a senior employee.\n“We all know people who have cheated on their spo",
+      "summary": "Nvidia CEO Jensen Huang misled lawmakers in sworn testimony about chip smuggling into China, the ranking Democratic member of the Banking Committee said after Thursday’s hearing.\n“Jensen Huang, in my view, demonstrably lied to Congress,” Senator Elizabeth Warren told a reporter for MS NOW. “That is ",
       "importance": 2.2,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 17:36:34 +0000"
+      "published": "Fri, 04 Dec 2026 00:14:12 +0000"
     },
     {
-      "id": "f87e4b7932376405",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "id": "7b3f4e64074c14d4",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted Nvidia’s efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers on Thursday.\nMegaspeed is at the center of an investig",
+      "summary": "Vibe-coding startups no longer want to just build your business. They want to find its customers, too, starting with automated ads. The risk is a web flooded with spammy sites, and even more of the fraud and waste that already plague digital advertising.\nEmergent, which counts Google among its early",
       "importance": 2.2,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 16:40:08 +0000"
+      "published": "Thu, 03 Dec 2026 22:22:38 +0000"
     },
     {
-      "id": "6f8cabe9a17b983b",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch AI",
+      "id": "f6b7c3234ef8e1d6",
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "source": "arXiv cs.AI",
       "category": "ai",
-      "summary": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup.\nLed by existing investor PSG Equity, a U.S. private equity firm, th",
-      "importance": 2.2,
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 23 Nov 2026]\nTitle:Knowledge compression and reuse in AI and human contributions to mathematics\nView PDF HTML (experimental)\n            Abstract:Science is cumulative. The abundant results now generated by AI agents are therefore useful for",
+      "importance": 1.6,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 16:27:49 +0000"
+      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
     },
     {
-      "id": "01e04018a78a164e",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch AI",
+      "id": "6cf8383edeab5e74",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "source": "arXiv cs.AI",
       "category": "ai",
-      "summary": "Sen. Elizabeth Warren (D-MA) kicked off Thursday’s hearing with Nvidia CEO Jensen Huang with a blistering speech that slammed the executive for allegedly prioritizing profits over national security, buying political influence, failing to prevent chip diversion, and lobbying to undermine export contr",
-      "importance": 2.2,
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 1 Dec 2026]\nTitle:The Impossibility of Universal Alignment: What Must be Sacrificed?\nView PDF HTML (experimental)\n            Abstract:AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes",
+      "importance": 1.6,
       "matched": [],
-      "published": "Thu, 03 Dec 2026 15:48:02 +0000"
-    },
-    {
-      "id": "8bf746c01fd19d49",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "The Browser Company is shutting down the Arc browser later this month. Arc had great ideas like workspaces, page customization, a live calendar, and more, but failed to grow beyond its devoted core fan base. Now there’s a new Arc alternative called Dew on the market with similar features and AI agen",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Thu, 03 Dec 2026 15:17:42 +0000"
-    },
-    {
-      "id": "67e1399c1f67df60",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Tech Review AI",
-      "category": "ai",
-      "summary": "Sponsored\nRethinking governance for AI at scale\nThe financial services industry offers a window into how to embed responsible AI practices deeply enough to keep pace with growing scale and complexity.\nIn association withMastercard\nThe golden rule of good design is: The most sophisticated solutions a",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "id": "9f8537e6809ccea1",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Tech Review AI",
-      "category": "ai",
-      "summary": "Sponsored\nBuilding for two complementary modes of AI work\nHow AI teammates and AI operators enable both AI and human employees to do their best work.\nIn partnership withDevRev\nTo decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the ",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "id": "bc8757e404d2053e",
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Foxconn has confirmed a cyberattack affecting some of its systems after a cybercrime group claimed it stole gigabytes of data.\nHon Hai Precision Industry, the Taiwanese electronics giant known internationally as Foxconn, disclosed the incident in a December 2 regulatory filing.\n“[Our security team] ",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Thu, 03 Dec 2026 16:51:28 +0000"
-    },
-    {
-      "id": "9b96157153da3bcc",
-      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-      "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "A Chinese-speaking threat actor targeted organizations in 23 countries as part of a two-year-long espionage campaign that relied on public GitHub repositories for implant management, cybersecurity firm Apiiro reports.\nAs part of the campaign, exposed by Kaspersky in November as Operation ShadowCloud",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Thu, 03 Dec 2026 16:04:12 +0000"
-    },
-    {
-      "id": "fb97b99f1785d287",
-      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-      "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Governments and eight major tech companies on Wednesday called for faster adoption of post-quantum cryptography (PQC) following new AI-related discoveries with implications for cybersecurity.\nThe NSA said AI developers privately disclosed security issues in currently deployed cryptography, but it di",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Thu, 03 Dec 2026 13:51:00 +0000"
-    },
-    {
-      "id": "40bad18be2db30e0",
-      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-      "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Cybersecurity is a limiting misnomer. Contemporary security combines cyber and physical security.\nPascal Andrei, chief security officer (CSO) at Airbus, was already with the company when his security career began — before cybersecurity was a thing.\n“I was head of competitive intelligence, so was cha",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Thu, 03 Dec 2026 12:23:15 +0000"
+      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
     }
   ]
 }
