@@ -1,502 +1,345 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T12:12:00.195637+09:00",
-  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds Three Known Exploited Vulnerabilities to Catalog」입니다.",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:50:52.581582+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks」입니다.",
   "stats": {
-    "collected": 31,
-    "summarized": 31,
+    "collected": 18,
+    "summarized": 18,
     "picked": 10,
     "llm": "live"
   },
   "items": [
     {
-      "id": "e5bffe57f495b981",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds Three Known Exploited Vulnerabilities to Catalog\nCISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerabili",
-      "why": "",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 04 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "53cd409a3d55a833",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.\nThe activity was observed just one day after the public disclosure, according to data from offensive security company watchTowr.\n“The watchTowr tea",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 04 Dec 2026 14:18:19 -0500"
-    },
-    {
-      "id": "05b2285dfdce93b4",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.\nThe flaws, tracked as CVE-2026-58072 and CVE-2026-58073 and reported through HackerOne, were found in the Veeam Service Provider Console, a ",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "actively exploited",
-        "CVE-2026"
-      ],
-      "published": "Fri, 04 Dec 2026 05:50:25 -0500"
-    },
-    {
-      "id": "7af80f27f51e5828",
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Threat actors started exploiting a new vulnerability in JetBrains TeamCity On-Premises, a widely used CI/CD server, one day after disclosure, preemptive security firm WatchTowr warns.\nTracked as CVE-2026-136858 (CVSS score of 9.1), the bug is described as an authentication bypass that could allow an",
-      "why": "",
-      "importance": 3.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 04 Dec 2026 10:51:24 +0000"
-    },
-    {
-      "id": "7609e1ac9654ef9f",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "id": "d4d78b40951e2af8",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technic",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n- CVE-2026-58072 (C",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Sat, 05 Dec 2026 16:34:59 +0530"
+    },
+    {
+      "id": "50afcaf81d82fd0a",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\"The weakness",
       "why": "",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 21:46:11 +0530"
+      "published": "Sat, 05 Dec 2026 23:42:30 +0530"
     },
     {
-      "id": "94ed6855d64a8d10",
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "id": "adfec11ac3ac94f2",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\nThe campaigns have been running since at least October. The tools autom",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 05 Dec 2026 22:58:53 +0530"
+    },
+    {
+      "id": "615036abdf2c70e1",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Insights and innovations from the companies shaping what comes next\nFeaturing:\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 05 Dec 2026 16:46:48 +0530"
+    },
+    {
+      "id": "bf5b1116b5d1b399",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\nThe spyware, dubbed UltraMob, was available on th",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 05 Dec 2026 11:25:22 +0530"
+    },
+    {
+      "id": "3472e9852ecd16f2",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "4th December 2026 - Link Blog\nTalk Python: Hello Python 3.15, now we can use 3.11. I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start us",
+      "summary": "5th December 2026 - Link Blog\nDatasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4). A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's inte",
       "why": "",
       "importance": 3.6,
       "matched": [
         "agent"
       ],
-      "published": "2026-12-04T23:54:46+00:00"
+      "published": "2026-12-05T23:57:34+00:00"
     },
     {
-      "id": "dfd920e066291a22",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch AI",
+      "id": "78c9d60c21dd67d7",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
       "category": "ai",
-      "summary": "In the months following the Hugging Face incident, a string of rogue-agent incidents have offered an early glimpse of how AI could reshape the threat landscape. AI agents have broken through testing safeguards and reached German-language wikis, Australian government portals, and even Nigerian crypto",
+      "summary": "5th December 2026\nInstalling Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\ndatase",
       "why": "",
-      "importance": 3.2,
+      "importance": 3.6,
       "matched": [
         "agent"
       ],
-      "published": "Fri, 04 Dec 2026 13:00:00 +0000"
+      "published": "2026-12-05T23:12:52+00:00"
     },
     {
-      "id": "3d3fa7c7b04e0866",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "id": "eae8be8904435bdd",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "4th December 2026 - Link Blog\nDatasette in WebAssembly using Datasette Lite (Datasette Advent Day 4). Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and ",
+      "summary": "5th December 2026\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s p",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-04T23:34:10+00:00"
+      "published": "2026-12-05T18:13:53+00:00"
     },
     {
-      "id": "14801dcea69b8d95",
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "id": "eb725a415862e742",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "4th December 2026\nI just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:\n- LLM inflection points at AIE Code Summit\n- Engineering impact of LLMs on Lenny's Podcast\n- My month of Claude Fable 5.2\n-",
+      "summary": "5th December 2026\nThe point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-04T18:48:52+00:00"
+      "published": "2026-12-05T06:14:18+00:00"
     },
     {
-      "id": "294380d1fa5d8b93",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
+      "id": "03ab832ce1952ba7",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Ash: a leading Physical AI model built for the edge\nWhile a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for com",
+      "summary": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.\nEarlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intell",
       "why": "",
-      "importance": 2.4,
+      "importance": 2.2,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 15:30:06 GMT"
+      "published": "Sat, 05 Dec 2026 20:22:40 +0000"
     }
   ],
   "all_items": [
     {
-      "id": "e5bffe57f495b981",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds Three Known Exploited Vulnerabilities to Catalog\nCISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerabili",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 04 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "94ed6855d64a8d10",
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "id": "3472e9852ecd16f2",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "4th December 2026 - Link Blog\nTalk Python: Hello Python 3.15, now we can use 3.11. I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start us",
+      "summary": "5th December 2026 - Link Blog\nDatasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4). A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's inte",
       "importance": 3.6,
       "matched": [
         "agent"
       ],
-      "published": "2026-12-04T23:54:46+00:00"
+      "published": "2026-12-05T23:57:34+00:00"
     },
     {
-      "id": "53cd409a3d55a833",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.\nThe activity was observed just one day after the public disclosure, according to data from offensive security company watchTowr.\n“The watchTowr tea",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 04 Dec 2026 14:18:19 -0500"
-    },
-    {
-      "id": "05b2285dfdce93b4",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.\nThe flaws, tracked as CVE-2026-58072 and CVE-2026-58073 and reported through HackerOne, were found in the Veeam Service Provider Console, a ",
-      "importance": 3.4,
-      "matched": [
-        "actively exploited",
-        "CVE-2026"
-      ],
-      "published": "Fri, 04 Dec 2026 05:50:25 -0500"
-    },
-    {
-      "id": "dfd920e066291a22",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch AI",
+      "id": "78c9d60c21dd67d7",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
       "category": "ai",
-      "summary": "In the months following the Hugging Face incident, a string of rogue-agent incidents have offered an early glimpse of how AI could reshape the threat landscape. AI agents have broken through testing safeguards and reached German-language wikis, Australian government portals, and even Nigerian crypto",
-      "importance": 3.2,
+      "summary": "5th December 2026\nInstalling Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\ndatase",
+      "importance": 3.6,
       "matched": [
         "agent"
       ],
-      "published": "Fri, 04 Dec 2026 13:00:00 +0000"
+      "published": "2026-12-05T23:12:52+00:00"
     },
     {
-      "id": "7af80f27f51e5828",
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-      "source": "SecurityWeek",
+      "id": "d4d78b40951e2af8",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "Threat actors started exploiting a new vulnerability in JetBrains TeamCity On-Premises, a widely used CI/CD server, one day after disclosure, preemptive security firm WatchTowr warns.\nTracked as CVE-2026-136858 (CVSS score of 9.1), the bug is described as an authentication bypass that could allow an",
-      "importance": 3.0,
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n- CVE-2026-58072 (C",
+      "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Fri, 04 Dec 2026 10:51:24 +0000"
+      "published": "Sat, 05 Dec 2026 16:34:59 +0530"
     },
     {
-      "id": "3d3fa7c7b04e0866",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "id": "eae8be8904435bdd",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "4th December 2026 - Link Blog\nDatasette in WebAssembly using Datasette Lite (Datasette Advent Day 4). Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and ",
+      "summary": "5th December 2026\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s p",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-04T23:34:10+00:00"
+      "published": "2026-12-05T18:13:53+00:00"
     },
     {
-      "id": "14801dcea69b8d95",
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "id": "eb725a415862e742",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "4th December 2026\nI just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:\n- LLM inflection points at AIE Code Summit\n- Engineering impact of LLMs on Lenny's Podcast\n- My month of Claude Fable 5.2\n-",
+      "summary": "5th December 2026\nThe point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-04T18:48:52+00:00"
+      "published": "2026-12-05T06:14:18+00:00"
     },
     {
-      "id": "7609e1ac9654ef9f",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "id": "50afcaf81d82fd0a",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technic",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\"The weakness",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 21:46:11 +0530"
+      "published": "Sat, 05 Dec 2026 23:42:30 +0530"
     },
     {
-      "id": "ee7a726909462928",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "id": "adfec11ac3ac94f2",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.\nOperation ShadowCloud is the moniker assigned to ",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\nThe campaigns have been running since at least October. The tools autom",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 17:32:04 +0530"
+      "published": "Sat, 05 Dec 2026 22:58:53 +0530"
     },
     {
-      "id": "6b07480ef2f13f43",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "id": "615036abdf2c70e1",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\nThe company says it will stop sending prompts like these. It described the r",
+      "summary": "Insights and innovations from the companies shaping what comes next\nFeaturing:\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 17:06:14 +0530"
+      "published": "Sat, 05 Dec 2026 16:46:48 +0530"
     },
     {
-      "id": "2bfe74fb19d503b2",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "id": "bf5b1116b5d1b399",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\nThe opposite happened.",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\nThe spyware, dubbed UltraMob, was available on th",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 16:31:47 +0530"
+      "published": "Sat, 05 Dec 2026 11:25:22 +0530"
     },
     {
-      "id": "524e2ebfc0379675",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "id": "a1ce6eda0fee6ace",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 05 Dec 2026 11:21:09 +0530"
+    },
+    {
+      "id": "8483b137831ad3cf",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.\nG.SKILL is a popular manufacturer of high-performance computer memory and gaming peripherals, par",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.\nIn a security update published Friday, Mixpanel said the incident began earlier this week and impacted a subset of its c",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 16:56:42 -0500"
+      "published": "Sat, 05 Dec 2026 15:33:30 -0500"
     },
     {
-      "id": "7697a23da5fab55c",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "id": "9b8de0da4a23b9c1",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.\nThe announcement comes amid growing concerns over an undisclosed cryptographic disc",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.\nThe companies also confirmed that their discoveries were those referenced in a warning issued Wednesday by the U.S. National Security Agen",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 13:09:49 -0500"
+      "published": "Sat, 05 Dec 2026 14:29:11 -0500"
     },
     {
-      "id": "23bfdd1f01f90530",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "id": "3a40f2d15c4d6348",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Getting a device to do something its standard settings did not allow once took a fair amount of knowledge and patience. You needed to understand the software, work out where you could make changes and know what to do when something went wrong.\nIf your television was slow, you complained about it. Yo",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.\nThe disclosure raises questions about how the networking equipment manufacturer remotely acc",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 10:00:10 -0500"
+      "published": "Sat, 05 Dec 2026 10:05:15 -0500"
     },
     {
-      "id": "1d8e19e4666eaa51",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "id": "09ee055036343232",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.\nThe malware was distributed through 820 videos posted across 253 channels, which collectively accumulated",
+      "summary": "CTM360’s FameBait report found that scam ads impersonating MrBeast, Jake Paul, and Post Malone led users to copycat app store pages promoting casino web apps.\nTeam CTM360 has uncovered a global casino scam running on more than 36,000 fake web pages.\nThe operation, which CTM360 calls FameBait, combin",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 09:15:23 -0500"
+      "published": "Sat, 05 Dec 2026 09:10:19 -0500"
     },
     {
-      "id": "a2bf04cb1348a148",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.\nMore than 1,000 attacks have been recorded by honeypots operated by threat intelligence platform VulnCheck, all originating from 14 IP addre",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 08:05:24 -0500"
-    },
-    {
-      "id": "294380d1fa5d8b93",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "category": "ai",
-      "summary": "Ash: a leading Physical AI model built for the edge\nWhile a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for com",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 15:30:06 GMT"
-    },
-    {
-      "id": "b60826091ad0e17e",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "id": "03ab832ce1952ba7",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC. Unlike an annual report, a 10-Q isn’t audited. Instead, Nvidia CFO Colette Kress filed a “notification of late filing” requesting more time.\nThe delay sh",
+      "summary": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.\nEarlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intell",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 01:29:08 +0000"
+      "published": "Sat, 05 Dec 2026 20:22:40 +0000"
     },
     {
-      "id": "dde2fffd59d46fa3",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "id": "ad0bab3d154fde9c",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal.\nThat figure was largely unchanged from two months earlier, meaning OpenAI’s revenue growth fell short of projections for the quarter, the sources told the WSJ. (OpenAI did not imm",
+      "summary": "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform.\nInstead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The comp",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 00:14:47 +0000"
+      "published": "Sat, 05 Dec 2026 18:51:03 +0000"
     },
     {
-      "id": "0e8759300aa8b9e3",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "id": "8925283b2a21f1ae",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. Wei knows everyone wants — desires, covets, wishes for — more chips. The Taiwanese chip giant, the world’s leading maker of advanced chips, is here to provide.\nThe company said Friday it will invest another $100 billion into its massive chip",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door testimony with the House Foreign Affairs Committee, according to a new statement from the committee.\nAfter Huang’s testimony on Tuesday, Committee Chairman Brian Mast (a Republican) criticiz",
       "importance": 2.2,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 22:07:35 +0000"
+      "published": "Sat, 05 Dec 2026 16:45:11 +0000"
     },
     {
-      "id": "a37aed59ac67f88c",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program.\nAlex Meinke, the head of research at Apollo Research, said on social media that “OpenAI has interpreted the full scope of o",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 21:02:42 +0000"
-    },
-    {
-      "id": "b8ef15878878f62a",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "The central principle of corporate damage control is containment. You want to identify the problem and isolate it so the rest of the company can get back to work. To quote the film “Michael Clayton,” “The smaller the mess, the easier it is to clean up.” Any time there’s a problem — say, a company’s ",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 18:52:15 +0000"
-    },
-    {
-      "id": "4edf83fff5e5c78c",
-      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "id": "9926459b9adc0e53",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "SecurityWeek’s weekly cybersecurity news roundup offers a concise overview of important developments that may not receive full standalone coverage yet remain relevant to the broader threat landscape.\nThis curated summary highlights key stories across vulnerability disclosures, emerging attack method",
+      "summary": "Britain’s spy chief warned Saturday of “potentially catastrophic risks” surrounding artificial intelligence and said that the world should prepare for “a period of broad, complex cyber disruption ahead.”\nIn a speech at the Doha Forum, the head of the U.K.’s foreign intelligence agency, Blaise Metrew",
       "importance": 2.0,
       "matched": [],
-      "published": "Fri, 04 Dec 2026 15:13:53 +0000"
-    },
-    {
-      "id": "3d04164c61d01ae6",
-      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "It has been a busy week for cryptography. On Monday, Anthropic published four papers describing an AI-discovered quantum attack on the math behind NIST’s main post-quantum standards. Cryptographers who reviewed the research said the attack is theoretical and does not threaten the standards in practi",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 13:18:36 +0000"
-    },
-    {
-      "id": "ccbeed83a0ad6138",
-      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "DoorDash has disclosed a data breach impacting user information and stemming from an AI-assisted intrusion.\nThe hack was discovered in November, but the attackers had access to DoorDash’s systems between October 22 and November 25.\nThe incident impacted contact information such as names, email addre",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 11:50:11 +0000"
-    },
-    {
-      "id": "82a2c6db012cbbd8",
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Acquia, which provides enterprises with a cloud platform for building and running Drupal websites, is urging customers to rotate their credentials after hackers may have stolen configuration data from their environments.\nThe breach was discovered on November 21, but the malicious activity on the aff",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 11:34:01 +0000"
-    },
-    {
-      "id": "89c942887448b155",
-      "title": "Reluplex made more practical: Leaky ReLU",
-      "url": "https://arxiv.org/abs/2612.04451",
-      "source": "arXiv cs.CR",
-      "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 2 Dec 2026]\nTitle:Reluplex made more practical: Leaky ReLU\nView PDF HTML (experimental)\n            Abstract:In recent years, Deep Neural Networks (DNNs) have been experiencing rapid development and have been widely used in various fields.",
-      "importance": 1.6,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "id": "9c927c51044a4828",
-      "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
-      "url": "https://arxiv.org/abs/2612.04546",
-      "source": "arXiv cs.CR",
-      "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 2 Dec 2026]\nTitle:Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents\nView PDF HTML (experimental)\n            Abstract:Agentic systems based on large language models (LLMs) have shown promise in vulnerability ",
-      "importance": 1.6,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "id": "a88f21670540b693",
-      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "url": "https://arxiv.org/abs/2612.04567",
-      "source": "arXiv cs.CR",
-      "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 2 Dec 2026]\nTitle:SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees\nView PDF HTML (experimental)\n            Abstract:Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but quer",
-      "importance": 1.6,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "id": "01d7c7d54123b7d0",
-      "title": "Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them",
-      "url": "https://arxiv.org/abs/2612.04580",
-      "source": "arXiv cs.CR",
-      "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 2 Dec 2026]\nTitle:Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them\nView PDF HTML (experimental)\n            Abstract:Security benchmarks for AI agents report how often attacks ",
-      "importance": 1.6,
-      "matched": [],
-      "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+      "published": "Sat, 05 Dec 2026 18:48:22 +0000"
     }
   ]
 }
