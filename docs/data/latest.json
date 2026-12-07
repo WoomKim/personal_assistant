@@ -1,345 +1,245 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T11:50:52.581582+09:00",
-  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks」입니다.",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T11:56:09.364870+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers」입니다.",
   "stats": {
-    "collected": 18,
-    "summarized": 18,
+    "collected": 10,
+    "summarized": 10,
     "picked": 10,
     "llm": "live"
   },
   "items": [
     {
-      "id": "d4d78b40951e2af8",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
+      "id": "def52dc26a1174f6",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
       "category": "security",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n- CVE-2026-58072 (C",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Sat, 05 Dec 2026 16:34:59 +0530"
-    },
-    {
-      "id": "50afcaf81d82fd0a",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\"The weakness",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.\nAn open-source honeypot system called ArtexPot can counter autonomous attacks using the ARTEX AI pentesting fra",
       "why": "",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 23:42:30 +0530"
+      "published": "Sun, 06 Dec 2026 16:27:55 -0500"
     },
     {
-      "id": "adfec11ac3ac94f2",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
+      "id": "aed2d28d20a6af93",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
       "category": "security",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\nThe campaigns have been running since at least October. The tools autom",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.\nThe company is one of the largest property and casualty insurers in the United State",
       "why": "",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 22:58:53 +0530"
+      "published": "Sun, 06 Dec 2026 16:01:30 -0500"
     },
     {
-      "id": "615036abdf2c70e1",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "source": "The Hacker News",
+      "id": "79b7166fde9a4797",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
       "category": "security",
-      "summary": "Insights and innovations from the companies shaping what comes next\nFeaturing:\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
+      "summary": "Insurance giant Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.\nPrincipal provides retirement plans, insurance, and investment management services to approximately 83",
       "why": "",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 16:46:48 +0530"
+      "published": "Sun, 06 Dec 2026 13:36:49 -0500"
     },
     {
-      "id": "bf5b1116b5d1b399",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "source": "The Hacker News",
+      "id": "af6bbfa027ecd5ce",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
       "category": "security",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\nThe spyware, dubbed UltraMob, was available on th",
+      "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.\nIn a public service announcement published Saturday, the F",
       "why": "",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 11:25:22 +0530"
+      "published": "Sun, 06 Dec 2026 12:23:14 -0500"
     },
     {
-      "id": "3472e9852ecd16f2",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "id": "3873e33ee28e048a",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.\nThe firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used s",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 10:13:25 -0500"
+    },
+    {
+      "id": "e9a5d0e989d3121e",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "5th December 2026 - Link Blog\nDatasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4). A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's inte",
-      "why": "",
-      "importance": 3.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "2026-12-05T23:57:34+00:00"
-    },
-    {
-      "id": "78c9d60c21dd67d7",
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "5th December 2026\nInstalling Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\ndatase",
-      "why": "",
-      "importance": 3.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "2026-12-05T23:12:52+00:00"
-    },
-    {
-      "id": "eae8be8904435bdd",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "5th December 2026\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s p",
+      "summary": "6th December 2026 - Link Blog\nDatasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6). Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databa",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-05T18:13:53+00:00"
+      "published": "2026-12-06T21:40:29+00:00"
     },
     {
-      "id": "eb725a415862e742",
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "5th December 2026\nThe point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to",
-      "why": "",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-05T06:14:18+00:00"
-    },
-    {
-      "id": "03ab832ce1952ba7",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "id": "f336363ab7e2cf44",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.\nEarlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intell",
+      "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation.\nThe startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its a",
       "why": "",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 20:22:40 +0000"
+      "published": "Sun, 06 Dec 2026 21:42:49 +0000"
+    },
+    {
+      "id": "1280a6591c246337",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.\nSNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezi",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 21:03:40 +0000"
+    },
+    {
+      "id": "ab3860f6a0d5d819",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.\n“I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a g",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 20:29:22 +0000"
+    },
+    {
+      "id": "e6b718ed38596bed",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”\n“I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s always best to look at the data,” Spero wrote on X.\nIn fact, ",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 16:32:36 +0000"
     }
   ],
   "all_items": [
     {
-      "id": "3472e9852ecd16f2",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "id": "e9a5d0e989d3121e",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "5th December 2026 - Link Blog\nDatasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4). A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's inte",
-      "importance": 3.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "2026-12-05T23:57:34+00:00"
-    },
-    {
-      "id": "78c9d60c21dd67d7",
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "5th December 2026\nInstalling Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\ndatase",
-      "importance": 3.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "2026-12-05T23:12:52+00:00"
-    },
-    {
-      "id": "d4d78b40951e2af8",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n- CVE-2026-58072 (C",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Sat, 05 Dec 2026 16:34:59 +0530"
-    },
-    {
-      "id": "eae8be8904435bdd",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "5th December 2026\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s p",
+      "summary": "6th December 2026 - Link Blog\nDatasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6). Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databa",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-05T18:13:53+00:00"
+      "published": "2026-12-06T21:40:29+00:00"
     },
     {
-      "id": "eb725a415862e742",
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "5th December 2026\nThe point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-05T06:14:18+00:00"
-    },
-    {
-      "id": "50afcaf81d82fd0a",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\"The weakness",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sat, 05 Dec 2026 23:42:30 +0530"
-    },
-    {
-      "id": "adfec11ac3ac94f2",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\nThe campaigns have been running since at least October. The tools autom",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sat, 05 Dec 2026 22:58:53 +0530"
-    },
-    {
-      "id": "615036abdf2c70e1",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Insights and innovations from the companies shaping what comes next\nFeaturing:\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sat, 05 Dec 2026 16:46:48 +0530"
-    },
-    {
-      "id": "bf5b1116b5d1b399",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\nThe spyware, dubbed UltraMob, was available on th",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sat, 05 Dec 2026 11:25:22 +0530"
-    },
-    {
-      "id": "a1ce6eda0fee6ace",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sat, 05 Dec 2026 11:21:09 +0530"
-    },
-    {
-      "id": "8483b137831ad3cf",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "id": "def52dc26a1174f6",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.\nIn a security update published Friday, Mixpanel said the incident began earlier this week and impacted a subset of its c",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.\nAn open-source honeypot system called ArtexPot can counter autonomous attacks using the ARTEX AI pentesting fra",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 15:33:30 -0500"
+      "published": "Sun, 06 Dec 2026 16:27:55 -0500"
     },
     {
-      "id": "9b8de0da4a23b9c1",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "id": "aed2d28d20a6af93",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.\nThe companies also confirmed that their discoveries were those referenced in a warning issued Wednesday by the U.S. National Security Agen",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.\nThe company is one of the largest property and casualty insurers in the United State",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 14:29:11 -0500"
+      "published": "Sun, 06 Dec 2026 16:01:30 -0500"
     },
     {
-      "id": "3a40f2d15c4d6348",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "id": "79b7166fde9a4797",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.\nThe disclosure raises questions about how the networking equipment manufacturer remotely acc",
+      "summary": "Insurance giant Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.\nPrincipal provides retirement plans, insurance, and investment management services to approximately 83",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 10:05:15 -0500"
+      "published": "Sun, 06 Dec 2026 13:36:49 -0500"
     },
     {
-      "id": "09ee055036343232",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "id": "af6bbfa027ecd5ce",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "CTM360’s FameBait report found that scam ads impersonating MrBeast, Jake Paul, and Post Malone led users to copycat app store pages promoting casino web apps.\nTeam CTM360 has uncovered a global casino scam running on more than 36,000 fake web pages.\nThe operation, which CTM360 calls FameBait, combin",
+      "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.\nIn a public service announcement published Saturday, the F",
       "importance": 2.4,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 09:10:19 -0500"
+      "published": "Sun, 06 Dec 2026 12:23:14 -0500"
     },
     {
-      "id": "03ab832ce1952ba7",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "id": "3873e33ee28e048a",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.\nThe firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used s",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 10:13:25 -0500"
+    },
+    {
+      "id": "f336363ab7e2cf44",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.\nEarlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intell",
+      "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation.\nThe startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its a",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 20:22:40 +0000"
+      "published": "Sun, 06 Dec 2026 21:42:49 +0000"
     },
     {
-      "id": "ad0bab3d154fde9c",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "id": "1280a6591c246337",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform.\nInstead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The comp",
+      "summary": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.\nSNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezi",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 18:51:03 +0000"
+      "published": "Sun, 06 Dec 2026 21:03:40 +0000"
     },
     {
-      "id": "8925283b2a21f1ae",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "id": "ab3860f6a0d5d819",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door testimony with the House Foreign Affairs Committee, according to a new statement from the committee.\nAfter Huang’s testimony on Tuesday, Committee Chairman Brian Mast (a Republican) criticiz",
+      "summary": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.\n“I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a g",
       "importance": 2.2,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 16:45:11 +0000"
+      "published": "Sun, 06 Dec 2026 20:29:22 +0000"
     },
     {
-      "id": "9926459b9adc0e53",
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Britain’s spy chief warned Saturday of “potentially catastrophic risks” surrounding artificial intelligence and said that the world should prepare for “a period of broad, complex cyber disruption ahead.”\nIn a speech at the Doha Forum, the head of the U.K.’s foreign intelligence agency, Blaise Metrew",
-      "importance": 2.0,
+      "id": "e6b718ed38596bed",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”\n“I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s always best to look at the data,” Spero wrote on X.\nIn fact, ",
+      "importance": 2.2,
       "matched": [],
-      "published": "Sat, 05 Dec 2026 18:48:22 +0000"
+      "published": "Sun, 06 Dec 2026 16:32:36 +0000"
     }
   ]
 }

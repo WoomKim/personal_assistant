@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T11:56:09.364870+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers」입니다.",
+  "stats": {
+    "collected": 10,
+    "summarized": 10,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "def52dc26a1174f6",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.\nAn open-source honeypot system called ArtexPot can counter autonomous attacks using the ARTEX AI pentesting fra",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 16:27:55 -0500"
+    },
+    {
+      "id": "aed2d28d20a6af93",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.\nThe company is one of the largest property and casualty insurers in the United State",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 16:01:30 -0500"
+    },
+    {
+      "id": "79b7166fde9a4797",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Insurance giant Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.\nPrincipal provides retirement plans, insurance, and investment management services to approximately 83",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 13:36:49 -0500"
+    },
+    {
+      "id": "af6bbfa027ecd5ce",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.\nIn a public service announcement published Saturday, the F",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 12:23:14 -0500"
+    },
+    {
+      "id": "3873e33ee28e048a",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.\nThe firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used s",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 10:13:25 -0500"
+    },
+    {
+      "id": "e9a5d0e989d3121e",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "6th December 2026 - Link Blog\nDatasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6). Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databa",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-06T21:40:29+00:00"
+    },
+    {
+      "id": "f336363ab7e2cf44",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation.\nThe startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its a",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 21:42:49 +0000"
+    },
+    {
+      "id": "1280a6591c246337",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.\nSNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezi",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 21:03:40 +0000"
+    },
+    {
+      "id": "ab3860f6a0d5d819",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.\n“I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a g",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 20:29:22 +0000"
+    },
+    {
+      "id": "e6b718ed38596bed",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”\n“I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s always best to look at the data,” Spero wrote on X.\nIn fact, ",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 16:32:36 +0000"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "e9a5d0e989d3121e",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "6th December 2026 - Link Blog\nDatasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6). Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databa",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-06T21:40:29+00:00"
+    },
+    {
+      "id": "def52dc26a1174f6",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.\nAn open-source honeypot system called ArtexPot can counter autonomous attacks using the ARTEX AI pentesting fra",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 16:27:55 -0500"
+    },
+    {
+      "id": "aed2d28d20a6af93",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.\nThe company is one of the largest property and casualty insurers in the United State",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 16:01:30 -0500"
+    },
+    {
+      "id": "79b7166fde9a4797",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Insurance giant Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.\nPrincipal provides retirement plans, insurance, and investment management services to approximately 83",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 13:36:49 -0500"
+    },
+    {
+      "id": "af6bbfa027ecd5ce",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.\nIn a public service announcement published Saturday, the F",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 12:23:14 -0500"
+    },
+    {
+      "id": "3873e33ee28e048a",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.\nThe firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used s",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 10:13:25 -0500"
+    },
+    {
+      "id": "f336363ab7e2cf44",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation.\nThe startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its a",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 21:42:49 +0000"
+    },
+    {
+      "id": "1280a6591c246337",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.\nSNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezi",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 21:03:40 +0000"
+    },
+    {
+      "id": "ab3860f6a0d5d819",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.\n“I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a g",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 20:29:22 +0000"
+    },
+    {
+      "id": "e6b718ed38596bed",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”\n“I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s always best to look at the data,” Spero wrote on X.\nIn fact, ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 06 Dec 2026 16:32:36 +0000"
+    }
+  ]
+}
