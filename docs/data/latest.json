@@ -1,245 +1,572 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T11:56:09.364870+09:00",
-  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers」입니다.",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:20:43.577426+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds One Known Exploited Vulnerability to Catalog」입니다.",
   "stats": {
-    "collected": 10,
-    "summarized": 10,
+    "collected": 37,
+    "summarized": 37,
     "picked": 10,
     "llm": "live"
   },
   "items": [
     {
-      "id": "def52dc26a1174f6",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "source": "BleepingComputer",
+      "id": "13730fa1db248c0d",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
       "category": "security",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.\nAn open-source honeypot system called ArtexPot can counter autonomous attacks using the ARTEX AI pentesting fra",
+      "summary": "CISA Adds One Known Exploited Vulnerability to Catalog\nCISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-s",
       "why": "",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sun, 06 Dec 2026 16:27:55 -0500"
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 26 12:00:00 +0000"
     },
     {
-      "id": "aed2d28d20a6af93",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
+      "id": "96c0b2e9bea558cc",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.\nThe company is one of the largest property and casualty insurers in the United State",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\"Succe",
       "why": "",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sun, 06 Dec 2026 16:01:30 -0500"
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 18:26:26 +0530"
     },
     {
-      "id": "79b7166fde9a4797",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
+      "id": "21cec637880ad0d7",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "Insurance giant Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.\nPrincipal provides retirement plans, insurance, and investment management services to approximately 83",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\nA specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other inte",
       "why": "",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sun, 06 Dec 2026 13:36:49 -0500"
+      "importance": 3.4,
+      "matched": [
+        "zero-day",
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 11:46:21 +0530"
     },
     {
-      "id": "af6bbfa027ecd5ce",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
+      "id": "a8d91b3007eaadab",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.\nIn a public service announcement published Saturday, the F",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authen",
       "why": "",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sun, 06 Dec 2026 12:23:14 -0500"
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 11:12:14 +0530"
     },
     {
-      "id": "3873e33ee28e048a",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "id": "09617e01f3be70cd",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.\nThe firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used s",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.\nTracked as CVE-2026-125690, this maximum-severity vulnerability affects TeamViewer Remote, TeamViewer Tensor, and Te",
       "why": "",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Sun, 06 Dec 2026 10:13:25 -0500"
+      "importance": 3.4,
+      "matched": [
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 07:21:42 -0500"
     },
     {
-      "id": "e9a5d0e989d3121e",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "id": "b9c85b8a18820152",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "DoorDash and Instinct, a buzzy startup that makes an AI agent, have teamed up to bring a new layer of automation to deliveries.\nInstinct CEO Noah Shinn announced the partnership online on Monday. “We’re partnering with @DoorDash, so your Instinct can order from restaurants, grocery stores, and retai",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Mon, 07 Dec 2026 23:21:34 +0000"
+    },
+    {
+      "id": "a941d232ddf26b17",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "6th December 2026 - Link Blog\nDatasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6). Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databa",
+      "summary": "7th December 2026 - Link Blog\nThe LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7). I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.\nI demonstrate the ",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-06T21:40:29+00:00"
+      "published": "2026-12-07T23:57:32+00:00"
     },
     {
-      "id": "f336363ab7e2cf44",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch AI",
+      "id": "a465ea7fa9e60286",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
       "category": "ai",
-      "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation.\nThe startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its a",
+      "summary": "A web app for running live transcription through Cohere Transcribe 2\n7th December 2026\nCohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app ",
       "why": "",
-      "importance": 2.2,
+      "importance": 2.6,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 21:42:49 +0000"
+      "published": "2026-12-07T21:46:56+00:00"
     },
     {
-      "id": "1280a6591c246337",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch AI",
+      "id": "370e6ca039d198e7",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "Simon Willison",
       "category": "ai",
-      "summary": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.\nSNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezi",
+      "summary": "7th December 2026\n- Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who ch",
       "why": "",
-      "importance": 2.2,
+      "importance": 2.6,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 21:03:40 +0000"
+      "published": "2026-12-07T07:03:41+00:00"
     },
     {
-      "id": "ab3860f6a0d5d819",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch AI",
+      "id": "21811669dfc5d265",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
       "category": "ai",
-      "summary": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.\n“I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a g",
+      "summary": "7th December 2026 - Link Blog\nLLM UI Smells & How to Avoid Them (via) Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that sh",
       "why": "",
-      "importance": 2.2,
+      "importance": 2.6,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 20:29:22 +0000"
-    },
-    {
-      "id": "e6b718ed38596bed",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”\n“I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s always best to look at the data,” Spero wrote on X.\nIn fact, ",
-      "why": "",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Sun, 06 Dec 2026 16:32:36 +0000"
+      "published": "2026-12-07T05:33:18+00:00"
     }
   ],
   "all_items": [
     {
-      "id": "e9a5d0e989d3121e",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "id": "13730fa1db248c0d",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds One Known Exploited Vulnerability to Catalog\nCISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-s",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "96c0b2e9bea558cc",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\"Succe",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 18:26:26 +0530"
+    },
+    {
+      "id": "21cec637880ad0d7",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\nA specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other inte",
+      "importance": 3.4,
+      "matched": [
+        "zero-day",
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 11:46:21 +0530"
+    },
+    {
+      "id": "a8d91b3007eaadab",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authen",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 11:12:14 +0530"
+    },
+    {
+      "id": "09617e01f3be70cd",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.\nTracked as CVE-2026-125690, this maximum-severity vulnerability affects TeamViewer Remote, TeamViewer Tensor, and Te",
+      "importance": 3.4,
+      "matched": [
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 07:21:42 -0500"
+    },
+    {
+      "id": "b9c85b8a18820152",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "DoorDash and Instinct, a buzzy startup that makes an AI agent, have teamed up to bring a new layer of automation to deliveries.\nInstinct CEO Noah Shinn announced the partnership online on Monday. “We’re partnering with @DoorDash, so your Instinct can order from restaurants, grocery stores, and retai",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Mon, 07 Dec 2026 23:21:34 +0000"
+    },
+    {
+      "id": "20a6c5ae21f5ffdb",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has added a Microsoft Azure API Management flaw to its Known Exploited Vulnerabilities (KEV) catalog.\nTracked as CVE-2026-139934 (CVSS score of 9.8), the critical-severity flaw is described as an incorrect authorization that could be exp",
+      "importance": 3.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 07 Dec 2026 11:03:36 +0000"
+    },
+    {
+      "id": "a941d232ddf26b17",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "6th December 2026 - Link Blog\nDatasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6). Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databa",
+      "summary": "7th December 2026 - Link Blog\nThe LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7). I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.\nI demonstrate the ",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-06T21:40:29+00:00"
+      "published": "2026-12-07T23:57:32+00:00"
     },
     {
-      "id": "def52dc26a1174f6",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "source": "BleepingComputer",
+      "id": "a465ea7fa9e60286",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "A web app for running live transcription through Cohere Transcribe 2\n7th December 2026\nCohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app ",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-07T21:46:56+00:00"
+    },
+    {
+      "id": "370e6ca039d198e7",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "7th December 2026\n- Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who ch",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-07T07:03:41+00:00"
+    },
+    {
+      "id": "21811669dfc5d265",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "7th December 2026 - Link Blog\nLLM UI Smells & How to Avoid Them (via) Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that sh",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-07T05:33:18+00:00"
+    },
+    {
+      "id": "d045c31613bfc344",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.\nAn open-source honeypot system called ArtexPot can counter autonomous attacks using the ARTEX AI pentesting fra",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\"\nAccording to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\"",
       "importance": 2.4,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 16:27:55 -0500"
+      "published": "Mon, 07 Dec 2026 23:20:04 +0530"
     },
     {
-      "id": "aed2d28d20a6af93",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
+      "id": "2859342fb0cec9d5",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.\nThe company is one of the largest property and casualty insurers in the United State",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.\nWhat's worth paying atten",
       "importance": 2.4,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 16:01:30 -0500"
+      "published": "Mon, 07 Dec 2026 21:42:42 +0530"
     },
     {
-      "id": "79b7166fde9a4797",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
+      "id": "138887a2efe225e6",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "Insurance giant Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.\nPrincipal provides retirement plans, insurance, and investment management services to approximately 83",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection.\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts th",
       "importance": 2.4,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 13:36:49 -0500"
+      "published": "Mon, 07 Dec 2026 19:14:30 +0530"
     },
     {
-      "id": "af6bbfa027ecd5ce",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
+      "id": "ec95402e44e0fdfc",
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.\nIn a public service announcement published Saturday, the F",
+      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\"Poland was ruled for yea",
       "importance": 2.4,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 12:23:14 -0500"
+      "published": "Mon, 07 Dec 2026 17:09:40 +0530"
     },
     {
-      "id": "3873e33ee28e048a",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "source": "BleepingComputer",
+      "id": "a4330164b88186ce",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.\nThe firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used s",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.",
       "importance": 2.4,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 10:13:25 -0500"
+      "published": "Mon, 07 Dec 2026 13:58:10 +0530"
     },
     {
-      "id": "f336363ab7e2cf44",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "id": "6a72d12fd233fffc",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services.\nAARP is a U.S. nonprofit, nonpartisan organization that advocates for the interests of Americans ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 20:25:53 -0500"
+    },
+    {
+      "id": "6f738bba5922a48e",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.\nThe campaign uses malicious GitHub repositories with artificially inflated star counts to promote fraudulent software downlo",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 17:32:02 -0500"
+    },
+    {
+      "id": "cf2ee3bf2ebd8072",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers.\nIn a notice published yesterday, the company said that the attackers leveraged the flaws to breach containers in the Gwangju region.\nThe first intrusion at",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 17:15:18 -0500"
+    },
+    {
+      "id": "cc94864bdd52d73a",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend.\nThe incident occurred in the early hours of December 6, and after identifying it, the company ran a full system verification and started assessing the impact on bu",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 15:30:40 -0500"
+    },
+    {
+      "id": "4f7e68e6c7ce423f",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.\nHashiCorp is a major cloud infrastructure and cybersecurity software company that IBM acquired in Fe",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 13:25:28 -0500"
+    },
+    {
+      "id": "cfee0fa1eeb2844b",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "GTA VI launched on November 19 and by December 1, it was already a widely exploited cybercrime lure. A 10-minute search surfaced 36 unique malicious and highly suspicious domains related to GTA VI.\nWhat struck us wasn’t the volume, but the variety: fake cloud gaming platforms, cryptocurrency presale",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 10:00:10 -0500"
+    },
+    {
+      "id": "a127ecd0208e7cd4",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.\nDoorDash has not disclosed the number of affected users, while HIBP's verification confirmed the data's authenticity and that it was not rec",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 09:51:42 -0500"
+    },
+    {
+      "id": "40bcf391c440e771",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Harness Adapters for All, Now!\nThe community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "9b4ea3bd6d90950a",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation.\nThe startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its a",
+      "summary": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.”\nNow, that nonpublic agreement is attracting new scrutiny because of its connection to possible expor",
       "importance": 2.2,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 21:42:49 +0000"
+      "published": "Mon, 07 Dec 2026 21:23:35 +0000"
     },
     {
-      "id": "1280a6591c246337",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "id": "9c635c989ec3f529",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.\nSNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezi",
+      "summary": "As music-streaming platforms take a hard stance against AI-generated music, creation platform Suno is pushing for a distinction between songs generated entirely by AI and those created with some human involvement. The startup said on Monday it plans to introduce a new label that shows some level of ",
       "importance": 2.2,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 21:03:40 +0000"
+      "published": "Mon, 07 Dec 2026 20:00:00 +0000"
     },
     {
-      "id": "ab3860f6a0d5d819",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "id": "01fef3f40621ebba",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.\n“I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a g",
+      "summary": "OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing that it had no legal duty to alert law enforcement to shooter Jesse Van Rootselaar’s interactions with ChatGPT or her criminal acts, according to newly unredacted court filings made public on Mon",
       "importance": 2.2,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 20:29:22 +0000"
+      "published": "Mon, 07 Dec 2026 15:47:33 +0000"
     },
     {
-      "id": "e6b718ed38596bed",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "id": "f2ab25699fe3d61a",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”\n“I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s always best to look at the data,” Spero wrote on X.\nIn fact, ",
+      "summary": "Tesla said on Monday that talks to merge with Elon Musk’s other company, SpaceX, have fallen through due to disagreements over valuations.\nThe company said in a regulatory filing that it is dissolving a committee that it had set up in October to navigate the merger. At that time, the two companies’ ",
       "importance": 2.2,
       "matched": [],
-      "published": "Sun, 06 Dec 2026 16:32:36 +0000"
+      "published": "Mon, 07 Dec 2026 14:09:15 +0000"
+    },
+    {
+      "id": "db6646c43b593761",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version. It also launched a new Nano version of the model with 450 million parameters, which can run on consumer devices.\nThe company released it",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "id": "713b61aeaf8082df",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Cybersecurity is going through a rough patch. In recent months, concerns have mounted over the potential weaponization of AI by cybercriminals and fears have arisen over what new kinds of attacks might mean for legacy encryption systems. Much of the internet’s security infrastructure seems poised fo",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "id": "7c6e87c8ffebf590",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "AI’s cryptography scare exposed a communication problem that isn’t going away\nA week of secrecy, speculation, and contradictory claims about AI’s ability to break encryption made it nearly impossible to know how worried we should be.\nThis story originally appeared in The Algorithm, our weekly newsle",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 18:28:21 +0000"
+    },
+    {
+      "id": "c3e2f9fc7676d657",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "OpenAI’s chief scientist: “We must establish a stopping point”\nA conversation with Jakub Pachocki about his big new idea for enforcing an AI slow down between rival labs—and why he thinks setting limits is so urgent.\nEach time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worri",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 11:21:08 +0000"
+    },
+    {
+      "id": "770d9dc18d4eb772",
+      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+      "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Cybersecurity startup Method Security has raised $140 million in a Series B funding round that brings the total raised by the company to $166 million and its valuation to $1.4 billion.\nThe new investment round was led by Elad Gil and Thrive Capital, with additional support from 137 Ventures, Andrees",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 14:26:42 +0000"
+    },
+    {
+      "id": "b9d4193a2377062f",
+      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+      "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "The US Department of Justice (DOJ) has issued guidance outlining how prosecutors will assess companies’ security controls and oversight mechanisms in cases involving AI misconduct.\nThe guidance, issued last week, was developed in coordination with the department’s Super Intelligence (SI) Task Force ",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 13:25:47 +0000"
+    },
+    {
+      "id": "7e60609c372dfc05",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Houston-based NRG Energy has told the SEC that hackers stole company data, including the personal information of its customers and prospective customers.\nAccording to NRG, the compromised information may include names, addresses, and dates of birth. There is no evidence at this time that financial o",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 12:49:10 +0000"
+    },
+    {
+      "id": "d3d95ed5dab4dd97",
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Mixpanel has reset customer and internal credentials in response to unauthorized activity involving customer accounts.\nA digital analytics platform, Mixpanel delivers real-time visibility into user engagement and retention, providing event tracking, retention analysis, user segmentation, and funnel ",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 12:00:38 +0000"
+    },
+    {
+      "id": "ade8d39d12cc983f",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Threat actors have been exploiting two critical-severity vulnerabilities in Ping Identity PingIDM (formerly ForgeRock Identity Management), the US cybersecurity agency CISA warns.\nThe PingIDM platform is used for identity management across user account lifecycles, and synchronization, reconciliation",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 07 Dec 2026 10:49:47 +0000"
     }
   ]
 }
