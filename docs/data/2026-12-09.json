@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:15:55.901986+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Malcolm」입니다.",
+  "stats": {
+    "collected": 40,
+    "summarized": 40,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "56266a2bf3d5ce1d",
+      "title": "CISA Malcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.\nThe following versions of CISA Malcolm are affected:\n- Malcolm <=v26.10.0 (CVE-2026-1176",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "7da7fdd2dbb6e455",
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens Desigo CC, Siveillance Control\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnera",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "95c9b5a17f756fe7",
+      "title": "CEFALY Connected",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CEFALY Connected\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device.\nThe following versions of CEFALY Connected are affected:\n- Connected vers:all/* (CVE-2026-3414)\nBackground\n- Critical Inf",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "33145c7fa3e2425c",
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens Industrial Edge Management Pro/Virtual\nSummary\nSiemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the f",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "a1a2256693cab4e7",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "category": "security",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v",
+      "why": "",
+      "importance": 3.8,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Wed, 09 Dec 2026 00:42:14 +0000"
+    },
+    {
+      "id": "5af4c6f83df1231b",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky\n9th December 2026\ndbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky’s AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-09T04:01:29+00:00"
+    },
+    {
+      "id": "bbf2210fd873f436",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "8th December 2026 - Link Blog\nThe Datasette JSON API (Datasette Advent Day 8). A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your b",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-08T23:58:28+00:00"
+    },
+    {
+      "id": "dc10e040f6b52737",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "8th December 2026 - Link Blog\nEarshot: speech to text that stays on your device (via) I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a brow",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-08T22:38:00+00:00"
+    },
+    {
+      "id": "ae2745b244287793",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "8th December 2026\nStarting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n— Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis\nRecent a",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-08T19:17:25+00:00"
+    },
+    {
+      "id": "7f54199f24ceec73",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval\n📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results\nToday, we’re introducing SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for train",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 20:06:21 GMT"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "56266a2bf3d5ce1d",
+      "title": "CISA Malcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.\nThe following versions of CISA Malcolm are affected:\n- Malcolm <=v26.10.0 (CVE-2026-1176",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "7da7fdd2dbb6e455",
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens Desigo CC, Siveillance Control\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnera",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "95c9b5a17f756fe7",
+      "title": "CEFALY Connected",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CEFALY Connected\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device.\nThe following versions of CEFALY Connected are affected:\n- Connected vers:all/* (CVE-2026-3414)\nBackground\n- Critical Inf",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "33145c7fa3e2425c",
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens Industrial Edge Management Pro/Virtual\nSummary\nSiemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the f",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "a1a2256693cab4e7",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "category": "security",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v",
+      "importance": 3.8,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Wed, 09 Dec 2026 00:42:14 +0000"
+    },
+    {
+      "id": "2da8441cf1ff46d0",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git se",
+      "importance": 3.4,
+      "matched": [
+        "prompt injection"
+      ],
+      "published": "Tue, 08 Dec 2026 22:11:03 +0530"
+    },
+    {
+      "id": "053de5e9cbbec0b3",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the ",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 2026 16:50:18 +0530"
+    },
+    {
+      "id": "2bc4ae3d49c21a0f",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts.\nThe attacker modified the promotional notice feeds to execute malicious JavaScript in the browser by injecting unescaped content",
+      "importance": 3.4,
+      "matched": [
+        "supply chain"
+      ],
+      "published": "Tue, 08 Dec 2026 15:55:48 -0500"
+    },
+    {
+      "id": "68d3a67cdbd4ceee",
+      "title": "Siemens Mendix OIDC Provider",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens Mendix OIDC Provider\nSummary\nMendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions.\nThe following versions of Siemens",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "d5543be50fe9abfc",
+      "title": "Hitachi Energy RTU500 series CMU",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Hitachi Energy RTU500 series CMU\nSummary\nHitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "e6916d1668e271f7",
+      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Microsoft’s December 2026 Patch Tuesday updates fix more than 1,300 vulnerabilities across the company’s products.\nOf the total of 1,329 CVEs specific to Microsoft products, 811 affect Windows and 220 affect Office. More than 100 flaws have been fixed in SQL Server, and 78 in Developer Tools.\nThe li",
+      "importance": 3.0,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Tue, 08 Dec 2026 18:58:50 +0000"
+    },
+    {
+      "id": "5af4c6f83df1231b",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky\n9th December 2026\ndbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky’s AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-09T04:01:29+00:00"
+    },
+    {
+      "id": "bbf2210fd873f436",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "8th December 2026 - Link Blog\nThe Datasette JSON API (Datasette Advent Day 8). A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your b",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-08T23:58:28+00:00"
+    },
+    {
+      "id": "dc10e040f6b52737",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "8th December 2026 - Link Blog\nEarshot: speech to text that stays on your device (via) I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a brow",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-08T22:38:00+00:00"
+    },
+    {
+      "id": "ae2745b244287793",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "8th December 2026\nStarting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n— Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis\nRecent a",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-08T19:17:25+00:00"
+    },
+    {
+      "id": "2e324e0132d8fdfa",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.\n\"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 10:22:38 +0530"
+    },
+    {
+      "id": "7553aa309634ed79",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 19:01:48 +0530"
+    },
+    {
+      "id": "a4097a314387145b",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspi",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 18:20:20 +0530"
+    },
+    {
+      "id": "6e42c3d280e3a07d",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "TL;DR\n- AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n- Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n- See what y",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 17:09:46 +0530"
+    },
+    {
+      "id": "ef865790853a259a",
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay a",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 16:19:13 +0530"
+    },
+    {
+      "id": "8ca80c056943778e",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing co",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 14:18:17 +0530"
+    },
+    {
+      "id": "d889040e26031521",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC).\nThe restrictions come after Anthropic and OpenAI an",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 17:56:57 -0500"
+    },
+    {
+      "id": "dfc49212c98e4535",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution.\nThe campaign occurred between October 4 and 9 and targeted a U.S. logistics company, a multinational insurance comp",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 17:26:09 -0500"
+    },
+    {
+      "id": "22e2fb28a2b55c54",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders.\nThe company said it detected unauthorized third-party access to certain PTx business and manufacturing systems on Novemb",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 16:55:55 -0500"
+    },
+    {
+      "id": "4cbac8b793340025",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes.\nIf you are running Windows 10 Enterprise LTSC or are enrolled in the ESU program, you can install this update as normal by goi",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 14:55:16 -0500"
+    },
+    {
+      "id": "8eda00cb7d4dd311",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and several other online systems offline since last week, citing \"emergency maintenance.\"\nThe outage began shortly after Texas residents reported that their accounts had been hijacked overnight.\nSystems offline since last",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 14:34:56 -0500"
+    },
+    {
+      "id": "2ce83e887d1b3d25",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days By Lawrence Abrams December 8, 2026 02:03 PM 0 Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 14:03:53 -0500"
+    },
+    {
+      "id": "7487c4e4811f333a",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers.\nThis activity remains hidden from the victim, as nothing appears on the user’s physical screen.\nResearchers at Jamf Threa",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 13:55:03 -0500"
+    },
+    {
+      "id": "7f54199f24ceec73",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval\n📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results\nToday, we’re introducing SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for train",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 20:06:21 GMT"
+    },
+    {
+      "id": "58b934a41ffdc688",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Post-quantum SSH on the Hub\nOn Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account.\nWho is affecte",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "8f283be08d28c7cc",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "The abrupt end of the Tesla-SpaceX merger talks exposed the limits of Elon Musk’s efforts to bring his sprawling and often overlapping business empire under one roof.\nThe strategic logic of combining Musk’s two tech conglomerates, which already swap resources, was easy for shareholders to grasp. Tes",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 23:54:44 +0000"
+    },
+    {
+      "id": "20245a4e49f54061",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models.\n“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X “Place legal limits on the development and use of the most dangerous AI capabilities.”\nThe need has become urgent because the",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 23:06:51 +0000"
+    },
+    {
+      "id": "ca039f23cbf95d0c",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a useful coworker? It’s one of the most bedeviling questions in enterprise AI, and it’s inspiring a new generation of startups to reexamine the fundamental elements of model training in search of changes ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 20:32:13 +0000"
+    },
+    {
+      "id": "cc13536b529a3f25",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "For those who can’t help comparing the Nvidia scandal to the Enron scandal of yesteryear, there’s an interesting historical connection between the two companies.\nOn November 29, 2001, a few months after Enron CEO Jeffrey Skilling suddenly resigned and the company disclosed an SEC investigation, Enro",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 20:08:46 +0000"
+    },
+    {
+      "id": "0c74f7b722d83b2b",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As anxieties swirl about the potential weaponization of AI, Anthropic has made the decision to prohibit users from deploying Claude to research vulnerabilities in widely used encryption standards.\nThe company said Tuesday that the new guardrails are in effect in Mythos 5.2, Opus 5.5, and Fable 5.2, ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 19:45:07 +0000"
+    },
+    {
+      "id": "ccbd5e3cd6876cc5",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "There are a number of ways to keep up with news, blogs, podcasts, and more, but dedicated news junkies still often turn to RSS readers to build their own information universe around the sites, writers, and creators that matter most to them. A new app called Quiver aims to modernize that experience b",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 18:04:02 +0000"
+    },
+    {
+      "id": "fe45116b5387f054",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Canva on Tuesday released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs. The launch comes after the design software company laid off 22% of its staff and cut its growth projection for the year as AI upe",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "id": "ff8d7327501c960d",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Federal prosecutors in New York have unsealed a new indictment against three men charged with diverting Nvidia GPUs to Megaspeed for use in China, bringing the most aggressive charges made so far in connection with the scandal that has consumed Nvidia for the past month.\nAccording to the indictment,",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 17:00:38 +0000"
+    },
+    {
+      "id": "aba798d2b850f203",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "The creator of Pokémon Go has built an AI model that mirrors the real world\nVega, from Niantic Spatial, turns camera and sensor data into a constantly updating 3D map. It could help robots find their way around.\nNiantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "d366bcc090590666",
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Applied AI cybersecurity startup Kora Security has emerged from stealth mode with $20 million in seed funding to build, deploy, and manage agents for enterprise security teams.\nThe investment round was led by Team8 and Striker, with additional support from multiple high-profile angel investors.\nFoun",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Tue, 08 Dec 2026 16:29:40 +0000"
+    }
+  ]
+}
