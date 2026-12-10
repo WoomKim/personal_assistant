@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T19:06:09.064734+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds Six Known Exploited Vulnerabilities to Catalog」입니다.",
+  "stats": {
+    "collected": 40,
+    "summarized": 40,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "3748abd0ec64ba6e",
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds Six Known Exploited Vulnerabilities to Catalog\nCISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability\n- CVE-2026-52910 Linux Kern",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 09 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "d3b1f6b9d9fc5aac",
+      "title": "Siemens Industrial Edge",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens Industrial Edge\nSummary\nSiemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "921bc8301b099a2b",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.\nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affec",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Thu, 10 Dec 2026 12:57:01 +0530"
+    },
+    {
+      "id": "5023c3acf983c4e7",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The a",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Thu, 10 Dec 2026 12:11:22 +0530"
+    },
+    {
+      "id": "d9556e38583ac45e",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardra",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "actively exploited",
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 2026 11:55:53 +0530"
+    },
+    {
+      "id": "3db18b26568675d3",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "9th December 2026\n    \n      Release\n    \n    datasette-llama-server-mac 1.1.1a0\n    — llama-server Apple Silicon packaged for Datasette Agent\n  \nA cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner i",
+      "why": "",
+      "importance": 3.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "2026-12-09T22:58:54+00:00"
+    },
+    {
+      "id": "ea9365aaf40a5383",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back\nIt is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app that your team uses, let us show you how!\nFriday, 09:00. Three pull requests in cuga-agent sti",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 09 Dec 2026 17:04:49 GMT"
+    },
+    {
+      "id": "26005cd2c688a9cc",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Can Your Agent's Memory Find the Answer? Introducing recall-eval\nCoding agents are goldfish, and memory tools keep them consistent between sessions. To improve our own, funes, we needed a benchmark.\nLongMemEval was not a good fit: it is built from chat histories, while a coding agent's sessions are ",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 09 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "9577030bdaf7c4d4",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "10th December 2026\nIf the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and ",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-10T07:35:15+00:00"
+    },
+    {
+      "id": "71ed6a6ef600c2e7",
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "10th December 2026 - Link Blog\nPSF Fundraiser campaign for 2026. Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!\nHere's mine - I decided to recreate myself as a karaoke snake:\nGreat work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You sh",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-10T01:39:20+00:00"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "3748abd0ec64ba6e",
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds Six Known Exploited Vulnerabilities to Catalog\nCISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability\n- CVE-2026-52910 Linux Kern",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 09 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "d3b1f6b9d9fc5aac",
+      "title": "Siemens Industrial Edge",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens Industrial Edge\nSummary\nSiemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "3db18b26568675d3",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "9th December 2026\n    \n      Release\n    \n    datasette-llama-server-mac 1.1.1a0\n    — llama-server Apple Silicon packaged for Datasette Agent\n  \nA cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner i",
+      "importance": 3.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "2026-12-09T22:58:54+00:00"
+    },
+    {
+      "id": "921bc8301b099a2b",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.\nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affec",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Thu, 10 Dec 2026 12:57:01 +0530"
+    },
+    {
+      "id": "5023c3acf983c4e7",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The a",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Thu, 10 Dec 2026 12:11:22 +0530"
+    },
+    {
+      "id": "d9556e38583ac45e",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardra",
+      "importance": 3.4,
+      "matched": [
+        "actively exploited",
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 2026 11:55:53 +0530"
+    },
+    {
+      "id": "226662514f447c08",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS S",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 2026 11:50:08 +0530"
+    },
+    {
+      "id": "c7bf1a67ef6eb771",
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.\nTracked as CVE-2026-131530, the vulnerability stems from insufficient protections in the email header parsing logic and can be exploited by send",
+      "importance": 3.4,
+      "matched": [
+        "zero-day",
+        "actively exploited",
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 2026 04:44:22 -0500"
+    },
+    {
+      "id": "e25416299ef791a7",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday.\nTracked as CVE-2026-142748, this security flaw was discovered by Searchlight Cyber's Adam Kues in the ASP.NET Framework and Microso",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 2026 02:35:31 -0500"
+    },
+    {
+      "id": "ec4d3306f132410f",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.\nThe attack starts on a website showing cryptocurrency prices, where users are displayed a fake CAPTCHA challe",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 09 Dec 2026 15:11:08 -0500"
+    },
+    {
+      "id": "81dfed710ef942cc",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.\nThe flaw is in the HTTP kernel driver (http",
+      "importance": 3.4,
+      "matched": [
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Wed, 09 Dec 2026 10:52:58 -0500"
+    },
+    {
+      "id": "ea9365aaf40a5383",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back\nIt is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app that your team uses, let us show you how!\nFriday, 09:00. Three pull requests in cuga-agent sti",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 09 Dec 2026 17:04:49 GMT"
+    },
+    {
+      "id": "26005cd2c688a9cc",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Can Your Agent's Memory Find the Answer? Introducing recall-eval\nCoding agents are goldfish, and memory tools keep them consistent between sessions. To improve our own, funes, we needed a benchmark.\nLongMemEval was not a good fit: it is built from chat histories, while a coding agent's sessions are ",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 09 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "d4561b9aded02ba4",
+      "title": "Siemens Mendix Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens Mendix Runtime\nSummary\nThe products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected ",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 08 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "421b0cb417cb95d5",
+      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Cisco on Wednesday warned customers about a new exploited vulnerability found in Secure Email Gateway. This is the third Secure Email Gateway flaw known to have been targeted by threat actors since September.\nThe vulnerability, tracked as CVE-2026-131530 and described as a code injection issue, affe",
+      "importance": 3.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 2026 07:40:54 +0000"
+    },
+    {
+      "id": "9577030bdaf7c4d4",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "10th December 2026\nIf the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and ",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-10T07:35:15+00:00"
+    },
+    {
+      "id": "71ed6a6ef600c2e7",
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "10th December 2026 - Link Blog\nPSF Fundraiser campaign for 2026. Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!\nHere's mine - I decided to recreate myself as a karaoke snake:\nGreat work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You sh",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-10T01:39:20+00:00"
+    },
+    {
+      "id": "117679e4d11280e2",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "9th December 2026 - Link Blog\nRunning local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9). datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Da",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-09T23:56:27+00:00"
+    },
+    {
+      "id": "799ed3b92b4c701b",
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "9th December 2026\nThe llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.\nThe server also provides HTTP API endpoints for loading new mo",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-09T22:49:53+00:00"
+    },
+    {
+      "id": "9bb4bb039a5deb8e",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian stat",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 22:58:54 +0530"
+    },
+    {
+      "id": "948d6f5b32c2d03a",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.\nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debi",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 20:24:01 +0530"
+    },
+    {
+      "id": "8723576118b67902",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.\nThe malware has ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 19:57:04 +0530"
+    },
+    {
+      "id": "5c89b66aa0e548d8",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.\nThe escape worked in gVisor's default configur",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 18:10:00 +0530"
+    },
+    {
+      "id": "f42e019d3dca2558",
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices.\nIn a Windows service alert seen by BleepingComputer, Microsoft says this known issue affects Bluetooth Hands-Free Profile (HFP) fu",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 03:40:20 -0500"
+    },
+    {
+      "id": "081b0cf5ae6e8a5a",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The Texas Workforce Commission (TWC) has confirmed to BleepingComputer that it is responding to a \"cyber incident\", which has kept its unemployment benefits portal and several other online systems offline since last week.\nThe disruption followed reports from Texas residents that their accounts had b",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 03:01:11 -0500"
+    },
+    {
+      "id": "022dcbb719823460",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.\nHashiCorp develops software for automating and securing IT in",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 18:05:10 -0500"
+    },
+    {
+      "id": "c85185f570363ad8",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.\nIn the latest update on the incident, the company said that its forensic investigation confirmed that the attacker accessed a back-office database contai",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 15:57:15 -0500"
+    },
+    {
+      "id": "2a964702e794a8be",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU\nToday, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurat",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 09:18:08 GMT"
+    },
+    {
+      "id": "4fd2cc89ad01d2aa",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)\nDharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 19:14:53 GMT"
+    },
+    {
+      "id": "df4c6874f5362530",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "London-based hardware startup Nothing has been around for more than five years. In that time, it has released multiple smartphones, spun off a budget brand, and raised more than $450 million, reaching a $1.3 billion valuation. Now, with smartphone sales down and memory prices skyrocketing, the compa",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 02:00:00 +0000"
+    },
+    {
+      "id": "1a0feb354722ac3a",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Nvidia on Wednesday filed its official, delayed quarterly 10-Q report with the SEC and, as expected, its Risk Factors section was substantial. Nvidia issued 11 beefy risk factor warnings in this report, compared to the three it had from the previous quarter.\nEven more importantly, the tone of some o",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000"
+    },
+    {
+      "id": "a0d5e8bba767529f",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Much of the activity on the internet is increasingly being carried out by bots — some of it good but a lot of it bad. As bots take over the web, companies are struggling to tell the difference between inauthentic activity that is harmful to their interests (i.e. fraud) and the kind that is merely a ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 22:26:39 +0000"
+    },
+    {
+      "id": "0a521836f987a2ec",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed.\nWhile the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 mi",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 22:19:32 +0000"
+    },
+    {
+      "id": "151246065bbc30fc",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As the world waits for Nvidia’s delayed earnings report, the company has slipped in a surprising change to its executive salary.\nIn a new 8-K notice filed after the closing bell on Wednesday, the company announced that chief executive Jensen Huang’s salary would be reduced to $1 through the end of t",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 21:48:56 +0000"
+    },
+    {
+      "id": "950960376221d264",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Understanding what goes on inside a deep learning model remains a challenge. It gets more interesting when the fundamental building blocks of that model aren’t text.\nAs engineers work to put generative AI models in control of robots, they are finding new challenges in verifying that those machines w",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 21:17:22 +0000"
+    },
+    {
+      "id": "c8daf44ca4b775bf",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Big-tech hawk Senator Josh Hawley (R-MO) has introduced the Moratorium on AI Data Centers Act on Wednesday, taking a stance that diverges from many of his Republican colleagues.\n“We have seen a massive buildout of AI data centers in communities across the nation. Yet American families bear the burde",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 20:53:13 +0000"
+    },
+    {
+      "id": "35de322c1006cee4",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "If you’ve been paying attention to the AI boom, you might have heard founders and investors alike cite Jevons paradox, the idea that cheaper resources and more efficient use lead to increased consumption.\nThis idea has underpinned the entire AI infrastructure boom, a perceived inevitability that jus",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 20:04:30 +0000"
+    },
+    {
+      "id": "b098f669c844c1f5",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "A landmark report forecast AI doom by 2030. We checked if it’s on track\nThe technical forecasts in “AI 2027” are mostly accurate. But we’ll see if its wilder predictions are prescient or science fiction.\nIn April 2025, a nonprofit research group called the AI Futures Project released an influential ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 14:54:05 +0000"
+    },
+    {
+      "id": "967ee173229c6bb6",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Sponsored\nFraud prevention as a catalyst for growth\nAs fraud grows more sophisticated, organizations are using richer data and trusted identity to protect customers, reduce friction, and drive growth.\nIn partnership withPlaid\nAt financing platform Fundwell, the organization wanted to go beyond lendi",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 14:22:13 +0000"
+    },
+    {
+      "id": "e21152bc5a031d80",
+      "title": "The Hidden Cost of Bias in Cybersecurity",
+      "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "If you travel frequently like I do, you’ve probably noticed the same troubling trend that I have. Almost universally, when I travel somewhere, I notice how different each place is from how the media portray it. Beyond that, when I see reporting from somewhere I’m familiar with, I nearly always find ",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Wed, 09 Dec 2026 23:00:00 +0000"
+    }
+  ]
+}
