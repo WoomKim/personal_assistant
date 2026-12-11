@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:14:06.724643+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds Four Known Exploited Vulnerabilities to Catalog」입니다.",
+  "stats": {
+    "collected": 40,
+    "summarized": 40,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "2ab185040f3732ef",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds Four Known Exploited Vulnerabilities to Catalog\nCISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability\n- CVE-2026",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "13e6b789b77c0b8f",
+      "title": "Systerel S2OPC",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Systerel S2OPC\nSummary\nSuccessful exploitation of this vulnerability may allow an attacker to forge a discovery entry.\nThe following versions of Systerel S2OPC are affected:\n- S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466)\nBackground\n- Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transpo",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "9c1670c01a95be81",
+      "title": "Sunhillo Sureline",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device.\nThe following versions of Sunhillo Sureline are affected:\n- Sureline <9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "1108d4cb65c7c097",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Fri, 11 Dec 2026 14:49:37 +0530"
+    },
+    {
+      "id": "a51ebae2e51f3e13",
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by ",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Fri, 11 Dec 2026 12:36:30 +0530"
+    },
+    {
+      "id": "63f70c8cec8df998",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now it’s cracking down again, this time on agents. Noah Shinn, CEO of the AI startup Instinct, said the company’s personal agent will be removed from WhatsApp on",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 11 Dec 2026 07:41:20 +0000"
+    },
+    {
+      "id": "b8e631073d925bcb",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Instinct is bringing its AI agent to Google’s Messages app, where it will support RCS, or Rich Communication Services, the more modern texting standard that replaces SMS.\nThe buzzy AI startup, valued at $10 billion, now faces a host of competitors, including a $300 Muse-powered accessory from Meta, ",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Thu, 10 Dec 2026 16:39:55 +0000"
+    },
+    {
+      "id": "6e30fdad958ff321",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "11th December 2026 - Link Blog\nUnpatched critical vulnerabilities in orjson. Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. \nIf you use it to handle JSON from untrusted sources (a very comm",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-11T08:30:19+00:00"
+    },
+    {
+      "id": "64dd570942d21e98",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "10th December 2026 - Link Blog\nsqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10). I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's vi",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-10T23:29:13+00:00"
+    },
+    {
+      "id": "20a923da5f83d0c4",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "10th December 2026\nAs is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example:\nsqlite-utils create-table creatures.db \\\n  creatures id int",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-10T23:17:18+00:00"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "2ab185040f3732ef",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds Four Known Exploited Vulnerabilities to Catalog\nCISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability\n- CVE-2026",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "13e6b789b77c0b8f",
+      "title": "Systerel S2OPC",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Systerel S2OPC\nSummary\nSuccessful exploitation of this vulnerability may allow an attacker to forge a discovery entry.\nThe following versions of Systerel S2OPC are affected:\n- S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466)\nBackground\n- Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transpo",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "9c1670c01a95be81",
+      "title": "Sunhillo Sureline",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device.\nThe following versions of Sunhillo Sureline are affected:\n- Sureline <9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "1108d4cb65c7c097",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Fri, 11 Dec 2026 14:49:37 +0530"
+    },
+    {
+      "id": "a51ebae2e51f3e13",
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by ",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Fri, 11 Dec 2026 12:36:30 +0530"
+    },
+    {
+      "id": "9675ffafb6dabb79",
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equi",
+      "importance": 3.4,
+      "matched": [
+        "actively exploited",
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 10:33:54 +0530"
+    },
+    {
+      "id": "e05dc292a20c9694",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\nTracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.\n\"An improper authent",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 00:14:25 +0530"
+    },
+    {
+      "id": "781c85401a2df1e7",
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.\n\"An improper validation vulnerabili",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 2026 23:48:28 +0530"
+    },
+    {
+      "id": "5d221824c4b53e9f",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.\nTracked as CVE-2026-145717, the BIG-IP APM flaw affects instances with a configured Virtual Desktop Infrastructure (VDI) profile and allows unprivileged a",
+      "importance": 3.4,
+      "matched": [
+        "zero-day",
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 04:34:17 -0500"
+    },
+    {
+      "id": "2a67482d8c89ecf2",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.\nCybersecurity company SOCRadar discovered the server, which it says ex",
+      "importance": 3.4,
+      "matched": [
+        "ransomware"
+      ],
+      "published": "Thu, 10 Dec 2026 18:15:51 -0500"
+    },
+    {
+      "id": "1b4ba6ffeb552c2b",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.\nThe vulnerability is tracked as CVE-2026-0342 and stems from improper cryptographic signature verification in the software's Security Assertion Markup ",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 10 Dec 2026 17:37:40 -0500"
+    },
+    {
+      "id": "df5ee73f28a96a51",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Updated to add Microsoft's statement.\nMicrosoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks.\nAfter publishing this story, Microsoft confirmed to BleepingComputer that the ne",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Thu, 10 Dec 2026 15:18:19 -0500"
+    },
+    {
+      "id": "63f70c8cec8df998",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now it’s cracking down again, this time on agents. Noah Shinn, CEO of the AI startup Instinct, said the company’s personal agent will be removed from WhatsApp on",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 11 Dec 2026 07:41:20 +0000"
+    },
+    {
+      "id": "b8e631073d925bcb",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Instinct is bringing its AI agent to Google’s Messages app, where it will support RCS, or Rich Communication Services, the more modern texting standard that replaces SMS.\nThe buzzy AI startup, valued at $10 billion, now faces a host of competitors, including a $300 Muse-powered accessory from Meta, ",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Thu, 10 Dec 2026 16:39:55 +0000"
+    },
+    {
+      "id": "5e6ed66deb37afcc",
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "The database server has a management password built into the software, the same on every install. An attacker who can reach the port can use it to shut the server down. Alarm persistence or store-and-forward then stops silently, with no gateway log entry, and does not recover until the gateway resta",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "53777930c58a18b7",
+      "title": "Dynon SkyView HDX EFIS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product.\nThe following versions of Dynon SkyView HDX EFIS are affected:\n- SkyView HDX SV-HDX1100 <=1",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "11bf59710d5ada24",
+      "title": "Sungrow Logger1000A",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials.\nThe following versions of Sungrow Logger1000A are affected:\nBackground\n- Critical Infrastructur",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "968842a2ced480f2",
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Palo Alto Networks warns that a newly patched unauthenticated PAN-OS vulnerability has been exploited in the wild.\nDescribed as an improper validation of cryptographic signature issue in PAN-OS’s SAML authentication, the bug can be exploited via a crafted SAML response.\nTracked as CVE-2026-0342 (CVS",
+      "importance": 3.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 10:42:05 +0000"
+    },
+    {
+      "id": "4682b140e99c03d8",
+      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Microsoft on Thursday rolled out emergency patches for a high-severity vulnerability in Internet Information Services (IIS) that has been exploited as a zero-day.\nTracked as CVE-2026-105519 (CVSS score of 8.1), the flaw is described as an improper resolution of path equivalence that could allow unau",
+      "importance": 3.0,
+      "matched": [
+        "zero-day",
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 08:56:38 +0000"
+    },
+    {
+      "id": "6e30fdad958ff321",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "11th December 2026 - Link Blog\nUnpatched critical vulnerabilities in orjson. Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. \nIf you use it to handle JSON from untrusted sources (a very comm",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-11T08:30:19+00:00"
+    },
+    {
+      "id": "64dd570942d21e98",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "10th December 2026 - Link Blog\nsqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10). I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's vi",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-10T23:29:13+00:00"
+    },
+    {
+      "id": "20a923da5f83d0c4",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "10th December 2026\nAs is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example:\nsqlite-utils create-table creatures.db \\\n  creatures id int",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-10T23:17:18+00:00"
+    },
+    {
+      "id": "a10399d12c891ef2",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\nThe hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change a",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 13:43:21 +0530"
+    },
+    {
+      "id": "b8d2019336fb97bc",
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\nSome functions of the spyware, including message theft, were designed to su",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 12:49:57 +0530"
+    },
+    {
+      "id": "7a2c7fe020c7b7e6",
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\nThe kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes th",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 12:05:13 +0530"
+    },
+    {
+      "id": "66a252309adcfac1",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident.\nGitHub's cloud-based platform is used by more than 180 million developers who contribute to over 420 million code repositories, as well as more than 4 million organi",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 05:58:58 -0500"
+    },
+    {
+      "id": "432a74b117e669b4",
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update.\nWindows Hello is a built-in passwordless sign-in system that lets Windows users authenticate using facial recognit",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 03:23:15 -0500"
+    },
+    {
+      "id": "f905860283a33988",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.\nAccording to sources familiar with the incident cited by NBC News, the threat actors gained access to two internal USCYBERCOM network",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 02:04:46 -0500"
+    },
+    {
+      "id": "5e68968e1c4f5a10",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.\nThe malware was attributed to a new threat group tracked as STRUVITE by Dragos, an ind",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 16:38:10 -0500"
+    },
+    {
+      "id": "d144f5d457deb607",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "The Open Data Behind Nemotron Models\nExplore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face.\nTL;DR\n- Nemotron is among the industry’s most open model families, with Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each scoring 83",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 19:15:09 GMT"
+    },
+    {
+      "id": "cf110853a2fa5f53",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Training the next Olmo with Google Cloud TPUs\nIn collaboration with Google Cloud, we’re exploring how advances in model architecture, training methodology, and large-scale AI infrastructure can enable more capable and efficient open models.\nSince the first Olmo in February 2024, every Olmo release h",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 15:05:52 GMT"
+    },
+    {
+      "id": "349bca1a08ccae47",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Phonon TTS now speaks 15 languages\nIn October earlier this year, we released Phonon, a small text-to-speech (TTS) model that runs on your own device. Since then the Phonon models have passed one million downloads on Hugging Face.\nThe feedback from the community has been really positive, and today we",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "55e4423f901062cc",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "So much for Jensen Huang’s comeback. Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on Nov. 23. The rally that added nearly $1 trillion in value upon his reinstatement has all but vanished.\nThe company, unfortunately for its empl",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 00:55:42 +0000"
+    },
+    {
+      "id": "7c0c07d53168f8bf",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security.\nIn his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will ado",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 21:20:03 +0000"
+    },
+    {
+      "id": "8163b3f10519225d",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. Specifically, Klingner said his resignation was “because the company broke its promise not to develop AI for autonomous weapons” and because he is “alarmed at the reckless pace of AI development at ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 21:14:59 +0000"
+    },
+    {
+      "id": "b4e87c7f7e28aee3",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Google announced on Thursday that it’s making it easier to create and use skills in Chrome. Skills are essentially reusable sets of instructions that teach Gemini to perform specific tasks consistently. You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add r",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 18:49:39 +0000"
+    },
+    {
+      "id": "d484fb054af4e4f2",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Meta announced on Thursday that Muse is gaining new integrations with more business tools, including Adobe and HubSpot. The tech giant said it will also begin testing Muse in eligible Meta One professional subscription plans to give users more Muse usage and access to additional features.\nMuse alrea",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "id": "631b2c99e87605d5",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "We’re living in an age where anyone can ship an app over a weekend, but Sunflower’s new take on an AI-enhanced email experience has been more than two years in the making.\nOn Thursday, the startup is opening up its app publicly, offering a new take on an intelligent, personalized inbox that’s design",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Thu, 10 Dec 2026 15:20:13 +0000"
+    },
+    {
+      "id": "b002b83678acb386",
+      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Intel on Thursday detailed an attack method called Etherscape that lets a malicious cloud tenant take control of a physical server from an unprivileged virtual machine (VM) by exploiting vulnerabilities in network card drivers.\nIntel’s INT31 security research team presented the findings on Thursday ",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 09:33:14 +0000"
+    },
+    {
+      "id": "3ca338a17dbacf65",
+      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+      "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "A hack this fall of the FBI’s recruitment portal compromised the personal information of at least 100,000 people, including White House personnel, federal judges and congressional staff, and was the result of “extreme negligence,” a top House Democrat said in demanding that FBI Director Kash Patel t",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 08:15:39 +0000"
+    }
+  ]
+}
