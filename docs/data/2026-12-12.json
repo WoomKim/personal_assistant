@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:34:33.056591+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds One Known Exploited Vulnerability to Catalog」입니다.",
+  "stats": {
+    "collected": 33,
+    "summarized": 33,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "ba3f53ba5ba504f6",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds One Known Exploited Vulnerability to Catalog\nCISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability\nThis type of vulnerability is a fre",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "ebb69547bdd2af6d",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\nThe vulnerability in question is CVE-2026-140097 ",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 22:11:37 +0530"
+    },
+    {
+      "id": "84420e3b9d5b88c6",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\nThe vulnerability is a high-severity",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 19:07:18 +0530"
+    },
+    {
+      "id": "890cda0046bce597",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, ",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 11 Dec 2026 18:10:00 +0530"
+    },
+    {
+      "id": "b3ddc07874c36089",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\nAffected customers were notified yesterday, when the Microsoft-owned developer ",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "supply chain"
+      ],
+      "published": "Fri, 11 Dec 2026 17:30:03 +0530"
+    },
+    {
+      "id": "9d66665f419c7889",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "11th December 2026 - Link Blog\nAdding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11). The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds suppo",
+      "why": "",
+      "importance": 3.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "2026-12-11T23:52:35+00:00"
+    },
+    {
+      "id": "176d910dd2717b0b",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "11th December 2026\n    \n      Release\n    \n    datasette-graphql 3.2a0\n    — Datasette plugin providing an automatic GraphQL API for your SQLite databases\n  \n- Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose",
+      "why": "",
+      "importance": 3.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "2026-12-11T21:16:05+00:00"
+    },
+    {
+      "id": "51f2b3cffcab07e4",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?\nPart 2 of a blog series on how to build Agent Swarms from scratch. Read part 1.\nIn this series, we want to train agents to collaborate in multi-agent systems. We want to do it locally, and we want to do it cheaply,",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "cdb713280ca99257",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "11th December 2026 - Link Blog\nGPT-6.3 Astra (via) Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOpenAI's self-reported benchmarks are strong:\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fab",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-11T22:30:41+00:00"
+    },
+    {
+      "id": "347d71f1c41d10e8",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets\nToday we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute. Many jobs s",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "ba3f53ba5ba504f6",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds One Known Exploited Vulnerability to Catalog\nCISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability\nThis type of vulnerability is a fre",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "9d66665f419c7889",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "11th December 2026 - Link Blog\nAdding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11). The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds suppo",
+      "importance": 3.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "2026-12-11T23:52:35+00:00"
+    },
+    {
+      "id": "176d910dd2717b0b",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "11th December 2026\n    \n      Release\n    \n    datasette-graphql 3.2a0\n    — Datasette plugin providing an automatic GraphQL API for your SQLite databases\n  \n- Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose",
+      "importance": 3.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "2026-12-11T21:16:05+00:00"
+    },
+    {
+      "id": "ebb69547bdd2af6d",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\nThe vulnerability in question is CVE-2026-140097 ",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 22:11:37 +0530"
+    },
+    {
+      "id": "84420e3b9d5b88c6",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\nThe vulnerability is a high-severity",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Fri, 11 Dec 2026 19:07:18 +0530"
+    },
+    {
+      "id": "890cda0046bce597",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, ",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 11 Dec 2026 18:10:00 +0530"
+    },
+    {
+      "id": "b3ddc07874c36089",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\nAffected customers were notified yesterday, when the Microsoft-owned developer ",
+      "importance": 3.4,
+      "matched": [
+        "supply chain"
+      ],
+      "published": "Fri, 11 Dec 2026 17:30:03 +0530"
+    },
+    {
+      "id": "3dc86ab79ec490e7",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "German police have seized the dark web data leak and extortion sites of the Chaos ransomware operation, confirming that it is operated by the same cybercrime group previously known as BlackSuit and Royal.\nThe takedown occurred in November 2026 as part of an international law enforcement effort dubbe",
+      "importance": 3.4,
+      "matched": [
+        "ransomware"
+      ],
+      "published": "Fri, 11 Dec 2026 12:09:20 -0500"
+    },
+    {
+      "id": "51f2b3cffcab07e4",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?\nPart 2 of a blog series on how to build Agent Swarms from scratch. Read part 1.\nIn this series, we want to train agents to collaborate in multi-agent systems. We want to do it locally, and we want to do it cheaply,",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "3049ecb46af97488",
+      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation.\nLikely active since February 2025, Chaos has been operating under the ransomware-as-a-service (RaaS) model, targeting high-profile organizations worldwide. It was also linked to atta",
+      "importance": 3.0,
+      "matched": [
+        "ransomware"
+      ],
+      "published": "Fri, 11 Dec 2026 12:15:28 +0000"
+    },
+    {
+      "id": "54802469835836f7",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "category": "security",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a ",
+      "importance": 2.8,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 13:07:34 +0000"
+    },
+    {
+      "id": "cdb713280ca99257",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "11th December 2026 - Link Blog\nGPT-6.3 Astra (via) Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOpenAI's self-reported benchmarks are strong:\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fab",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-11T22:30:41+00:00"
+    },
+    {
+      "id": "9fa4544099130afd",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported una",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 16:23:27 +0530"
+    },
+    {
+      "id": "a998381d83f78eed",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\nOn one server, the first command came about a second after the server compiled the attackers' ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 15:40:06 +0530"
+    },
+    {
+      "id": "d304b035c868e58d",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\nBecause the code arrives from the operators, the backdoor's beha",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 15:14:28 +0530"
+    },
+    {
+      "id": "4de1312a6e4ea174",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.\nThe airline has suspended payment processing through APEXX and restricted online modifications to affected flight bookings ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 15:16:48 -0500"
+    },
+    {
+      "id": "30ed5b6cb3a677d4",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Article updated to include statement from Logitech.\nLogitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.\nLogitech has now confirmed to BleepingComp",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 14:28:28 -0500"
+    },
+    {
+      "id": "3e6a960f865fa76a",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as “very serious and powerful.”\nThe measure has temporarily rendered the Citizen Portal, PVS, and eDoklady unavailable.\n“The Citizen Portal, PVS and eDoklady are temporarily unavail",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 13:20:25 -0500"
+    },
+    {
+      "id": "77674185e21a0d08",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.\nResearchers at cybersecurity company Trail of Bits and OpenAI attempted",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 12:48:35 -0500"
+    },
+    {
+      "id": "8102d41cb9dfc3df",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Image-Line is urging FL Studio users to update after fixing a code execution flaw present in every version from FruityLoops 2.7 through FL Studio 2026.1.\nOpening a specially crafted project file is enough to run code on a user's computer.\nThe Belgian software company says it had never seen a malicio",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 12:30:58 -0500"
+    },
+    {
+      "id": "23ad25e8c43287ce",
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Your CFO approves a wire transfer from an airport lounge. The one-time passcode arrives by text, over a network your security team does not manage or control.\nMobile telecom carries every employee's calls, texts, passcodes and data, and records where each person has been.\nWork systems are regularly ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 10:01:11 -0500"
+    },
+    {
+      "id": "347d71f1c41d10e8",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets\nToday we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute. Many jobs s",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "cc07113791c63917",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "At a swanky venue on the top floor of San Francisco’s Ferry Building on Thursday, a small crowd of well-dressed onlookers erupted in applause after a robot delivered a salad to a woman’s table.\nThe salad delivery — and no, it was not a lobster salad — was meant to be more than a party trick. It was ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 00:11:21 +0000"
+    },
+    {
+      "id": "258b5fbced178844",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Good walls make good neighbors, the saying goes. Does it also hold for data centers?\nSpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers. The city’s mayor says the wall is meant to reduce noise, though the company has routinely t",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 20:57:05 +0000"
+    },
+    {
+      "id": "cae27a30d7f70750",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling.\nWhen Karman launched just over two years ago with a $4 million pre-seed round, it had its eye on replacing natural ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 16:10:27 +0000"
+    },
+    {
+      "id": "2d350c2846b78bde",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "U.S. officials and top AI companies are discussing what it would look like to nationalize AI in a way that might classify frontier research as a national security secret or require stricter federal oversight, Axios reports.\nThe problem is that many of the top researchers wouldn’t qualify for securit",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 16:05:06 +0000"
+    },
+    {
+      "id": "4733519b2d2525cd",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Yesterday, Nvidia CEO Jensen Huang appeared before U.S. lawmakers once again, this time in a classified hearing with the House Intelligence Committee. Because it’s classified, we don’t know exactly what was said, but the early responses from lawmakers seem almost catastrophically bad.\n“I don’t know ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 15:59:27 +0000"
+    },
+    {
+      "id": "b6eb3b962eace9aa",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Sponsored\nWhy dim software factories are the way forward\nHuman review can’t keep up with agents. A dim factory puts people where they matter and builds confidence in what ships.\nProvided bySonar\nIn the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fi",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 18:23:07 +0000"
+    },
+    {
+      "id": "0bfc6bbd43947e5f",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "GitHub has seen a massive surge in vulnerability report submissions in 2026, with bug bounty payouts already surpassing 2025’s total.\nBetween January 1 and November 30, 2026, GitHub handed out $967,280 in bounties, up from $756,278 throughout the entire 2025. It received 4,100 submissions across its",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 10:06:50 +0000"
+    },
+    {
+      "id": "4a02f970000f6943",
+      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders.\nThis week’s edition covers vulnerability research, emerging malware, data breaches, policy changes and o",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 15:25:18 +0000"
+    },
+    {
+      "id": "1e4f01741d7fcdfd",
+      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Many board members can tell you how much their organizations spend on cybersecurity. Fewer can tell you how long the business can keep operating if a critical system failed tomorrow. Or how long it would take to get those systems back up and running. Or what the cost to the business would ultimately",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 14:15:00 +0000"
+    },
+    {
+      "id": "2b7c6bbbd66de77b",
+      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "IBM (NYSE: IBM) is looking to capitalize on both sides of the quantum computing revolution, investing billions of dollars in developing increasingly powerful quantum computers while expanding its business helping organizations protect themselves against the threats the technology could eventually po",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "id": "6751ced816978c61",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "GitHub on Thursday announced that it has notified enterprise customers whose information was compromised in a cyberattack that came to light in May.\nThe Microsoft-owned company has completed its investigation and determined that hackers copied roughly 4,300 private internal repositories, approximate",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Fri, 11 Dec 2026 13:32:50 +0000"
+    }
+  ]
+}
