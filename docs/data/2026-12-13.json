@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T18:20:12.717594+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200」입니다.",
+  "stats": {
+    "collected": 10,
+    "summarized": 10,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "56a924eb7a65c88e",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant.\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBa",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 13 Dec 2026 11:44:43 +0530"
+    },
+    {
+      "id": "eb9f99f2e292be02",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the de",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 17:18:35 +0530"
+    },
+    {
+      "id": "d39a5d4bbfae4ef8",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.\nFenris Creations, formerly known as CCP Games, is the developer of EVE Online, a massively multipla",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 12:50:56 -0500"
+    },
+    {
+      "id": "eb2a7f886e20d335",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.\nThe test was designed by cybersecurity threat deception company",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 10:16:54 -0500"
+    },
+    {
+      "id": "45b7d51f5c3cf2f8",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Written by Daniel Shugrue, Product Marketing at Digital.ai\nAmid all of the mind-bending reports about AI-fueled attacks in the past few months, you’d be forgiven if you missed this gem reported by Anthropic in September of 2026: A suspected ShinyHunters affiliate used a distributed operation to down",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 09:10:19 -0500"
+    },
+    {
+      "id": "ebe3f0e51b869142",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "12th December 2026 - Link Blog\nSign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12). This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to y",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-12T23:54:53+00:00"
+    },
+    {
+      "id": "3f095e39711bff80",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "12th December 2026\nA new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like ident",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-12T23:35:39+00:00"
+    },
+    {
+      "id": "1092c7a737a34361",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. competitors.\nForbes reported that Google — one of Mercor’s biggest customers — has paused its work with ",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 20:50:56 +0000"
+    },
+    {
+      "id": "2f46df91b6db5113",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena.\nThey’re part of a growing cohort of AI insiders who’ve come to believe that the companies developing the world’s m",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "id": "77edadc1211cf3ff",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "OpenAI missed most of its revenue targets in November, and growth has slowed significantly from the summer and early fall, according to a report in the Wall Street Journal.\nFor example, the WSJ says sales of OpenAI’s enterprise product missed the company’s revenue target by 42%. Consumer subscriptio",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 17:27:55 +0000"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "ebe3f0e51b869142",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "12th December 2026 - Link Blog\nSign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12). This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to y",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-12T23:54:53+00:00"
+    },
+    {
+      "id": "3f095e39711bff80",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "12th December 2026\nA new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like ident",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-12T23:35:39+00:00"
+    },
+    {
+      "id": "56a924eb7a65c88e",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant.\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBa",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 13 Dec 2026 11:44:43 +0530"
+    },
+    {
+      "id": "eb9f99f2e292be02",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the de",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 17:18:35 +0530"
+    },
+    {
+      "id": "d39a5d4bbfae4ef8",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.\nFenris Creations, formerly known as CCP Games, is the developer of EVE Online, a massively multipla",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 12:50:56 -0500"
+    },
+    {
+      "id": "eb2a7f886e20d335",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.\nThe test was designed by cybersecurity threat deception company",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 10:16:54 -0500"
+    },
+    {
+      "id": "45b7d51f5c3cf2f8",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Written by Daniel Shugrue, Product Marketing at Digital.ai\nAmid all of the mind-bending reports about AI-fueled attacks in the past few months, you’d be forgiven if you missed this gem reported by Anthropic in September of 2026: A suspected ShinyHunters affiliate used a distributed operation to down",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 09:10:19 -0500"
+    },
+    {
+      "id": "1092c7a737a34361",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. competitors.\nForbes reported that Google — one of Mercor’s biggest customers — has paused its work with ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 20:50:56 +0000"
+    },
+    {
+      "id": "2f46df91b6db5113",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena.\nThey’re part of a growing cohort of AI insiders who’ve come to believe that the companies developing the world’s m",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "id": "77edadc1211cf3ff",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "OpenAI missed most of its revenue targets in November, and growth has slowed significantly from the summer and early fall, according to a report in the Wall Street Journal.\nFor example, the WSJ says sales of OpenAI’s enterprise product missed the company’s revenue target by 42%. Consumer subscriptio",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 12 Dec 2026 17:27:55 +0000"
+    }
+  ]
+}
