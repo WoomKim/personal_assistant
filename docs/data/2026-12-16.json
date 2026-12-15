@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:50:17.416601+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System」입니다.",
+  "stats": {
+    "collected": 40,
+    "summarized": 40,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "baa8b775c7662d6d",
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nSchneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote cod",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "62d3a9ee5217b02e",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026",
+        "agent"
+      ],
+      "published": "Tue, 15 Dec 2026 18:05:00 +0530"
+    },
+    {
+      "id": "97523fa24044ab8c",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Tue, 15 Dec 2026 14:57:30 +0530"
+    },
+    {
+      "id": "1f785d3760824dba",
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.\nThe effort, carried out on December 9, 2026, als",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "ransomware"
+      ],
+      "published": "Mon, 14 Dec 2026 22:22:05 +0530"
+    },
+    {
+      "id": "25c4a64832dec183",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.\nThe observed malware, named NemesIIS Autohunt, can automate victim discovery and appears to prioritize targets in 34 co",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 15 Dec 2026 03:55:30 -0500"
+    },
+    {
+      "id": "f95f531be0ebb618",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for A",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "id": "3d0dfa0d47c3b9f8",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "The UK’s competition regulator has told Meta to allow third-party AI agents on WhatsApp after Instinct said last week that its agent had to stop serving users on the messaging app after December 14.\nMeta last year unveiled a policy that bans companies from using WhatsApp’s Business API to serve gene",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 15 Dec 2026 12:41:58 +0000"
+    },
+    {
+      "id": "365b5631931128cb",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "14th December 2026 - Link Blog\nRefactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14). Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extr",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-14T23:52:55+00:00"
+    },
+    {
+      "id": "028845f087578b5c",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "14th December 2026\nAI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]\nYou don't need a Google-sized platform team to care anymore. If you're building plugin ",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-14T23:01:10+00:00"
+    },
+    {
+      "id": "6d941193a2c2b48b",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "14th December 2026\ntable.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064)\nThat feature was suggested by GPT-6.3 Astra to help resolve ",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-14T22:41:58+00:00"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "baa8b775c7662d6d",
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nSchneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote cod",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "62d3a9ee5217b02e",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026",
+        "agent"
+      ],
+      "published": "Tue, 15 Dec 2026 18:05:00 +0530"
+    },
+    {
+      "id": "97523fa24044ab8c",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote",
+      "importance": 3.4,
+      "matched": [
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Tue, 15 Dec 2026 14:57:30 +0530"
+    },
+    {
+      "id": "1f785d3760824dba",
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.\nThe effort, carried out on December 9, 2026, als",
+      "importance": 3.4,
+      "matched": [
+        "ransomware"
+      ],
+      "published": "Mon, 14 Dec 2026 22:22:05 +0530"
+    },
+    {
+      "id": "25c4a64832dec183",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.\nThe observed malware, named NemesIIS Autohunt, can automate victim discovery and appears to prioritize targets in 34 co",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Tue, 15 Dec 2026 03:55:30 -0500"
+    },
+    {
+      "id": "f95f531be0ebb618",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for A",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "id": "3d0dfa0d47c3b9f8",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "The UK’s competition regulator has told Meta to allow third-party AI agents on WhatsApp after Instinct said last week that its agent had to stop serving users on the messaging app after December 14.\nMeta last year unveiled a policy that bans companies from using WhatsApp’s Business API to serve gene",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Tue, 15 Dec 2026 12:41:58 +0000"
+    },
+    {
+      "id": "6889123e11b67c72",
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Schneider Electric PowerLogic Engineering Suite\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unif",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "04a7cf3ac94ce53e",
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens SIMATIC S7 PLCs Web Server\nSummary\nSIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Succe",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "7c0546592b7ab868",
+      "title": "Schneider Electric Google Brotli Decoder",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Schneider Electric Google Brotli Decoder\nSummary\nSchneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software compon",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "fcfc1b4ea8da8411",
+      "title": "Siemens SCALANCE LPE9403 and LPE9423",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "Siemens SCALANCE LPE9403 and LPE9423\nSummary\nSCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products wher",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "9dae1759e84f6d45",
+      "title": "Siemens COMOS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "View CSAF\nSummary\nCOMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "365b5631931128cb",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "14th December 2026 - Link Blog\nRefactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14). Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extr",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-14T23:52:55+00:00"
+    },
+    {
+      "id": "028845f087578b5c",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "14th December 2026\nAI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]\nYou don't need a Google-sized platform team to care anymore. If you're building plugin ",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-14T23:01:10+00:00"
+    },
+    {
+      "id": "6d941193a2c2b48b",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "14th December 2026\ntable.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064)\nThat feature was suggested by GPT-6.3 Astra to help resolve ",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-14T22:41:58+00:00"
+    },
+    {
+      "id": "16cdedc1bf5df620",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 19:57:17 +0530"
+    },
+    {
+      "id": "d1fe99877d8e0d23",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 18:10:00 +0530"
+    },
+    {
+      "id": "62a49de440a9f865",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "TL;DR:\n- The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n- Your riskiest new developers sit in finance and marketing: AI assistants let anyone ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 16:30:00 +0530"
+    },
+    {
+      "id": "c3ab90fb3a92f57c",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.\nThe add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, accord",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 14:16:42 +0530"
+    },
+    {
+      "id": "9fcdb2188011bf2f",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes.\nThe campaign, which started in October 2026, has bee",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 14 Dec 2026 22:31:55 +0530"
+    },
+    {
+      "id": "b5ee0d0d921da30f",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Once in a while, an email arrives in your mailbox containing a dryly worded letter that alerts you to a breach and asks you to rotate credentials. Whether you’re a consumer asked to change a password, or an admin asked to regenerate a key, if you’ve spent meaningful time on the internet, these email",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 10:01:11 -0500"
+    },
+    {
+      "id": "c6540ec126c03928",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Australian retail giant Woolworths reported $180 million (approximately US$115 million) in sales losses after a cyberattack forced it to shut down online shopping last week.\nThe company said it had to temporarily take some services offline to isolate affected systems. Woolworths disclosed another br",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 06:14:19 -0500"
+    },
+    {
+      "id": "8a136bc71d88d984",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates.\nTPM 2.0 is a dedicated processor that provides hardware-based security functions and stores sensitive data,",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 04:54:27 -0500"
+    },
+    {
+      "id": "b45df9eb988083a7",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.\nThe known issue affects only enterprise systems enrolled in hotpatching and running Windows Server 2025 or Windows 11 2",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 03:47:51 -0500"
+    },
+    {
+      "id": "4941ee6ec4763a8e",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that hackers exposed their data after breaching one of its service providers.\nWith a history going back to 1886, Barnes & Noble now sells over 190 million physical books per year through its online store at BN.com and a network of m",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 02:29:12 -0500"
+    },
+    {
+      "id": "a0ba47e25fe0a8bf",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.\nAccording to researchers at WordPress security platform Wordfence, the incident impacted Popup Maker Core versions 1.17.1 through 1.24.0.\nThe latest version",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 14 Dec 2026 16:56:54 -0500"
+    },
+    {
+      "id": "8b4c150c767e6708",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems.\nThe incident affected only Mailbird Next version 4.38.2 and impacted a limited number of users, the vendor said.\nM",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 14 Dec 2026 15:59:49 -0500"
+    },
+    {
+      "id": "ba2aeecae33d96a7",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation\nIn our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation.\nWe fine-tuned Ash-Droid for the SO-101, a low-cost open-sour",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 15:47:52 GMT"
+    },
+    {
+      "id": "7b1a45eb0a6a905c",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "summary": "Building Robust and Domain-Adapted Tabular Foundation Models\nIdentifying and addressing systematic model weaknesses through adaptive synthetic data generation\nOverview\nTabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually t",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 15:13:08 GMT"
+    },
+    {
+      "id": "809a3077f821aaea",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws, Reuters reported, citing anonymous sources.\nIf true, the company’s decision would appear to be spurred by a spate of investigations and pr",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 15:11:14 +0000"
+    },
+    {
+      "id": "81906828a5ee968d",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Anthropic on Tuesday rolled out a new feature for Claude that lets users create custom widgets for their iOS and Android devices — essentially mini-apps that run on your device that you don’t have to submit to an app store.\nThe company says users can simply describe the widget to Claude, and it’ll p",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 12:24:20 +0000"
+    },
+    {
+      "id": "e87e02aded4583db",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Much of the AI boom has been a story of costly physical infrastructure: chips, data centers, and power plants. But a young startup called Neuralwatt thinks the right software could make much of that building unnecessary, sparing both the expense and the pollution that comes with it.\nNeuralwatt has s",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "id": "aa83af113eb30d38",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Oracle on Monday did what it could to reassure investors that its enormous AI build-out commitments were not just under control but fully funded through fiscal 2030.\n“Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing d",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 00:46:47 +0000"
+    },
+    {
+      "id": "84ba1eb00f3040a1",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "In a LinkedIn post Monday morning, Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 14 Dec 2026 20:41:52 +0000"
+    },
+    {
+      "id": "dd0a1ccf9ed935bc",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "The background hum in your office may take on a new tone if OpenAI’s newest product catches on.\nSkydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI’s models, which in theory can perform digital tasks at a far higher sp",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 14 Dec 2026 19:38:11 +0000"
+    },
+    {
+      "id": "4be2f6ec4246bc84",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "AI taught robots to think. Now they need to learn to move.\nFrontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.\nToday’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic u",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 08:24:23 +0000"
+    },
+    {
+      "id": "f87c9385f8d3d058",
+      "title": "We might be easier to clone than we think",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "We might be easier to clone than we think\nA wave of AI startups is betting that our views and preferences can be replicated with remarkably little information. What if they’re right?\nThis story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 14 Dec 2026 18:07:49 +0000"
+    },
+    {
+      "id": "8dac99fb3516b556",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Doctors are getting paid $500 an hour to create AI clones of themselves\nFor drug companies, digital replicas of doctors offer a new way to conduct market research. But how faithfully do they represent the real physicians?\nDrug companies pay billions of dollars to doctors each year for market researc",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 14 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "id": "7b41a388b8598894",
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Australian shoppers are facing empty shelves at the country’s biggest grocery store chain a week after cyberattacks targeting Woolworths exposed customer data and wrought havoc on logistics.\nThe company’s effort to contain the data breach has forced it to halt online shopping, disrupted the distribu",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 13:24:51 +0000"
+    },
+    {
+      "id": "5ace6f632b7e7e18",
+      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "The Council for the European Union on Monday announced sanctions against three Iranians believed to have been involved in the recent cyberattacks on supermarket refrigerators.\nOn October 11-12, refrigerators and freezers across more than 700 supermarkets in Europe were affected after hackers exploit",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Tue, 15 Dec 2026 13:19:29 +0000"
+    }
+  ]
+}
