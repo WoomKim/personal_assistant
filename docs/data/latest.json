@@ -1,554 +1,629 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T18:39:54.553049+09:00",
-  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「Siemens SENTRON 7KT PAC1261 Data Manager」입니다.",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:58:25.946866+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions」입니다.",
   "stats": {
-    "collected": 34,
-    "summarized": 34,
+    "collected": 40,
+    "summarized": 40,
     "picked": 10,
     "llm": "live"
   },
   "items": [
     {
-      "id": "193061f2018e2962",
-      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "Siemens SENTRON 7KT PAC1261 Data Manager\nSummary\nSENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of servic",
-      "why": "",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Tue, 15 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "e34630868a0a7648",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds Two Known Exploited Vulnerabilities to Catalog\nCISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n- CVE-2026-142119 ONL",
-      "why": "",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Tue, 15 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "9381a719dcc65228",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "id": "69f115acb15eaa53",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\nThe malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patc",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "supply chain"
-      ],
-      "published": "Tue, 15 Dec 2026 21:52:43 +0530"
-    },
-    {
-      "id": "cebddd228adceee1",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.\nTracked as CVE-2023-20867, this flaw was found in the vgauth module and can be exploited only by attackers with ESXi root access.\n",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "ransomware"
-      ],
-      "published": "Wed, 16 Dec 2026 03:29:14 -0500"
-    },
-    {
-      "id": "af19ba0e8c96608c",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.\nThe critical vulnerability, tracked as CVE-2026-142748, has been exploited in ",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, t",
       "why": "",
       "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Tue, 15 Dec 2026 11:00:30 -0500"
+      "published": "Thu, 17 Dec 2026 00:56:51 +0530"
     },
     {
-      "id": "003613e8777db9b7",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "id": "85e7263061ac3e81",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, whic",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "actively exploited",
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Thu, 17 Dec 2026 00:19:03 +0530"
+    },
+    {
+      "id": "bcce8936e7bfc936",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 bef",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 16 Dec 2026 16:54:34 +0530"
+    },
+    {
+      "id": "25817a02b56c0938",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.\nNemesIIS, tracked as CVE-2026-142748, is a critical remote code execution vulnerability in cl",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 16 Dec 2026 20:34:34 -0500"
+    },
+    {
+      "id": "05223b703a89e957",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications.\nThe vulnerability, tracked as CVE-2026-142383, has a CVSS severity score of 9.8 and was discovered",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 16 Dec 2026 15:42:34 -0500"
+    },
+    {
+      "id": "89b84e528391e1e3",
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "15th December 2026 - Link Blog\nUsing Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15). Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January.\nI've been looking for ways to add s",
+      "summary": "16th December 2026 - Link Blog\nDatasette Enrichments (Datasette Advent Day 16). Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.\nThe latest release adds support for Datasette Agent, so your ag",
       "why": "",
       "importance": 3.6,
       "matched": [
         "agent"
       ],
-      "published": "2026-12-15T23:54:07+00:00"
+      "published": "2026-12-16T22:37:40+00:00"
     },
     {
-      "id": "b69a3a9d6ad24e4c",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "15th December 2026\nA new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0. See today's video demo for details.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes",
-      "why": "",
-      "importance": 3.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "2026-12-15T22:58:14+00:00"
-    },
-    {
-      "id": "9c20c375d21def37",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "15th December 2026\nAn underlying abstraction that currently powers just datasette-agent-sandbox-sprites.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web",
-      "why": "",
-      "importance": 3.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "2026-12-15T22:50:58+00:00"
-    },
-    {
-      "id": "bdbf3bef21229869",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "id": "624cc6e8f0812054",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be available on iOS at first, and",
+      "summary": "Meta has announced new image and video generation capabilities for its popular consumer agent Muse.\nFounder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse I",
       "why": "",
       "importance": 3.2,
       "matched": [
         "agent"
       ],
-      "published": "Wed, 16 Dec 2026 03:42:00 +0000"
+      "published": "Thu, 17 Dec 2026 01:09:22 +0000"
     },
     {
-      "id": "98c6b87180fc26fc",
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "id": "24e793dbe03aa6fc",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Anthropic has handed an alarming amount of its work over to AI agent teams.\nThe AI lab released a new report this morning about how it uses AI agents internally, and the figures are staggering. According to the report, as of October, the company’s most-used agent platform had roughly 43,000 agents r",
+      "summary": "As promised earlier this fall, Meta’s AI agent Muse is now rolling out to Meta glasses. The feature, which is initially available in beta for users in the U.S., will allow smart glasses wearers to interact with Muse much as they do on their other devices — through natural voice conversations.\nThe ag",
       "why": "",
       "importance": 3.2,
       "matched": [
         "agent"
       ],
-      "published": "Tue, 15 Dec 2026 19:48:51 +0000"
+      "published": "Wed, 16 Dec 2026 20:38:07 +0000"
+    },
+    {
+      "id": "c819d0ec677506c6",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As agents take over the internet, concerns have arisen over whether the new AI automatons can be adequately controlled. Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior. This week, it announced it had raised $1 billion.\nCyera, ",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 16 Dec 2026 19:13:34 +0000"
+    },
+    {
+      "id": "14a15c302f35bf37",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Cognition, maker of the AI coding agent Devin, has acquired another startup as it builds out its cybersecurity offerings. On Wednesday, the company announced the acquisition of Zellic, a security firm best known for its work in cryptocurrency.\n“For the next 6-12 months, the most urgent threat every ",
+      "why": "",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 16 Dec 2026 18:00:00 +0000"
     }
   ],
   "all_items": [
     {
-      "id": "193061f2018e2962",
-      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "Siemens SENTRON 7KT PAC1261 Data Manager\nSummary\nSENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of servic",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Tue, 15 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "e34630868a0a7648",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds Two Known Exploited Vulnerabilities to Catalog\nCISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n- CVE-2026-142119 ONL",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Tue, 15 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "003613e8777db9b7",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "id": "89b84e528391e1e3",
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "15th December 2026 - Link Blog\nUsing Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15). Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January.\nI've been looking for ways to add s",
+      "summary": "16th December 2026 - Link Blog\nDatasette Enrichments (Datasette Advent Day 16). Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.\nThe latest release adds support for Datasette Agent, so your ag",
       "importance": 3.6,
       "matched": [
         "agent"
       ],
-      "published": "2026-12-15T23:54:07+00:00"
+      "published": "2026-12-16T22:37:40+00:00"
     },
     {
-      "id": "b69a3a9d6ad24e4c",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "15th December 2026\nA new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0. See today's video demo for details.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes",
-      "importance": 3.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "2026-12-15T22:58:14+00:00"
-    },
-    {
-      "id": "9c20c375d21def37",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "15th December 2026\nAn underlying abstraction that currently powers just datasette-agent-sandbox-sprites.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web",
-      "importance": 3.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "2026-12-15T22:50:58+00:00"
-    },
-    {
-      "id": "9381a719dcc65228",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "id": "69f115acb15eaa53",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\nThe malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patc",
-      "importance": 3.4,
-      "matched": [
-        "supply chain"
-      ],
-      "published": "Tue, 15 Dec 2026 21:52:43 +0530"
-    },
-    {
-      "id": "cebddd228adceee1",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.\nTracked as CVE-2023-20867, this flaw was found in the vgauth module and can be exploited only by attackers with ESXi root access.\n",
-      "importance": 3.4,
-      "matched": [
-        "ransomware"
-      ],
-      "published": "Wed, 16 Dec 2026 03:29:14 -0500"
-    },
-    {
-      "id": "af19ba0e8c96608c",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.\nThe critical vulnerability, tracked as CVE-2026-142748, has been exploited in ",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, t",
       "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Tue, 15 Dec 2026 11:00:30 -0500"
+      "published": "Thu, 17 Dec 2026 00:56:51 +0530"
     },
     {
-      "id": "bdbf3bef21229869",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "id": "85e7263061ac3e81",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, whic",
+      "importance": 3.4,
+      "matched": [
+        "actively exploited",
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Thu, 17 Dec 2026 00:19:03 +0530"
+    },
+    {
+      "id": "bcce8936e7bfc936",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 bef",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 16 Dec 2026 16:54:34 +0530"
+    },
+    {
+      "id": "25817a02b56c0938",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.\nNemesIIS, tracked as CVE-2026-142748, is a critical remote code execution vulnerability in cl",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 16 Dec 2026 20:34:34 -0500"
+    },
+    {
+      "id": "05223b703a89e957",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications.\nThe vulnerability, tracked as CVE-2026-142383, has a CVSS severity score of 9.8 and was discovered",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 16 Dec 2026 15:42:34 -0500"
+    },
+    {
+      "id": "b8d645fae3361806",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.\nTracked as CVE-2026-131524, the vulnerability has a CVSS score of 10.0 and ste",
+      "importance": 3.4,
+      "matched": [
+        "actively exploited",
+        "CVE-2026"
+      ],
+      "published": "Wed, 16 Dec 2026 14:04:36 -0500"
+    },
+    {
+      "id": "d48dfdfb3e97620c",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.\nDubbed “Oracle24Shell” and tracked as CVE-2026-127507, the flaw was reported to Oracle through ZDI ",
+      "importance": 3.4,
+      "matched": [
+        "RCE",
+        "CVE-2026"
+      ],
+      "published": "Wed, 16 Dec 2026 13:15:05 -0500"
+    },
+    {
+      "id": "624cc6e8f0812054",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be available on iOS at first, and",
+      "summary": "Meta has announced new image and video generation capabilities for its popular consumer agent Muse.\nFounder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse I",
       "importance": 3.2,
       "matched": [
         "agent"
       ],
-      "published": "Wed, 16 Dec 2026 03:42:00 +0000"
+      "published": "Thu, 17 Dec 2026 01:09:22 +0000"
     },
     {
-      "id": "98c6b87180fc26fc",
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "id": "24e793dbe03aa6fc",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Anthropic has handed an alarming amount of its work over to AI agent teams.\nThe AI lab released a new report this morning about how it uses AI agents internally, and the figures are staggering. According to the report, as of October, the company’s most-used agent platform had roughly 43,000 agents r",
+      "summary": "As promised earlier this fall, Meta’s AI agent Muse is now rolling out to Meta glasses. The feature, which is initially available in beta for users in the U.S., will allow smart glasses wearers to interact with Muse much as they do on their other devices — through natural voice conversations.\nThe ag",
       "importance": 3.2,
       "matched": [
         "agent"
       ],
-      "published": "Tue, 15 Dec 2026 19:48:51 +0000"
+      "published": "Wed, 16 Dec 2026 20:38:07 +0000"
     },
     {
-      "id": "993bf72a48714466",
-      "title": "Siemens Polarion",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "id": "c819d0ec677506c6",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As agents take over the internet, concerns have arisen over whether the new AI automatons can be adequately controlled. Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior. This week, it announced it had raised $1 billion.\nCyera, ",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 16 Dec 2026 19:13:34 +0000"
+    },
+    {
+      "id": "14a15c302f35bf37",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Cognition, maker of the AI coding agent Devin, has acquired another startup as it builds out its cybersecurity offerings. On Wednesday, the company announced the acquisition of Zellic, a security firm best known for its work in cryptocurrency.\n“For the next 6-12 months, the most urgent threat every ",
+      "importance": 3.2,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 16 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "id": "5699739de2726f27",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "category": "security",
-      "summary": "Siemens Polarion\nSummary\nPolarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.\nThe following ve",
+      "summary": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog\nCISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability\n- CVE-2022-26771 Apple Multiple",
       "importance": 3.0,
       "matched": [],
-      "published": "Tue, 15 Dec 26 12:00:00 +0000"
+      "published": "Wed, 16 Dec 26 12:00:00 +0000"
     },
     {
-      "id": "66f9073e55af8d21",
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "Siemens WIBU CodeMeter Runtime\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected",
-      "importance": 3.0,
-      "matched": [],
-      "published": "Tue, 15 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "5f79b1219512982b",
-      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+      "id": "dfdd22e584bcb5c4",
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday urged federal civilian agencies to immediately patch a critical OnlyOffice Workspace vulnerability that has been exploited in the wild.\nThe bug is tracked as CVE-2026-142119 (CVSS score of 9.8) and is described as an insuffici",
-      "importance": 3.0,
-      "matched": [
-        "zero-day",
-        "CVE-2026"
-      ],
-      "published": "Wed, 16 Dec 2026 09:30:43 +0000"
-    },
-    {
-      "id": "f48f74f09b9e82d1",
-      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "A threat actor exploited a critical-severity VMware vCenter vulnerability in an AI-assisted attack five days after public disclosure.\nThe exploited flaw, tracked as CVE-2026-123903 (CVSS score of 9.8), is an authentication bypass in the VMware Directory Service.\nOn November 24, Broadcom announced th",
+      "summary": "Threat actors have started exploiting a max-severity vulnerability in SAP NetWeaver that could lead to full system compromise, application security firm Onapsis reports.\nPatched on SAP’s November 2026 patch day and tracked as CVE-2026-120017, the security defect is a missing authentication flaw that",
       "importance": 3.0,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Wed, 16 Dec 2026 08:18:44 +0000"
+      "published": "Wed, 16 Dec 2026 11:18:31 +0000"
     },
     {
-      "id": "8d286c5d2a39445b",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "category": "security",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr",
-      "importance": 2.8,
-      "matched": [],
-      "published": "Wed, 16 Dec 2026 03:00:29 +0000"
-    },
-    {
-      "id": "ab07df395bcbf72d",
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "id": "bdb9f3aa8db7186e",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "16th December 2026\nI covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.\nThe release also features a new API explorer - try ",
+      "summary": "16th December 2026 - Link Blog\nxkcd 3338: Internet Friends (via) Today's xkcd is beautiful, and worth spending some time with (it's a long one).\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-16T05:30:37+00:00"
+      "published": "2026-12-16T22:17:40+00:00"
     },
     {
-      "id": "439485f14ad65dee",
-      "title": "datasette-secrets 0.3a1",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "id": "eb653478c1a485fb",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "15th December 2026\n    \n      Release\n    \n    datasette-secrets 0.3a1\n    — Manage secrets such as API keys for use with other Datasette plugins\n  \nThis plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.",
+      "summary": "16th December 2026\nIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.\nInternational Bird Rescue wrote about this in A Tough",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-15T22:27:05+00:00"
+      "published": "2026-12-16T16:35:00+00:00"
     },
     {
-      "id": "c8ae27052736d6ae",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "id": "66353d85ff89bb04",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 30 Sep 2026]\nTitle:An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification\nView PDF\n            Abstract:To address issues in applying large language model (LL",
+      "importance": 2.6,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 16 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "9aeecdebea99c6ef",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.\nAccording to ESET, the target of the attack was an Israeli ",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\nThe agency said it sends commands to the malware itself, o",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 16 Dec 2026 12:44:09 +0530"
+      "published": "Wed, 16 Dec 2026 22:30:55 +0530"
     },
     {
-      "id": "14465fb702c69ef8",
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "id": "6d181fbae6884077",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.\nOracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Ora",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\nThe access issue has been mitigated, and the maintainers do not belie",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 16 Dec 2026 11:56:32 +0530"
+      "published": "Wed, 16 Dec 2026 22:26:17 +0530"
     },
     {
-      "id": "7241a00f6fb491b0",
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "id": "e6870311d610386d",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\nThe vulnerabilities are listed below -\n- CVE-2",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in Octob",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 16 Dec 2026 11:16:48 +0530"
+      "published": "Wed, 16 Dec 2026 20:46:11 +0530"
     },
     {
-      "id": "5276f906dc4f2ced",
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "id": "d0b6930b6246aa5a",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.\nThose keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. ",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\nTwo of those workflows reached for the part of Redis's build system that holds the key us",
       "importance": 2.4,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 21:40:25 +0530"
+      "published": "Wed, 16 Dec 2026 18:24:08 +0530"
     },
     {
-      "id": "1a7483ef2441f018",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "id": "0c4016648d8053a9",
+      "title": "Rebuild the planet",
+      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\nI hope I’m not making that mistake again right now.\nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 16 Dec 2026 17:16:04 +0530"
+    },
+    {
+      "id": "fe64bcefc279755e",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.\nFounded in 1868, MetLife now has more than 46,000 employees and provides insurance, annuities, employee benefits",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.\nAccording to a notification sent to affected customers, the compromised module connected the brand's online store to payment providers. The attacker accessed ",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 16 Dec 2026 02:19:18 -0500"
+      "published": "Wed, 16 Dec 2026 17:32:21 -0500"
     },
     {
-      "id": "6ffc6b38cf172c4b",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "id": "0e570f4b2e8a199a",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, potentially exposing data for 500,000 payment cards.\nAccording to the company, the incident was detected on November 30 and has been neutralized. Redsys improved its monitoring and detection sy",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information.\nThe breach occurred on December 10, and the company notified impacted properties of the incident in an email sent yesterd",
       "importance": 2.4,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 15:53:52 -0500"
+      "published": "Wed, 16 Dec 2026 16:37:40 -0500"
     },
     {
-      "id": "44d51d4265d82579",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "id": "15568c30b1427a15",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.\nThe threat actor used an agentic offensive framework to breach the hosting service for DEU",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday.\nResy, which American Express acquired in 2019, lets you make reservations at more than 25,000 venues, including restaurants and winerie",
       "importance": 2.4,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 15:00:03 -0500"
+      "published": "Wed, 16 Dec 2026 15:46:03 -0500"
     },
     {
-      "id": "1e485053084d8748",
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "id": "b11e4ef71bd8d2d6",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.\nHostile Harbor is an adversary-in-the-middle (AitM) phishing kit that relies on scripts to take control of the a",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation.\nThe malware can target computers using either UEFI or legacy BIOS f",
       "importance": 2.4,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 11:18:25 -0500"
+      "published": "Wed, 16 Dec 2026 11:46:07 -0500"
     },
     {
-      "id": "0eed3d618a97cbf6",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "id": "19e31c1d63ba9b9d",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "source": "Hugging Face Blog",
       "category": "ai",
-      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs\nHighlights (TL;DR)\nNVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabu",
+      "summary": "Hugging Face Memo Series\nGiven high interest among policy and decisionmakers, researchers, and community members around popular policy topics, we are launching a memo series that provides concise explanations, open source insights, and policy recommendations.\nThe open source community historically i",
       "importance": 2.4,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 18:00:53 GMT"
+      "published": "Wed, 16 Dec 2026 12:20:44 GMT"
     },
     {
-      "id": "1c1029e3ac6adc66",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
+      "id": "f258e33b5eb5e3ad",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog",
       "category": "ai",
-      "summary": "Introducing Diffusers.js: local image, video and music generation in your browser\nToday we're releasing Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all o",
+      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.\nThis post looks best in dark mode: switch the theme at the bottom of the page.\nThree months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23, with the same",
       "importance": 2.4,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "244b9197c2f15eb2",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "id": "5d5f694a882697b1",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "After telling employees its massive systems outage was “necessary,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack. In a new SEC filing, the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks. This resulted i",
+      "summary": "Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements. At rival OpenAI, safety researchers say they were told to put a positive spin on evidence of AI misbehavior, while the teams responsible for launching models signed off on",
       "importance": 2.2,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 23:48:41 +0000"
+      "published": "Thu, 17 Dec 2026 00:21:58 +0000"
     },
     {
-      "id": "7bb051d5bf714afb",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "id": "d475ccd61a368a39",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA.\nInvestors valued the company at $2.1 billion, Semafor reports.\nAlthough major labs are the creators of powerful AI models, the behavior of t",
+      "summary": "Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday. The search giant calls the model “state-of-the-art,” and boasts that it bests the cyber models of rival companies on certain benchmarks.\nTitan",
       "importance": 2.2,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 23:35:00 +0000"
+      "published": "Wed, 16 Dec 2026 22:01:11 +0000"
     },
     {
-      "id": "43f118581d7a1387",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "id": "c958c4d0f87efd4c",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "While much of the world is still pondering the Nvidia CEO’s spectacular fall from grace, its employees are still working away, shipping products. On Tuesday, Nvidia joined the growing crowd of tech companies to release a decision model: Nvidia Nemotron 3.5 Decision, an open-weight, customizable, 8-b",
+      "summary": "Last year, when I was interviewing groups lobbying Congress to prevent states from regulating AI, I kept hearing a version of the same argument: We already have laws on the books to address AI harms. We don’t need new ones.\nThe AI industry may come to regret that argument.\nA bipartisan group of stat",
       "importance": 2.2,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 21:34:10 +0000"
+      "published": "Wed, 16 Dec 2026 20:48:54 +0000"
     },
     {
-      "id": "14dc9c22096096ac",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "id": "9762098f81f115f5",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "In a report last week, Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading. So far, the virus’ reach is limited to 385 repositories across 50 accounts (a small footprint, by cybersecurity standards), but it",
+      "summary": "Nvidia co-founder and CEO Jensen Huang had never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk until recently. But the 63-year-old industry kingpin in 2026 admitted that he cheated on his wife of 40 years in affairs that could have ramifications for U.S.",
       "importance": 2.2,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 20:49:47 +0000"
+      "published": "Wed, 16 Dec 2026 20:40:00 +0000"
     },
     {
-      "id": "5525b8f1937c569e",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch AI",
+      "id": "c2431685fe9b92cf",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review AI",
       "category": "ai",
-      "summary": "When Tuesday Labs asked me to come meet their robot, I almost turned down the invitation.\nThe startup has built a small humanoid, named Voxel, that it’s positioning as a domestic assistant. The bot’s first job will be tidying your home, the kind of pick-and-place work that robotic arms do in logisti",
+      "summary": "Bots have taken over the internet. The data confirms it\nFor the first time, bots account for roughly three in five web requests, according to Cloudflare's annual internet review.\nThe internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots no",
       "importance": 2.2,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 20:28:45 +0000"
+      "published": "Wed, 16 Dec 2026 14:00:00 +0000"
     },
     {
-      "id": "7a0e6cce6bf176a6",
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "id": "e5d3209b734851b5",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Sponsored\nModernizing enterprise infrastructure for AI\nAfter more than a decade of public cloud as the default destination, the cloud-first era is giving way to a more flexible model.\nIn association withHitachi Vantara and Cisco\nFor 15 years, cloud-first was the prevailing approach for enterprise IT",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 16 Dec 2026 13:30:00 +0000"
+    },
+    {
+      "id": "466db88afb323358",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Sponsored\nMaking data security an advantage in the AI era\nTokenization can help organizations protect sensitive information without limiting its value for analytics, AI, and innovation.\nIn partnership withCapital One Software\nFrom accelerating analytics to training more capable models, artificial in",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 16 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "id": "c267cac1c7987e90",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "AI-native social engineering defense company Doppel today announced raising $150 million in Series D funding at a $1.25 billion valuation.\nDoppel offers a Social Engineering Defense (SED) platform that unifies Digital Risk Protection, Email Security, and Human Risk Management in a single solution.\nT",
+      "summary": "Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF).\nCybersecurity firm Lava observed the exploitation, which aims to enable attackers to establish persistent administrator access on targeted devices, and shared its findings with Securi",
       "importance": 2.0,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 17:26:33 +0000"
+      "published": "Wed, 16 Dec 2026 14:22:28 +0000"
     },
     {
-      "id": "5e88928fac8897fd",
-      "title": "Aurascape Raises $55 Million in Series B Funding",
-      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "id": "49379f800c979e13",
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "Cybersecurity startup Aurascape today announced raising $55 million in a Series B funding round that brings the total raised by the company to over $100 million.\nThe new investment round was co-led by Seligman Ventures and Mayfield, with additional support from Menlo Ventures, Celesta, and CrossPoin",
+      "summary": "Oracle on Tuesday announced the release of 305 new security patches as part of its December 2026 Critical Security Patch Update (CSPU).\nSecurityWeek has counted 797 unique CVEs listed throughout Oracle’s advisory. Of these, approximately 280 appear in the products’ risk matrices. The remainder inclu",
       "importance": 2.0,
       "matched": [],
-      "published": "Tue, 15 Dec 2026 16:32:56 +0000"
+      "published": "Wed, 16 Dec 2026 13:05:45 +0000"
+    },
+    {
+      "id": "99032686521e8b12",
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Data security company Cyera announced Wednesday that it raised $1 billion in a Series H funding round, bringing the company’s valuation to $20 billion.\nThe latest funding comes just months after Cyera raised $400 million with a valuation of more than $12 billion. The company has now raised more than",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Wed, 16 Dec 2026 13:00:23 +0000"
+    },
+    {
+      "id": "24a5919027842596",
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Trend Micro on Tuesday disclosed a data breach resulting from the exploitation of the recently patched vulnerability known as NemesIIS.\nThe cybersecurity giant revealed in an announcement published on its Japanese website that hackers obtained information associated with its partner portal, a websit",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Wed, 16 Dec 2026 12:30:20 +0000"
+    },
+    {
+      "id": "022f09b65baf030b",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "US insurance giants MetLife, Athene, and Allstate disclosed cybersecurity incidents this week, including potential data exposure and operational disruptions.\nMetLife said Tuesday that an incident detected on November 18 resulted in the exposure of data in its US group benefits portals.\nThe insurer s",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Wed, 16 Dec 2026 11:31:30 +0000"
     }
   ]
 }
