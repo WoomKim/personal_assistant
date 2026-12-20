@@ -1,591 +1,229 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T09:57:41.693094+09:00",
-  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds 10 Known Exploited Vulnerabilities to Catalog」입니다.",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:13:17.441796+09:00",
+  "briefing": "오늘 8건이 수집되었습니다. 가장 주목할 항목은 「Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA」입니다.",
   "stats": {
-    "collected": 39,
-    "summarized": 39,
-    "picked": 10,
+    "collected": 10,
+    "summarized": 10,
+    "picked": 8,
     "llm": "live"
   },
   "items": [
     {
-      "id": "a9ddf10af16b9918",
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog\nCISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability\n- CVE-2026-146859 Mitel MiCollab OS Command Injec",
-      "why": "",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 18 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "76687b0fff96a887",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "id": "2bccd793874989e3",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\nThe list of exploited vulnerabilities is below -\n- ",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\"This will help personalise your experience and show you better content, including more relevant ads an",
       "why": "",
       "importance": 3.4,
-      "matched": [
-        "RCE"
-      ],
-      "published": "Fri, 18 Dec 2026 23:14:35 +0530"
-    },
-    {
-      "id": "6536eaddc32dd109",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.\nTracked as CVE-2026-151754, the flaw was reported by Mandiant and allows unprivileged threat actors to inject operating-system commands as the ESG web worker ",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "zero-day",
-        "CVE-2026"
-      ],
-      "published": "Fri, 18 Dec 2026 06:24:48 -0500"
-    },
-    {
-      "id": "3a41d3cb0e15f7b3",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.\nTracked as CVE-2026-152654, the flaw was found in the management console REST API of SonicWall SMA 1000 Series appliances (6210, 7210, 8200v). Successful exploitation a",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 18 Dec 2026 04:16:32 -0500"
-    },
-    {
-      "id": "f055506286166982",
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "The major outage that hit Azure on December 13-14 was triggered by an internal security scan, Microsoft revealed on Wednesday.\nThe problematic scan exposed a dormant bug in the Host Agent, which monitors and manages server health. Due to its failure, Azure automatically disabled affected storage ser",
-      "why": "",
-      "importance": 3.0,
       "matched": [
         "agent"
       ],
-      "published": "Fri, 18 Dec 2026 12:53:57 +0000"
+      "published": "Sat, 19 Dec 2026 12:27:04 +0530"
     },
     {
-      "id": "5ed14987e24ae19e",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "id": "bfbb9f36e58091c0",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Acronis this week warned that two recently patched vulnerabilities in the Backup plugin for cPanel & WHM have been exploited in the wild.\nTracked as CVE-2026-152070 and CVE-2026-152079 (CVSS score of 8.8), both could lead to local privilege escalation. The former is an improper authorization in syst",
+      "why": "",
+      "importance": 3.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Sat, 19 Dec 2026 12:58:06 +0000"
+    },
+    {
+      "id": "a325a7c33da245ba",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\nA kernel",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 19 Dec 2026 12:53:54 +0530"
+    },
+    {
+      "id": "fb7a1aeafc6003be",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 19 Dec 2026 12:19:06 +0530"
+    },
+    {
+      "id": "f595eb2636fcbbf5",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware.\nThe comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among several other projects.\nIn at least one case, ",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 19 Dec 2026 10:26:32 -0500"
+    },
+    {
+      "id": "bbc5bb7a87e2b81a",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "18th December 2026 - Link Blog\nSearch open data portals and import data into Datasette (Datasette Advent Day 18). Two new plugins for Datasette Advent today:\n- datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\n- datasette-open-data-search ",
+      "summary": "19th December 2026\nThere was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants ",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-18T21:31:00+00:00"
+      "published": "2026-12-19T21:53:24+00:00"
     },
     {
-      "id": "7331f45a06e52fc7",
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "source": "Simon Willison",
+      "id": "ec58ed4a7e9cc211",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "18th December 2026\nThe other of the two new plugins demonstrated in today's advent video.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for runnin",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”\nThe criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to C",
       "why": "",
-      "importance": 2.6,
+      "importance": 2.2,
       "matched": [],
-      "published": "2026-12-18T19:58:31+00:00"
+      "published": "Sat, 19 Dec 2026 20:43:28 +0000"
     },
     {
-      "id": "24330fc6bbb87644",
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "source": "Simon Willison",
+      "id": "a064e7997338f178",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "18th December 2026\n    \n      Release\n    \n    datasette-open-data-search 0.1a0\n    — Search Socrata open data portals and import datasets into Datasette\n  \nOne of the two new plugins demonstrated in today's advent video.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling -",
+      "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”\nHis expectations seem to have been met — at least judging from the response on social media, where numerous pos",
       "why": "",
-      "importance": 2.6,
+      "importance": 2.2,
       "matched": [],
-      "published": "2026-12-18T19:54:46+00:00"
-    },
-    {
-      "id": "7654c1a5d078a4f3",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "18th December 2026\n    \n      Release\n    \n    ijson-pyodide 3.6.0.post1\n    — ijson with the YAJL C backend compiled to WebAssembly for Pyodide\n  \nSee alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've publis",
-      "why": "",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-18T17:30:39+00:00"
-    },
-    {
-      "id": "df503fdbfb19a8db",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "18th December 2026\n    \n      Release\n    \n    datasette-unsafe-root-for-all 0.1a0\n    — Extremely unsafe Datasette plugin that treats every request as root, including anonymous requests\n  \nA really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n@hookimpl\nde",
-      "why": "",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-18T15:33:37+00:00"
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000"
     }
   ],
   "all_items": [
     {
-      "id": "a9ddf10af16b9918",
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog\nCISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability\n- CVE-2026-146859 Mitel MiCollab OS Command Injec",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 18 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "76687b0fff96a887",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "id": "2bccd793874989e3",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\nThe list of exploited vulnerabilities is below -\n- ",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\"This will help personalise your experience and show you better content, including more relevant ads an",
       "importance": 3.4,
-      "matched": [
-        "RCE"
-      ],
-      "published": "Fri, 18 Dec 2026 23:14:35 +0530"
-    },
-    {
-      "id": "6536eaddc32dd109",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.\nTracked as CVE-2026-151754, the flaw was reported by Mandiant and allows unprivileged threat actors to inject operating-system commands as the ESG web worker ",
-      "importance": 3.4,
-      "matched": [
-        "zero-day",
-        "CVE-2026"
-      ],
-      "published": "Fri, 18 Dec 2026 06:24:48 -0500"
-    },
-    {
-      "id": "3a41d3cb0e15f7b3",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.\nTracked as CVE-2026-152654, the flaw was found in the management console REST API of SonicWall SMA 1000 Series appliances (6210, 7210, 8200v). Successful exploitation a",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Fri, 18 Dec 2026 04:16:32 -0500"
-    },
-    {
-      "id": "f055506286166982",
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "The major outage that hit Azure on December 13-14 was triggered by an internal security scan, Microsoft revealed on Wednesday.\nThe problematic scan exposed a dormant bug in the Host Agent, which monitors and manages server health. Due to its failure, Azure automatically disabled affected storage ser",
-      "importance": 3.0,
       "matched": [
         "agent"
       ],
-      "published": "Fri, 18 Dec 2026 12:53:57 +0000"
+      "published": "Sat, 19 Dec 2026 12:27:04 +0530"
     },
     {
-      "id": "c738d75e21f66357",
-      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "id": "bfbb9f36e58091c0",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "Drupal is warning users that another vulnerability discovered by Anthropic’s OSS Scanner is being exploited in the wild.\nThe vulnerability, tracked as CVE-2026-154269, appears to have been exploited as a zero-day, with Drupal reporting in-the-wild exploitation the same day it released patches.\nFixes",
+      "summary": "Acronis this week warned that two recently patched vulnerabilities in the Backup plugin for cPanel & WHM have been exploited in the wild.\nTracked as CVE-2026-152070 and CVE-2026-152079 (CVSS score of 8.8), both could lead to local privilege escalation. The former is an improper authorization in syst",
       "importance": 3.0,
       "matched": [
-        "zero-day",
         "CVE-2026"
       ],
-      "published": "Fri, 18 Dec 2026 11:04:15 +0000"
+      "published": "Sat, 19 Dec 2026 12:58:06 +0000"
     },
     {
-      "id": "5ed14987e24ae19e",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "id": "bbc5bb7a87e2b81a",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "18th December 2026 - Link Blog\nSearch open data portals and import data into Datasette (Datasette Advent Day 18). Two new plugins for Datasette Advent today:\n- datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\n- datasette-open-data-search ",
+      "summary": "19th December 2026\nThere was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants ",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-18T21:31:00+00:00"
+      "published": "2026-12-19T21:53:24+00:00"
     },
     {
-      "id": "7331f45a06e52fc7",
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "18th December 2026\nThe other of the two new plugins demonstrated in today's advent video.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for runnin",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-18T19:58:31+00:00"
-    },
-    {
-      "id": "24330fc6bbb87644",
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "18th December 2026\n    \n      Release\n    \n    datasette-open-data-search 0.1a0\n    — Search Socrata open data portals and import datasets into Datasette\n  \nOne of the two new plugins demonstrated in today's advent video.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling -",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-18T19:54:46+00:00"
-    },
-    {
-      "id": "7654c1a5d078a4f3",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "18th December 2026\n    \n      Release\n    \n    ijson-pyodide 3.6.0.post1\n    — ijson with the YAJL C backend compiled to WebAssembly for Pyodide\n  \nSee alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've publis",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-18T17:30:39+00:00"
-    },
-    {
-      "id": "df503fdbfb19a8db",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "18th December 2026\n    \n      Release\n    \n    datasette-unsafe-root-for-all 0.1a0\n    — Extremely unsafe Datasette plugin that treats every request as root, including anonymous requests\n  \nA really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n@hookimpl\nde",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-18T15:33:37+00:00"
-    },
-    {
-      "id": "5325968aaefd9891",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "source": "arXiv cs.AI",
-      "category": "ai",
-      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 16 Dec 2026]\nTitle:Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation\nView PDF HTML (experimental)\n            Abstract:How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving",
-      "importance": 2.6,
-      "matched": [
-        "agent"
-      ],
-      "published": "Fri, 18 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "id": "3f7cfb7c7d371236",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "id": "a325a7c33da245ba",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\nA kernel",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 18 Dec 2026 23:15:31 +0530"
+      "published": "Sat, 19 Dec 2026 12:53:54 +0530"
     },
     {
-      "id": "3ae866dfddc080fb",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "id": "fb7a1aeafc6003be",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\nLiteLLM is an open-source AI gateway t",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 18 Dec 2026 17:32:23 +0530"
+      "published": "Sat, 19 Dec 2026 12:19:06 +0530"
     },
     {
-      "id": "12db1dfe5357769f",
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 17:07:38 +0530"
-    },
-    {
-      "id": "8a086d7abc3495e4",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured,",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 16:55:19 +0530"
-    },
-    {
-      "id": "e1dc9bae8138cb85",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 16:43:35 +0530"
-    },
-    {
-      "id": "73d77e45cf9bd7fb",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\nThe first vulnerabilit",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 14:26:08 +0530"
-    },
-    {
-      "id": "1cd8a463c6b19422",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\nThe company found no evidence that encrypted vaul",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 11:34:58 +0530"
-    },
-    {
-      "id": "f2bf7c7ca86faf41",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "id": "f595eb2636fcbbf5",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.\nQuest Diagnostics is one of the largest clinical laboratory companies in the United States, serving one in thr",
+      "summary": "Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware.\nThe comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among several other projects.\nIn at least one case, ",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 18 Dec 2026 17:41:27 -0500"
+      "published": "Sat, 19 Dec 2026 10:26:32 -0500"
     },
     {
-      "id": "96d4e41f6a10f0a7",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "id": "dd53c142f6d7bf42",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.\nFreshBooks provides accounting, invoicing, payment processing, expense management, and payroll se",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.\nThe company says that the incident impacts up to 2.24 million customer registration records and up to 6 million shipping transaction records.\nThe hacker ma",
       "importance": 2.4,
       "matched": [],
-      "published": "Fri, 18 Dec 2026 16:11:31 -0500"
+      "published": "Sat, 19 Dec 2026 10:17:34 -0500"
     },
     {
-      "id": "8e65929329f3caa9",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.\nAccording to a government spokesperson, both incidents are serious and have triggered state-backed crisis management responses. At this time, there is no evidence o",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 15:12:09 -0500"
-    },
-    {
-      "id": "80944e86e4239b54",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked.\nThe information could be inferred through a side-channel attack that measures the height ",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 14:54:51 -0500"
-    },
-    {
-      "id": "21ab7510fabbc415",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "AI chatbots are the newest company spokespeople. They are often the first or only point of contact for customers with questions about healthcare, insurance and money. They can be helpful in supporting teams, but if they don’t adhere to policy, they can also be an organization's biggest risk.\nUnlike ",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 10:00:10 -0500"
-    },
-    {
-      "id": "f23de44869f1aeda",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.\nThe company sent breach notification letters to affected employees on Friday, saying that it detected the breach on September 21 an",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 05:20:40 -0500"
-    },
-    {
-      "id": "e86c773126ef292a",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face Blog",
-      "category": "ai",
-      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters\nIf the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic?\nFor Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Trans",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 05:00:13 GMT"
-    },
-    {
-      "id": "2bce7c1a02278a90",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "category": "ai",
-      "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level\nThink like high, spend like low. On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at high reasoning effort uses 21% fewer output tokens per solved attempt than the base model at low",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "id": "2cdcfbd5f187b6d6",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "id": "ec58ed4a7e9cc211",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "It is an undeniable fact that the AI labs have spent their billions upon billions of dollars in development money to build, among other things, the world’s most dangerous hacker.\nWe are currently in the midst of an AI cybersecurity apocalypse that is running corporate chief information security offi",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”\nThe criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to C",
       "importance": 2.2,
       "matched": [],
-      "published": "Fri, 18 Dec 2026 23:43:27 +0000"
+      "published": "Sat, 19 Dec 2026 20:43:28 +0000"
     },
     {
-      "id": "0c9d9d2aa4c8f6c7",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "id": "a064e7997338f178",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "In a $1 billion settlement with the U.S. Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. Now, the Electronic Frontier Foundation (EFF), the digital rights nonprofit, is pushing the tech giant to let everyone e",
+      "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”\nHis expectations seem to have been met — at least judging from the response on social media, where numerous pos",
       "importance": 2.2,
       "matched": [],
-      "published": "Fri, 18 Dec 2026 22:19:44 +0000"
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000"
     },
     {
-      "id": "d62a01499d2c9a79",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031.\nTheir growth assumptions are largely dependent on the Claude maker sustaining its frontier AI leadership b",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 20:48:26 +0000"
-    },
-    {
-      "id": "2eef5e54d0f9770d",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing.\nThe company noted that this is particularly useful for translatin",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "id": "1fd9096066a5613b",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise it made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with a free web demo.\nCal",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 01:32:25 +0000"
-    },
-    {
-      "id": "890f0950b3438343",
-      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "id": "c4a250f127c45188",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders.\nThis week’s edition covers data breaches, emerging malware, AI research, vulnerabilities, and other nota",
+      "summary": "A Russian national has been sentenced to eight years and four months in prison in the US for his role in cyberattacks against oil and gas infrastructure in the US and Europe, the US Department of Justice announced.\nThe individual, Artem Vladimirovich Revenskii, 31, known to be using the online monik",
       "importance": 2.0,
       "matched": [],
-      "published": "Fri, 18 Dec 2026 14:36:17 +0000"
-    },
-    {
-      "id": "4c319c4a75e37a72",
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "A fake job interview led to the compromise of customer data in November, the password management and identity protection company 1Password has revealed.\nThe incident occurred between November 17 and November 19, when a threat actor downloaded 1Password source code and customer data and pushed malici",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 14:31:09 +0000"
-    },
-    {
-      "id": "9616900b4a35fef0",
-      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Palo Alto Networks on Thursday announced plans to acquire Clutch Security, an Israeli startup that helps enterprises find AI agents and secure their credentials.\nClutch’s platform locates AI agents running on endpoints, in SaaS apps, and in the cloud, and charts how each one links to human, agentic,",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 12:20:42 +0000"
-    },
-    {
-      "id": "52eb28b41ea437e9",
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "The US cybersecurity agency CISA on Thursday warned that a critical-severity vulnerability in Ping Identity PingAM servers has been exploited in the wild.\nFormerly ForgeRock Access Management, PingAM is a centralized access management server that provides authentication, authorization, single sign-o",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 11:41:57 +0000"
-    },
-    {
-      "id": "ac3f27054104a8b6",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "source": "arXiv cs.AI",
-      "category": "ai",
-      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 16 Dec 2026]\nTitle:A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation\nView PDF\n            Abstract:Background: Duplicate adverse event report",
-      "importance": 1.6,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "id": "d2de5fd19c4fbb17",
-      "title": "Reliable Activation Steering under Sampling",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "source": "arXiv cs.AI",
-      "category": "ai",
-      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 16 Dec 2026]\nTitle:Reliable Activation Steering under Sampling\nView PDF HTML (experimental)\n            Abstract:Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite ",
-      "importance": 1.6,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "id": "803b9f5d4a97bf4f",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "source": "arXiv cs.AI",
-      "category": "ai",
-      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 16 Dec 2026]\nTitle:From Assistants to Coworkers: AI Agents in the Enterprise\nView PDF HTML (experimental)\n            Abstract:AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This pa",
-      "importance": 1.6,
-      "matched": [],
-      "published": "Fri, 18 Dec 2026 00:00:00 -0500"
+      "published": "Sat, 19 Dec 2026 12:24:27 +0000"
     }
   ]
 }
