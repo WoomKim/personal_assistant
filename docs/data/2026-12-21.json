@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:49:44.637989+09:00",
+  "briefing": "오늘 7건이 수집되었습니다. 가장 주목할 항목은 「Hacker sentenced for Russian-backed attacks on U.S. energy sector」입니다.",
+  "stats": {
+    "collected": 8,
+    "summarized": 8,
+    "picked": 7,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "4c1e91f01a2ec832",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.\nKnown online as “Digit,” “Digits,” and “.”, he was also involved in a hotel reservation fraud schem",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 10:26:44 -0500"
+    },
+    {
+      "id": "d79cdbe81e4a2a56",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Mitel has identified the eight MiCollab and MiVB SVI vulnerabilities exploited in attacks it warned about earlier this month, and CISA has added them to its KEV catalog.\nMitel first warned of in-the-wild exploitation on December 2, without naming the flaws, and updated its advisory with vulnerabilit",
+      "why": "",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "id": "c8f82caec708ccbc",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "20th December 2026 - Link Blog\nThe <datasette-lite> Web Component (Datasette Advent Day 20). Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-20T22:50:17+00:00"
+    },
+    {
+      "id": "0aef20c228a3368a",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "19th December 2026 - Link Blog\nHow datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19). A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhi",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-19T23:56:01+00:00"
+    },
+    {
+      "id": "a7de0e012d46f7b3",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”\n“There’s a lot of computer-generated images, but no AI,” Villeneuve said.\nAt the same time, the director (who’s set to make a new James Bond movie for Amazon",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 21:48:42 +0000"
+    },
+    {
+      "id": "b58f6db9e0471ae6",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal, the U.S. Senate has unanimously passed additional export controls, according to CNBC.\nThe Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had ",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 21:05:06 +0000"
+    },
+    {
+      "id": "a0b59f8d6d20dd6c",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Actor Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.\nThis season, sketches caricaturing tech executives like Nvidia CEO Jensen Huang have become a regular feature on SNL — arguably funniest and most biting was Jane Wickline’s impr",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 17:26:34 +0000"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "c8f82caec708ccbc",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "20th December 2026 - Link Blog\nThe <datasette-lite> Web Component (Datasette Advent Day 20). Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-20T22:50:17+00:00"
+    },
+    {
+      "id": "0aef20c228a3368a",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "19th December 2026 - Link Blog\nHow datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19). A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhi",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-19T23:56:01+00:00"
+    },
+    {
+      "id": "4c1e91f01a2ec832",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.\nKnown online as “Digit,” “Digits,” and “.”, he was also involved in a hotel reservation fraud schem",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 10:26:44 -0500"
+    },
+    {
+      "id": "a7de0e012d46f7b3",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”\n“There’s a lot of computer-generated images, but no AI,” Villeneuve said.\nAt the same time, the director (who’s set to make a new James Bond movie for Amazon",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 21:48:42 +0000"
+    },
+    {
+      "id": "b58f6db9e0471ae6",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal, the U.S. Senate has unanimously passed additional export controls, according to CNBC.\nThe Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 21:05:06 +0000"
+    },
+    {
+      "id": "a0b59f8d6d20dd6c",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Actor Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.\nThis season, sketches caricaturing tech executives like Nvidia CEO Jensen Huang have become a regular feature on SNL — arguably funniest and most biting was Jane Wickline’s impr",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 17:26:34 +0000"
+    },
+    {
+      "id": "727ee636288c657c",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "2026 has been quite the year for star Andreessen Horowitz VC Martin Casado.\nHis portfolio company Cursor sold to SpaceX for $60 billion, one of the largest venture-backed exits ever. (Casado was a board member overseeing his firm’s 10% stake.) His portfolio company OpenRouter sold to Stripe for arou",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 16:10:00 +0000"
+    },
+    {
+      "id": "d79cdbe81e4a2a56",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Mitel has identified the eight MiCollab and MiVB SVI vulnerabilities exploited in attacks it warned about earlier this month, and CISA has added them to its KEV catalog.\nMitel first warned of in-the-wild exploitation on December 2, without naming the flaws, and updated its advisory with vulnerabilit",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Sun, 20 Dec 2026 11:00:00 +0000"
+    }
+  ]
+}
