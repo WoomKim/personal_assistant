@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T11:01:14.841942+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds Four Known Exploited Vulnerabilities to Catalog」입니다.",
+  "stats": {
+    "collected": 30,
+    "summarized": 30,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "f4d5056330572427",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds Four Known Exploited Vulnerabilities to Catalog\nCISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability\n- CVE-2026-144980 Six Apart Mo",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 23 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "8c199f247f37ffec",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp ac",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 23 Dec 2026 22:20:51 +0530"
+    },
+    {
+      "id": "280c9be8135b12c9",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations th",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 23 Dec 2026 21:39:00 +0530"
+    },
+    {
+      "id": "c14f20ea4642d6a0",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.\nThe attack occurred between December 19 and 20, when a threat actor exploited a critical remote code execution (RCE) vulnerability in",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Wed, 23 Dec 2026 13:33:14 -0500"
+    },
+    {
+      "id": "d4b7e7c996affb42",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.\nFormerly known as the Now Platform, ServiceNow's AI Platform is an enterprise-grade Platform-as-a-Service (PaaS) that embeds generative and agentic ",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Wed, 23 Dec 2026 04:34:17 -0500"
+    },
+    {
+      "id": "61a9eafa0d27852f",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "23rd December 2026 - Link Blog\nDatasette Edit (Datasette Advent Day 23). Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using Web",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-23T23:55:15+00:00"
+    },
+    {
+      "id": "1fee6f221105f7ff",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "23rd December 2026\nWhen Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code t",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-23T10:29:47+00:00"
+    },
+    {
+      "id": "d9564597a0cb07c4",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "22nd December 2026 - Link Blog\nUsing OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22). Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flig",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-22T23:58:27+00:00"
+    },
+    {
+      "id": "afb5de3acfc74262",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X. “Models are now smarter than people ",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+    },
+    {
+      "id": "cd2da7871ea33dac",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.\n“When you picture Anthropic, you should picture a company of thousa",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 18:51:10 +0000"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "f4d5056330572427",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds Four Known Exploited Vulnerabilities to Catalog\nCISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability\n- CVE-2026-144980 Six Apart Mo",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 23 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "8c199f247f37ffec",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp ac",
+      "importance": 3.4,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 23 Dec 2026 22:20:51 +0530"
+    },
+    {
+      "id": "280c9be8135b12c9",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations th",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 23 Dec 2026 21:39:00 +0530"
+    },
+    {
+      "id": "c14f20ea4642d6a0",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.\nThe attack occurred between December 19 and 20, when a threat actor exploited a critical remote code execution (RCE) vulnerability in",
+      "importance": 3.4,
+      "matched": [
+        "RCE"
+      ],
+      "published": "Wed, 23 Dec 2026 13:33:14 -0500"
+    },
+    {
+      "id": "d4b7e7c996affb42",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.\nFormerly known as the Now Platform, ServiceNow's AI Platform is an enterprise-grade Platform-as-a-Service (PaaS) that embeds generative and agentic ",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Wed, 23 Dec 2026 04:34:17 -0500"
+    },
+    {
+      "id": "38749b4077a4542e",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "The US cybersecurity agency CISA is instructing federal agencies to immediately patch an exploited ServiceNow vulnerability.\nTracked as CVE-2026-138442 (CVSS score of 9.3), the critical bug is described as a sandbox escape in the ServiceNow AI Platform.\nThe issue involves unsafe reflection, allowing",
+      "importance": 3.0,
+      "matched": [
+        "zero-day",
+        "CVE-2026"
+      ],
+      "published": "Wed, 23 Dec 2026 09:22:29 +0000"
+    },
+    {
+      "id": "8e0376cbfef9a8d0",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "The Canadian Centre for Cyber Security on Tuesday warned organizations about vulnerabilities affecting Trellix HX appliances, highlighting reports of in-the-wild exploitation.\nIn an advisory published on December 14, Trellix said it had released updates to address three vulnerabilities in HX, an end",
+      "importance": 3.0,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Wed, 23 Dec 2026 06:47:22 +0000"
+    },
+    {
+      "id": "61a9eafa0d27852f",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "23rd December 2026 - Link Blog\nDatasette Edit (Datasette Advent Day 23). Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using Web",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-23T23:55:15+00:00"
+    },
+    {
+      "id": "1fee6f221105f7ff",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "23rd December 2026\nWhen Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code t",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-23T10:29:47+00:00"
+    },
+    {
+      "id": "d9564597a0cb07c4",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "22nd December 2026 - Link Blog\nUsing OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22). Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flig",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-22T23:58:27+00:00"
+    },
+    {
+      "id": "81ab2af2103da570",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\nIn total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Thu, 24 Dec 2026 01:06:16 +0530"
+    },
+    {
+      "id": "def381b684154088",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\nThe flaw is reachable by any user with the Viewer role, whic",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 21:13:25 +0530"
+    },
+    {
+      "id": "f53af1ab990dfbd1",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker re",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 20:59:06 +0530"
+    },
+    {
+      "id": "09d44830e4662a34",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve for",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 18:26:04 +0530"
+    },
+    {
+      "id": "56c3806de4bc408e",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces an",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 17:46:48 +0530"
+    },
+    {
+      "id": "f8548b41fbc0b125",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.\nWhich ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 17:39:21 +0530"
+    },
+    {
+      "id": "213f4ab6d70fa2ca",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.\nYotpo is an e-commerce marketing platform that provides online retailers with tools to collect product reviews, manage customer loyalty programs, and drive customer engagement",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 15:56:29 -0500"
+    },
+    {
+      "id": "32a326985973d245",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.\nThe decision follows an advisory from the Australian Signals Directorate (ASD) last week, urging critical infrastructure operators to consider disconnec",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 15:19:22 -0500"
+    },
+    {
+      "id": "eddce57f8f85b865",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.\nThe campaign has been attributed to a threat actor tracked as QuickFetch, which has been active since at least June and",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 12:40:49 -0500"
+    },
+    {
+      "id": "df3144809d9f3b8d",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.\nThe December report tracks 141 new security advisories published by 18 infrastructure vendors",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 10:00:10 -0500"
+    },
+    {
+      "id": "b818d4dd1419e292",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.\nCreated in 2013, the open digital storefront is now one of the world's most popular gaming websites, with tens of millions of ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 08:54:39 -0500"
+    },
+    {
+      "id": "6a2f2ad436db6b45",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "American financial services firm Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.\nOriginally the American subsidiary of the Dutch ING Group, Voya is now an independent Fortune 500 company with 11",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 05:40:05 -0500"
+    },
+    {
+      "id": "afb5de3acfc74262",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X. “Models are now smarter than people ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+    },
+    {
+      "id": "cd2da7871ea33dac",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.\n“When you picture Anthropic, you should picture a company of thousa",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 18:51:10 +0000"
+    },
+    {
+      "id": "c5dd11cfe3088a4f",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. The company said the attacks are being carried out by various threat actors, including n",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 16:43:29 +0000"
+    },
+    {
+      "id": "c400439ee7c42300",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "See the data behind our investigation of deaths at the border\nResearchers can now access a first-of-its-kind collection of data showing where people have died crossing the US-Mexico border and what surveillance technology was in place when they did.\nOur investigation into why people are dying where ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "394918179be14404",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Tech Review AI",
+      "category": "ai",
+      "summary": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.\nTimes of San Diego and MIT Technology Review found hundreds of cases in which people died in view of Border Patrol surveillance towers. Local authorities rarely, if ever, review the footage.\n",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "3d71f1d33809b449",
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "More than 130 organizations in the aerospace and defense sectors in the US and Europe were targeted in an AI-assisted campaign, Hunt.io reports.\nBetween October and November, the cybersecurity firm identified four servers containing roughly 30,000 files that exposed the entire operation. It involved",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 13:49:52 +0000"
+    },
+    {
+      "id": "9b0c765aee62dbf3",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Japanese insurance giant Sompo says more than 27 million customer records might have been compromised in a data breach involving third-party service provider Scala Communications.\nThe incident occurred on December 4, when hackers breached servers hosting i-entry, a customer survey system operated by",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 11:49:58 +0000"
+    },
+    {
+      "id": "00e330a8dc9f0b0e",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "US financial services giant Voya Financial has disclosed a cyberattack that resulted in the theft of financial advisors’ personal information.\nAccording to a December 21 SEC filing, Voya detected unauthorized access to two online portals on October 29.\nOne of the portals, identified in state breach ",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 09:15:10 +0000"
+    }
+  ]
+}
