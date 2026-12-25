@@ -1,490 +1,454 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T11:01:14.841942+09:00",
-  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds Four Known Exploited Vulnerabilities to Catalog」입니다.",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:58:21.834677+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers」입니다.",
   "stats": {
-    "collected": 30,
-    "summarized": 30,
+    "collected": 27,
+    "summarized": 27,
     "picked": 10,
     "llm": "live"
   },
   "items": [
     {
-      "id": "f4d5056330572427",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "security",
-      "summary": "CISA Adds Four Known Exploited Vulnerabilities to Catalog\nCISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability\n- CVE-2026-144980 Six Apart Mo",
-      "why": "",
-      "importance": 4.0,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Wed, 23 Dec 26 12:00:00 +0000"
-    },
-    {
-      "id": "8c199f247f37ffec",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "id": "c56c5ab286a00876",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp ac",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "agent"
-      ],
-      "published": "Wed, 23 Dec 2026 22:20:51 +0530"
-    },
-    {
-      "id": "280c9be8135b12c9",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations th",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Wed, 23 Dec 2026 21:39:00 +0530"
-    },
-    {
-      "id": "c14f20ea4642d6a0",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.\nThe attack occurred between December 19 and 20, when a threat actor exploited a critical remote code execution (RCE) vulnerability in",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "RCE"
-      ],
-      "published": "Wed, 23 Dec 2026 13:33:14 -0500"
-    },
-    {
-      "id": "d4b7e7c996affb42",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.\nFormerly known as the Now Platform, ServiceNow's AI Platform is an enterprise-grade Platform-as-a-Service (PaaS) that embeds generative and agentic ",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\nThe software company said it has received conf",
       "why": "",
       "importance": 3.4,
       "matched": [
         "zero-day"
       ],
-      "published": "Wed, 23 Dec 2026 04:34:17 -0500"
+      "published": "Thu, 24 Dec 2026 21:32:30 +0530"
     },
     {
-      "id": "61a9eafa0d27852f",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "id": "d888781c5acce011",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\nThe three critical-severity security flaws are listed below -\n- CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection v",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 24 Dec 2026 14:54:16 +0530"
+    },
+    {
+      "id": "a6c398fd22381bf2",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.\nThe company says that \"complex AI generated multi-step attacks are currently being developed and used,\" and it is \"aware of targeted exploi",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Thu, 24 Dec 2026 08:02:50 -0500"
+    },
+    {
+      "id": "d46863fba7acdc6d",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.\nTracked as CVE-2026-126983, this high-severity SMB 3.1.1 vulnerability stems from a nonce-reuse weakn",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 24 Dec 2026 05:50:25 -0500"
+    },
+    {
+      "id": "4586c4d4f4e2d9c7",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "A threat actor breached ScyllaDB’s Scylla Cloud platform, accessing credentials and private source code, and reading data from multiple customer clusters.\nThe incident unfolded between December 16 and December 19. It started with a zero-day vulnerability and continued with exposed credentials, resul",
+      "why": "",
+      "importance": 3.0,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Thu, 24 Dec 2026 12:19:04 +0000"
+    },
+    {
+      "id": "bc6e3fc9b9f61b39",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "23rd December 2026 - Link Blog\nDatasette Edit (Datasette Advent Day 23). Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using Web",
+      "summary": "24th December 2026 - Link Blog\nSharing SQLite databases with others on dbshare.town (Datasette Advent Day 24). dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its inte",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-23T23:55:15+00:00"
+      "published": "2026-12-24T22:58:15+00:00"
     },
     {
-      "id": "1fee6f221105f7ff",
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "23rd December 2026\nWhen Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code t",
-      "why": "",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-23T10:29:47+00:00"
-    },
-    {
-      "id": "d9564597a0cb07c4",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "22nd December 2026 - Link Blog\nUsing OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22). Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flig",
-      "why": "",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-22T23:58:27+00:00"
-    },
-    {
-      "id": "afb5de3acfc74262",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "id": "c556a47a1de8ae24",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X. “Models are now smarter than people ",
+      "summary": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite of music, art, poetry, and opera, which culminated in a video-game-slash-polyamo",
       "why": "",
       "importance": 2.2,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+      "published": "Thu, 24 Dec 2026 22:32:42 +0000"
     },
     {
-      "id": "cd2da7871ea33dac",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "id": "221d5fba85d45453",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.\n“When you picture Anthropic, you should picture a company of thousa",
+      "summary": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech.\nLast year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI an",
       "why": "",
       "importance": 2.2,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 18:51:10 +0000"
+      "published": "Thu, 24 Dec 2026 16:01:28 +0000"
+    },
+    {
+      "id": "ff1d0d2ea57e6394",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Things, a popular to-do app and Apple’s 2026 Mac App of the Year, is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.\nToday, people use Things to ",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Thu, 24 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "id": "f5c85fb931b06532",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million.\nTerra Security provides cybersecurity products that allow companies to stress-test their networks and web a",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 18:12:10 +0000"
     }
   ],
   "all_items": [
     {
-      "id": "f4d5056330572427",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
+      "id": "c56c5ab286a00876",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "CISA Adds Four Known Exploited Vulnerabilities to Catalog\nCISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability\n- CVE-2026-144980 Six Apart Mo",
-      "importance": 4.0,
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\nThe software company said it has received conf",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Thu, 24 Dec 2026 21:32:30 +0530"
+    },
+    {
+      "id": "d888781c5acce011",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\nThe three critical-severity security flaws are listed below -\n- CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection v",
+      "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Wed, 23 Dec 26 12:00:00 +0000"
+      "published": "Thu, 24 Dec 2026 14:54:16 +0530"
     },
     {
-      "id": "8c199f247f37ffec",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "source": "The Hacker News",
+      "id": "a6c398fd22381bf2",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
       "category": "security",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp ac",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.\nThe company says that \"complex AI generated multi-step attacks are currently being developed and used,\" and it is \"aware of targeted exploi",
       "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Thu, 24 Dec 2026 08:02:50 -0500"
+    },
+    {
+      "id": "d46863fba7acdc6d",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.\nTracked as CVE-2026-126983, this high-severity SMB 3.1.1 vulnerability stems from a nonce-reuse weakn",
+      "importance": 3.4,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 24 Dec 2026 05:50:25 -0500"
+    },
+    {
+      "id": "4586c4d4f4e2d9c7",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "A threat actor breached ScyllaDB’s Scylla Cloud platform, accessing credentials and private source code, and reading data from multiple customer clusters.\nThe incident unfolded between December 16 and December 19. It started with a zero-day vulnerability and continued with exposed credentials, resul",
+      "importance": 3.0,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Thu, 24 Dec 2026 12:19:04 +0000"
+    },
+    {
+      "id": "bc6e3fc9b9f61b39",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "24th December 2026 - Link Blog\nSharing SQLite databases with others on dbshare.town (Datasette Advent Day 24). dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its inte",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-24T22:58:15+00:00"
+    },
+    {
+      "id": "fe023f36f79f912f",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "url": "https://arxiv.org/abs/2612.37946",
+      "source": "arXiv cs.CR",
+      "category": "security",
+      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 22 Dec 2026]\nTitle:Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems\nView PDF HTML (experimental)\n            Abstract:In LLM-based multi-agent systems, the well-studied problem of prompt i",
+      "importance": 2.6,
       "matched": [
         "agent"
       ],
-      "published": "Wed, 23 Dec 2026 22:20:51 +0530"
+      "published": "Thu, 24 Dec 2026 00:00:00 -0500"
     },
     {
-      "id": "280c9be8135b12c9",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "id": "36b882b9de62b4d6",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations th",
-      "importance": 3.4,
-      "matched": [
-        "CVE-2026"
-      ],
-      "published": "Wed, 23 Dec 2026 21:39:00 +0530"
-    },
-    {
-      "id": "c14f20ea4642d6a0",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.\nThe attack occurred between December 19 and 20, when a threat actor exploited a critical remote code execution (RCE) vulnerability in",
-      "importance": 3.4,
-      "matched": [
-        "RCE"
-      ],
-      "published": "Wed, 23 Dec 2026 13:33:14 -0500"
-    },
-    {
-      "id": "d4b7e7c996affb42",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.\nFormerly known as the Now Platform, ServiceNow's AI Platform is an enterprise-grade Platform-as-a-Service (PaaS) that embeds generative and agentic ",
-      "importance": 3.4,
-      "matched": [
-        "zero-day"
-      ],
-      "published": "Wed, 23 Dec 2026 04:34:17 -0500"
-    },
-    {
-      "id": "38749b4077a4542e",
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "The US cybersecurity agency CISA is instructing federal agencies to immediately patch an exploited ServiceNow vulnerability.\nTracked as CVE-2026-138442 (CVSS score of 9.3), the critical bug is described as a sandbox escape in the ServiceNow AI Platform.\nThe issue involves unsafe reflection, allowing",
-      "importance": 3.0,
-      "matched": [
-        "zero-day",
-        "CVE-2026"
-      ],
-      "published": "Wed, 23 Dec 2026 09:22:29 +0000"
-    },
-    {
-      "id": "8e0376cbfef9a8d0",
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "The Canadian Centre for Cyber Security on Tuesday warned organizations about vulnerabilities affecting Trellix HX appliances, highlighting reports of in-the-wild exploitation.\nIn an advisory published on December 14, Trellix said it had released updates to address three vulnerabilities in HX, an end",
-      "importance": 3.0,
-      "matched": [
-        "zero-day"
-      ],
-      "published": "Wed, 23 Dec 2026 06:47:22 +0000"
-    },
-    {
-      "id": "61a9eafa0d27852f",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "23rd December 2026 - Link Blog\nDatasette Edit (Datasette Advent Day 23). Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using Web",
-      "importance": 2.6,
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\nGuardio Labs, which shared its findings with The Hacker News ahead ",
+      "importance": 2.4,
       "matched": [],
-      "published": "2026-12-23T23:55:15+00:00"
+      "published": "Thu, 24 Dec 2026 19:39:37 +0530"
     },
     {
-      "id": "1fee6f221105f7ff",
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "23rd December 2026\nWhen Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code t",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-23T10:29:47+00:00"
-    },
-    {
-      "id": "d9564597a0cb07c4",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "22nd December 2026 - Link Blog\nUsing OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22). Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flig",
-      "importance": 2.6,
-      "matched": [],
-      "published": "2026-12-22T23:58:27+00:00"
-    },
-    {
-      "id": "81ab2af2103da570",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "id": "85146fb91c0115b9",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\nIn total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 01:06:16 +0530"
+      "published": "Thu, 24 Dec 2026 19:36:20 +0530"
     },
     {
-      "id": "def381b684154088",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "id": "5d6d007f96a13f71",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\nThe flaw is reachable by any user with the Viewer role, whic",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 21:13:25 +0530"
+      "published": "Thu, 24 Dec 2026 14:54:19 +0530"
     },
     {
-      "id": "f53af1ab990dfbd1",
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "id": "380b317eaf5559ca",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker re",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 20:59:06 +0530"
+      "published": "Thu, 24 Dec 2026 12:02:03 +0530"
     },
     {
-      "id": "09d44830e4662a34",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "id": "c3b19866b4e38964",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve for",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\nThe vulnerabilities are listed below -\n- CV",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 18:26:04 +0530"
+      "published": "Thu, 24 Dec 2026 11:18:28 +0530"
     },
     {
-      "id": "56c3806de4bc408e",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces an",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Wed, 23 Dec 2026 17:46:48 +0530"
-    },
-    {
-      "id": "f8548b41fbc0b125",
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.\nWhich ",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Wed, 23 Dec 2026 17:39:21 +0530"
-    },
-    {
-      "id": "213f4ab6d70fa2ca",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "id": "ffab61f442dd4d1c",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.\nYotpo is an e-commerce marketing platform that provides online retailers with tools to collect product reviews, manage customer loyalty programs, and drive customer engagement",
+      "summary": "Singapore’s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country’s health minister indicating that threat actors may have used AI tools in the attack.\nNHG Health is a public healthcare group serving central and northern Singapore, operating hospitals, c",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 15:56:29 -0500"
+      "published": "Thu, 24 Dec 2026 15:35:45 -0500"
     },
     {
-      "id": "32a326985973d245",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "id": "0bdc250ceaea2aed",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.\nThe decision follows an advisory from the Australian Signals Directorate (ASD) last week, urging critical infrastructure operators to consider disconnec",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.\nThe incident occurred last Friday and was discovered the following day, after the partner identified unauthorized data extraction ",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 15:19:22 -0500"
+      "published": "Thu, 24 Dec 2026 09:00:43 -0500"
     },
     {
-      "id": "eddce57f8f85b865",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "id": "880d98c082a89ff7",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.\nThe campaign has been attributed to a threat actor tracked as QuickFetch, which has been active since at least June and",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.\nThe Ops Manager on-premises management platform helps deploy, monitor, back up, and scale self-hosted MongoDB databases, and supports scheduled snap",
       "importance": 2.4,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 12:40:49 -0500"
+      "published": "Thu, 24 Dec 2026 04:49:51 -0500"
     },
     {
-      "id": "df3144809d9f3b8d",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.\nThe December report tracks 141 new security advisories published by 18 infrastructure vendors",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Wed, 23 Dec 2026 10:00:10 -0500"
-    },
-    {
-      "id": "b818d4dd1419e292",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.\nCreated in 2013, the open digital storefront is now one of the world's most popular gaming websites, with tens of millions of ",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Wed, 23 Dec 2026 08:54:39 -0500"
-    },
-    {
-      "id": "6a2f2ad436db6b45",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "American financial services firm Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.\nOriginally the American subsidiary of the Dutch ING Group, Voya is now an independent Fortune 500 company with 11",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Wed, 23 Dec 2026 05:40:05 -0500"
-    },
-    {
-      "id": "afb5de3acfc74262",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "id": "c556a47a1de8ae24",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X. “Models are now smarter than people ",
+      "summary": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite of music, art, poetry, and opera, which culminated in a video-game-slash-polyamo",
       "importance": 2.2,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+      "published": "Thu, 24 Dec 2026 22:32:42 +0000"
     },
     {
-      "id": "cd2da7871ea33dac",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "id": "221d5fba85d45453",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.\n“When you picture Anthropic, you should picture a company of thousa",
+      "summary": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech.\nLast year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI an",
       "importance": 2.2,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 18:51:10 +0000"
+      "published": "Thu, 24 Dec 2026 16:01:28 +0000"
     },
     {
-      "id": "c5dd11cfe3088a4f",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "id": "ff1d0d2ea57e6394",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. The company said the attacks are being carried out by various threat actors, including n",
+      "summary": "Things, a popular to-do app and Apple’s 2026 Mac App of the Year, is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.\nToday, people use Things to ",
       "importance": 2.2,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 16:43:29 +0000"
+      "published": "Thu, 24 Dec 2026 15:00:00 +0000"
     },
     {
-      "id": "c400439ee7c42300",
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "id": "f5c85fb931b06532",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million.\nTerra Security provides cybersecurity products that allow companies to stress-test their networks and web a",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 23 Dec 2026 18:12:10 +0000"
+    },
+    {
+      "id": "28332c26199ef9fd",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Tech Review AI",
       "category": "ai",
-      "summary": "See the data behind our investigation of deaths at the border\nResearchers can now access a first-of-its-kind collection of data showing where people have died crossing the US-Mexico border and what surveillance technology was in place when they did.\nOur investigation into why people are dying where ",
+      "summary": "AI is giving people an extreme case of future shock\nThe technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance.\nLast August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, pl",
       "importance": 2.2,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+      "published": "Thu, 24 Dec 2026 10:00:00 +0000"
     },
     {
-      "id": "394918179be14404",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Tech Review AI",
-      "category": "ai",
-      "summary": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.\nTimes of San Diego and MIT Technology Review found hundreds of cases in which people died in view of Border Patrol surveillance towers. Local authorities rarely, if ever, review the footage.\n",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "3d71f1d33809b449",
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "id": "b43b7dbabbc0b224",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "More than 130 organizations in the aerospace and defense sectors in the US and Europe were targeted in an AI-assisted campaign, Hunt.io reports.\nBetween October and November, the cybersecurity firm identified four servers containing roughly 30,000 files that exposed the entire operation. It involved",
+      "summary": "Threat actors have been exploiting two vulnerabilities in Quantum CatDV as zero-days, and the US cybersecurity agency CISA is asking for their immediate patching.\nA media asset management (MAM) backend, Quantum CatDV Server (formerly Square Box CatDV) provides content discovery, organization, and wo",
       "importance": 2.0,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 13:49:52 +0000"
+      "published": "Thu, 24 Dec 2026 12:34:14 +0000"
     },
     {
-      "id": "9b0c765aee62dbf3",
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "id": "d701f336a61ad901",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "Japanese insurance giant Sompo says more than 27 million customer records might have been compromised in a data breach involving third-party service provider Scala Communications.\nThe incident occurred on December 4, when hackers breached servers hosting i-entry, a customer survey system operated by",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has added two Movable Type flaws to its Known Exploited Vulnerabilities (KEV) catalog, calling for their immediate patching.\nMovable Type is a content management system (CMS) and publishing platform developed by Six Apart. The flaws adde",
       "importance": 2.0,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 11:49:58 +0000"
+      "published": "Thu, 24 Dec 2026 12:25:47 +0000"
     },
     {
-      "id": "00e330a8dc9f0b0e",
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "id": "96e5a290c4bb9bda",
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "US financial services giant Voya Financial has disclosed a cyberattack that resulted in the theft of financial advisors’ personal information.\nAccording to a December 21 SEC filing, Voya detected unauthorized access to two online portals on October 29.\nOne of the portals, identified in state breach ",
+      "summary": "Palo Alto Networks on Wednesday announced plans to acquire Israeli cybersecurity startup Terra Security to bolster its AI-powered offensive security capabilities.\nFinancial terms have not been disclosed, but Israeli business publications Globes and Calcalist put the acquisition price at approximatel",
       "importance": 2.0,
       "matched": [],
-      "published": "Wed, 23 Dec 2026 09:15:10 +0000"
+      "published": "Thu, 24 Dec 2026 08:59:53 +0000"
+    },
+    {
+      "id": "ff47f520d740a750",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Anthropic on Tuesday shared the first results of its OSS Scanner initiative, reporting that open source software maintainers have addressed more than 21,000 issues discovered by its AI models since the program launched in October.\nOSS Scanner is a free, opt-in service that periodically analyzes enro",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Thu, 24 Dec 2026 06:29:15 +0000"
+    },
+    {
+      "id": "5cfe1f691bdd808a",
+      "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
+      "url": "https://arxiv.org/abs/2612.37756",
+      "source": "arXiv cs.CR",
+      "category": "security",
+      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 21 Dec 2026]\nTitle:PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles\nView PDF HTML (experimental)\n            Abstract:Autonomous vehicles rely on camera-based object detectors to find stop signs, and a pri",
+      "importance": 1.6,
+      "matched": [],
+      "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "7e98065778d5919d",
+      "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+      "url": "https://arxiv.org/abs/2612.37759",
+      "source": "arXiv cs.CR",
+      "category": "security",
+      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 22 Dec 2026]\nTitle:Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks\nView PDF HTML (experimental)\n            Abstract:KV-cache compression has recently been repurposed as a training-free",
+      "importance": 1.6,
+      "matched": [],
+      "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "6b74bdb18b1881de",
+      "title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
+      "url": "https://arxiv.org/abs/2612.37918",
+      "source": "arXiv cs.CR",
+      "category": "security",
+      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 22 Dec 2026]\nTitle:Putting Words in the Model's Mouth: Checking LLM Transcripts\nView PDF HTML (experimental)\n            Abstract:Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verif",
+      "importance": 1.6,
+      "matched": [],
+      "published": "Thu, 24 Dec 2026 00:00:00 -0500"
     }
   ]
 }
