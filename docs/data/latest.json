@@ -1,454 +1,338 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T10:58:21.834677+09:00",
-  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers」입니다.",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:54:12.074898+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version」입니다.",
   "stats": {
-    "collected": 27,
-    "summarized": 27,
+    "collected": 17,
+    "summarized": 17,
     "picked": 10,
     "llm": "live"
   },
   "items": [
     {
-      "id": "c56c5ab286a00876",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "id": "e0673355fb327aed",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\nThe software company said it has received conf",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
       "why": "",
       "importance": 3.4,
       "matched": [
-        "zero-day"
+        "RCE"
       ],
-      "published": "Thu, 24 Dec 2026 21:32:30 +0530"
+      "published": "Fri, 25 Dec 2026 21:23:47 +0530"
     },
     {
-      "id": "d888781c5acce011",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "id": "7c882282404a7b93",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\nThe three critical-severity security flaws are listed below -\n- CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection v",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
       "why": "",
       "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Thu, 24 Dec 2026 14:54:16 +0530"
+      "published": "Fri, 25 Dec 2026 12:23:34 +0530"
     },
     {
-      "id": "a6c398fd22381bf2",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "id": "4a3ad37d1c0fc8ac",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.\nThe company says that \"complex AI generated multi-step attacks are currently being developed and used,\" and it is \"aware of targeted exploi",
-      "why": "",
-      "importance": 3.4,
-      "matched": [
-        "zero-day"
-      ],
-      "published": "Thu, 24 Dec 2026 08:02:50 -0500"
-    },
-    {
-      "id": "d46863fba7acdc6d",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.\nTracked as CVE-2026-126983, this high-severity SMB 3.1.1 vulnerability stems from a nonce-reuse weakn",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.\nThe backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53, which were ",
       "why": "",
       "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Thu, 24 Dec 2026 05:50:25 -0500"
+      "published": "Fri, 25 Dec 2026 10:21:32 -0500"
     },
     {
-      "id": "4586c4d4f4e2d9c7",
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "source": "SecurityWeek",
+      "id": "c160a64b505c7ac1",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "A threat actor breached ScyllaDB’s Scylla Cloud platform, accessing credentials and private source code, and reading data from multiple customer clusters.\nThe incident unfolded between December 16 and December 19. It started with a zero-day vulnerability and continued with exposed credentials, resul",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 an",
       "why": "",
-      "importance": 3.0,
-      "matched": [
-        "zero-day"
-      ],
-      "published": "Thu, 24 Dec 2026 12:19:04 +0000"
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 03:40:54 +0530"
     },
     {
-      "id": "bc6e3fc9b9f61b39",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "id": "e24ba72ff7ed0afa",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Fri, 25 Dec 2026 23:58:52 +0530"
+    },
+    {
+      "id": "d383c390fcb42366",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "24th December 2026 - Link Blog\nSharing SQLite databases with others on dbshare.town (Datasette Advent Day 24). dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its inte",
+      "summary": "25th December 2026\nFor Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\nRecent articles\n- Claude 5.6 ",
       "why": "",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-24T22:58:15+00:00"
+      "published": "2026-12-25T15:45:33+00:00"
     },
     {
-      "id": "c556a47a1de8ae24",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "id": "c8c84f9757f21c9e",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "25th December 2026 - Link Blog\nHow I build and release Datasette plugins (Datasette Advent Day 25). My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\nThe plugin built in the v",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-25T11:31:54+00:00"
+    },
+    {
+      "id": "c787554bcaca3930",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 22 Dec 2026]\nTitle:The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs\nView PDF HTML (experimental)\n            Abstract:Safety claims about the behavior of large language",
+      "why": "",
+      "importance": 2.6,
+      "matched": [
+        "supply chain"
+      ],
+      "published": "Fri, 25 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "a8120882957d1798",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite of music, art, poetry, and opera, which culminated in a video-game-slash-polyamo",
+      "summary": "In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.\nI’m calling it “pace-quitting,”",
       "why": "",
       "importance": 2.2,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 22:32:42 +0000"
+      "published": "Fri, 25 Dec 2026 23:25:29 +0000"
     },
     {
-      "id": "221d5fba85d45453",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
+      "id": "e63e52fb5a4082ab",
+      "title": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
       "category": "ai",
-      "summary": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech.\nLast year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI an",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 22 Dec 2026]\nTitle:(Why) Are AI Models Dishonest?\nView PDF HTML (experimental)\n            Abstract:Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes m",
       "why": "",
-      "importance": 2.2,
+      "importance": 1.6,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 16:01:28 +0000"
-    },
-    {
-      "id": "ff1d0d2ea57e6394",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Things, a popular to-do app and Apple’s 2026 Mac App of the Year, is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.\nToday, people use Things to ",
-      "why": "",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "id": "f5c85fb931b06532",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million.\nTerra Security provides cybersecurity products that allow companies to stress-test their networks and web a",
-      "why": "",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Wed, 23 Dec 2026 18:12:10 +0000"
+      "published": "Fri, 25 Dec 2026 00:00:00 -0500"
     }
   ],
   "all_items": [
     {
-      "id": "c56c5ab286a00876",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "id": "e0673355fb327aed",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\nThe software company said it has received conf",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
       "importance": 3.4,
       "matched": [
-        "zero-day"
+        "RCE"
       ],
-      "published": "Thu, 24 Dec 2026 21:32:30 +0530"
+      "published": "Fri, 25 Dec 2026 21:23:47 +0530"
     },
     {
-      "id": "d888781c5acce011",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "id": "7c882282404a7b93",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\nThe three critical-severity security flaws are listed below -\n- CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection v",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
       "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Thu, 24 Dec 2026 14:54:16 +0530"
+      "published": "Fri, 25 Dec 2026 12:23:34 +0530"
     },
     {
-      "id": "a6c398fd22381bf2",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "id": "4a3ad37d1c0fc8ac",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "source": "BleepingComputer",
       "category": "security",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.\nThe company says that \"complex AI generated multi-step attacks are currently being developed and used,\" and it is \"aware of targeted exploi",
-      "importance": 3.4,
-      "matched": [
-        "zero-day"
-      ],
-      "published": "Thu, 24 Dec 2026 08:02:50 -0500"
-    },
-    {
-      "id": "d46863fba7acdc6d",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.\nTracked as CVE-2026-126983, this high-severity SMB 3.1.1 vulnerability stems from a nonce-reuse weakn",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.\nThe backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53, which were ",
       "importance": 3.4,
       "matched": [
         "CVE-2026"
       ],
-      "published": "Thu, 24 Dec 2026 05:50:25 -0500"
+      "published": "Fri, 25 Dec 2026 10:21:32 -0500"
     },
     {
-      "id": "4586c4d4f4e2d9c7",
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "A threat actor breached ScyllaDB’s Scylla Cloud platform, accessing credentials and private source code, and reading data from multiple customer clusters.\nThe incident unfolded between December 16 and December 19. It started with a zero-day vulnerability and continued with exposed credentials, resul",
-      "importance": 3.0,
-      "matched": [
-        "zero-day"
-      ],
-      "published": "Thu, 24 Dec 2026 12:19:04 +0000"
-    },
-    {
-      "id": "bc6e3fc9b9f61b39",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "id": "d383c390fcb42366",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "source": "Simon Willison",
       "category": "ai",
-      "summary": "24th December 2026 - Link Blog\nSharing SQLite databases with others on dbshare.town (Datasette Advent Day 24). dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its inte",
+      "summary": "25th December 2026\nFor Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\nRecent articles\n- Claude 5.6 ",
       "importance": 2.6,
       "matched": [],
-      "published": "2026-12-24T22:58:15+00:00"
+      "published": "2026-12-25T15:45:33+00:00"
     },
     {
-      "id": "fe023f36f79f912f",
-      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-      "url": "https://arxiv.org/abs/2612.37946",
-      "source": "arXiv cs.CR",
-      "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 22 Dec 2026]\nTitle:Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems\nView PDF HTML (experimental)\n            Abstract:In LLM-based multi-agent systems, the well-studied problem of prompt i",
+      "id": "c8c84f9757f21c9e",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "25th December 2026 - Link Blog\nHow I build and release Datasette plugins (Datasette Advent Day 25). My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\nThe plugin built in the v",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-25T11:31:54+00:00"
+    },
+    {
+      "id": "c787554bcaca3930",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 22 Dec 2026]\nTitle:The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs\nView PDF HTML (experimental)\n            Abstract:Safety claims about the behavior of large language",
       "importance": 2.6,
       "matched": [
-        "agent"
+        "supply chain"
       ],
-      "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+      "published": "Fri, 25 Dec 2026 00:00:00 -0500"
     },
     {
-      "id": "36b882b9de62b4d6",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "id": "c160a64b505c7ac1",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\nGuardio Labs, which shared its findings with The Hacker News ahead ",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 an",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 19:39:37 +0530"
+      "published": "Sat, 26 Dec 2026 03:40:54 +0530"
     },
     {
-      "id": "85146fb91c0115b9",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "id": "e24ba72ff7ed0afa",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 19:36:20 +0530"
+      "published": "Fri, 25 Dec 2026 23:58:52 +0530"
     },
     {
-      "id": "5d6d007f96a13f71",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "id": "89c144aa7398d08f",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 14:54:19 +0530"
+      "published": "Fri, 25 Dec 2026 22:49:21 +0530"
     },
     {
-      "id": "380b317eaf5559ca",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "id": "ae09608f5ff70189",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\"It keeps the command set and response formats of earlier builds, but its co",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 12:02:03 +0530"
+      "published": "Fri, 25 Dec 2026 15:31:01 +0530"
     },
     {
-      "id": "c3b19866b4e38964",
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "id": "97f72a19083b70a4",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
       "source": "The Hacker News",
       "category": "security",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\nThe vulnerabilities are listed below -\n- CV",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 11:18:28 +0530"
+      "published": "Fri, 25 Dec 2026 14:45:38 +0530"
     },
     {
-      "id": "ffab61f442dd4d1c",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "BleepingComputer",
+      "id": "352d4106f9cba2b6",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
       "category": "security",
-      "summary": "Singapore’s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country’s health minister indicating that threat actors may have used AI tools in the attack.\nNHG Health is a public healthcare group serving central and northern Singapore, operating hospitals, c",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.\nThe altered listing carried fresh signatures that verify agains",
       "importance": 2.4,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 15:35:45 -0500"
+      "published": "Fri, 25 Dec 2026 11:39:38 +0530"
     },
     {
-      "id": "0bdc250ceaea2aed",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.\nThe incident occurred last Friday and was discovered the following day, after the partner identified unauthorized data extraction ",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 09:00:43 -0500"
-    },
-    {
-      "id": "880d98c082a89ff7",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.\nThe Ops Manager on-premises management platform helps deploy, monitor, back up, and scale self-hosted MongoDB databases, and supports scheduled snap",
-      "importance": 2.4,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 04:49:51 -0500"
-    },
-    {
-      "id": "c556a47a1de8ae24",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "id": "a8120882957d1798",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch AI",
       "category": "ai",
-      "summary": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite of music, art, poetry, and opera, which culminated in a video-game-slash-polyamo",
+      "summary": "In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.\nI’m calling it “pace-quitting,”",
       "importance": 2.2,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 22:32:42 +0000"
+      "published": "Fri, 25 Dec 2026 23:25:29 +0000"
     },
     {
-      "id": "221d5fba85d45453",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech.\nLast year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI an",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 16:01:28 +0000"
-    },
-    {
-      "id": "ff1d0d2ea57e6394",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Things, a popular to-do app and Apple’s 2026 Mac App of the Year, is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.\nToday, people use Things to ",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "id": "f5c85fb931b06532",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million.\nTerra Security provides cybersecurity products that allow companies to stress-test their networks and web a",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Wed, 23 Dec 2026 18:12:10 +0000"
-    },
-    {
-      "id": "28332c26199ef9fd",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Tech Review AI",
-      "category": "ai",
-      "summary": "AI is giving people an extreme case of future shock\nThe technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance.\nLast August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, pl",
-      "importance": 2.2,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "id": "b43b7dbabbc0b224",
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "id": "d40cf565d7540c9e",
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
       "source": "SecurityWeek",
       "category": "security",
-      "summary": "Threat actors have been exploiting two vulnerabilities in Quantum CatDV as zero-days, and the US cybersecurity agency CISA is asking for their immediate patching.\nA media asset management (MAM) backend, Quantum CatDV Server (formerly Square Box CatDV) provides content discovery, organization, and wo",
+      "summary": "Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders.\nThis week’s edition covers encryption research, data breaches, new malware, espionage, energy sector att",
       "importance": 2.0,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 12:34:14 +0000"
+      "published": "Fri, 25 Dec 2026 12:33:46 +0000"
     },
     {
-      "id": "d701f336a61ad901",
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has added two Movable Type flaws to its Known Exploited Vulnerabilities (KEV) catalog, calling for their immediate patching.\nMovable Type is a content management system (CMS) and publishing platform developed by Six Apart. The flaws adde",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 12:25:47 +0000"
-    },
-    {
-      "id": "96e5a290c4bb9bda",
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Palo Alto Networks on Wednesday announced plans to acquire Israeli cybersecurity startup Terra Security to bolster its AI-powered offensive security capabilities.\nFinancial terms have not been disclosed, but Israeli business publications Globes and Calcalist put the acquisition price at approximatel",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 08:59:53 +0000"
-    },
-    {
-      "id": "ff47f520d740a750",
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-      "source": "SecurityWeek",
-      "category": "security",
-      "summary": "Anthropic on Tuesday shared the first results of its OSS Scanner initiative, reporting that open source software maintainers have addressed more than 21,000 issues discovered by its AI models since the program launched in October.\nOSS Scanner is a free, opt-in service that periodically analyzes enro",
-      "importance": 2.0,
-      "matched": [],
-      "published": "Thu, 24 Dec 2026 06:29:15 +0000"
-    },
-    {
-      "id": "5cfe1f691bdd808a",
-      "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
-      "url": "https://arxiv.org/abs/2612.37756",
-      "source": "arXiv cs.CR",
-      "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 21 Dec 2026]\nTitle:PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles\nView PDF HTML (experimental)\n            Abstract:Autonomous vehicles rely on camera-based object detectors to find stop signs, and a pri",
+      "id": "e63e52fb5a4082ab",
+      "title": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 22 Dec 2026]\nTitle:(Why) Are AI Models Dishonest?\nView PDF HTML (experimental)\n            Abstract:Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes m",
       "importance": 1.6,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+      "published": "Fri, 25 Dec 2026 00:00:00 -0500"
     },
     {
-      "id": "7e98065778d5919d",
-      "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
-      "url": "https://arxiv.org/abs/2612.37759",
-      "source": "arXiv cs.CR",
-      "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 22 Dec 2026]\nTitle:Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks\nView PDF HTML (experimental)\n            Abstract:KV-cache compression has recently been repurposed as a training-free",
+      "id": "bb9c75c3b070046c",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 22 Dec 2026]\nTitle:Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems\nView PDF HTML (experimental)\n            Abstract:AI agents are increasingly used for complex, real-world engineering work. Yet current f",
       "importance": 1.6,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+      "published": "Fri, 25 Dec 2026 00:00:00 -0500"
     },
     {
-      "id": "6b74bdb18b1881de",
-      "title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
-      "url": "https://arxiv.org/abs/2612.37918",
-      "source": "arXiv cs.CR",
-      "category": "security",
-      "summary": "Computer Science > Cryptography and Security\n  [Submitted on 22 Dec 2026]\nTitle:Putting Words in the Model's Mouth: Checking LLM Transcripts\nView PDF HTML (experimental)\n            Abstract:Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verif",
+      "id": "0b4b8d8f52a747ef",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 22 Dec 2026]\nTitle:MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading\nView PDF HTML (experimental)\n            Abstract:Most mathematical-reasoning benchmarks pair a static question with one reference an",
       "importance": 1.6,
       "matched": [],
-      "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+      "published": "Fri, 25 Dec 2026 00:00:00 -0500"
     }
   ]
 }
