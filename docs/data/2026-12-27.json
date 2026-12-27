@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:04:59.984593+09:00",
+  "briefing": "오늘 10건이 수집되었습니다. 가장 주목할 항목은 「Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs」입니다.",
+  "stats": {
+    "collected": 13,
+    "summarized": 13,
+    "picked": 10,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "b9394972bca77a48",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 14:17:44 +0530"
+    },
+    {
+      "id": "90da9cebf1c7fbfa",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 12:16:11 +0530"
+    },
+    {
+      "id": "ada30f1d438aafba",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.\nIn an update published on its website, Orlando Health said it began taking IT systems offline on the evening of ",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500"
+    },
+    {
+      "id": "17a9de14ad22c338",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.\nThe company says it patched the vulnerability and that the incident d",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 10:32:34 -0500"
+    },
+    {
+      "id": "a4d4eb3922960949",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.\nKali Linux is a distribution designed for cybersecurity professionals and ethical h",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 09:31:40 -0500"
+    },
+    {
+      "id": "12f54352f7717f8f",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "26th December 2026\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the mos",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-26T05:10:47+00:00"
+    },
+    {
+      "id": "53c54162f59165cf",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "25th December 2026\nThe plugin I built while recording this video.\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databas",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-25T08:57:27+00:00"
+    },
+    {
+      "id": "1088c21ad7967c5b",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal.\nThe WSJ says it reviewed data from servers tied ",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 21:30:32 +0000"
+    },
+    {
+      "id": "a2c63a5590a1aa25",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science.\nConducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewher",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 18:25:12 +0000"
+    },
+    {
+      "id": "7cb98c2562b7ebc9",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 23 Dec 2026]\nTitle:What Language Model Agents Can Infer from the Weights of DNA and Protein Models\nView PDF HTML (experimental)\n            Abstract:Recent work reports that language-model agents can infer properties of neural networks direc",
+      "why": "",
+      "importance": 1.6,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 00:00:00 -0500"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "12f54352f7717f8f",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "26th December 2026\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the mos",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-26T05:10:47+00:00"
+    },
+    {
+      "id": "53c54162f59165cf",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "25th December 2026\nThe plugin I built while recording this video.\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databas",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-25T08:57:27+00:00"
+    },
+    {
+      "id": "b9394972bca77a48",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 14:17:44 +0530"
+    },
+    {
+      "id": "90da9cebf1c7fbfa",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 12:16:11 +0530"
+    },
+    {
+      "id": "ada30f1d438aafba",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.\nIn an update published on its website, Orlando Health said it began taking IT systems offline on the evening of ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500"
+    },
+    {
+      "id": "17a9de14ad22c338",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.\nThe company says it patched the vulnerability and that the incident d",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 10:32:34 -0500"
+    },
+    {
+      "id": "a4d4eb3922960949",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.\nKali Linux is a distribution designed for cybersecurity professionals and ethical h",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 09:31:40 -0500"
+    },
+    {
+      "id": "1088c21ad7967c5b",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal.\nThe WSJ says it reviewed data from servers tied ",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 21:30:32 +0000"
+    },
+    {
+      "id": "a2c63a5590a1aa25",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science.\nConducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewher",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 18:25:12 +0000"
+    },
+    {
+      "id": "7cb98c2562b7ebc9",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 23 Dec 2026]\nTitle:What Language Model Agents Can Infer from the Weights of DNA and Protein Models\nView PDF HTML (experimental)\n            Abstract:Recent work reports that language-model agents can infer properties of neural networks direc",
+      "importance": 1.6,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "c55a64ea4f5cad7c",
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 23 Dec 2026]\nTitle:Safe Automated Research\nView PDF HTML (experimental)\n            Abstract:As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment ",
+      "importance": 1.6,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "69c613addd642f44",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 23 Dec 2026]\nTitle:Design and Analysis of Nano Medical Foundation Models\nView PDF HTML (experimental)\n            Abstract:This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only languag",
+      "importance": 1.6,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "id": "6f1393e4097e8239",
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv cs.AI",
+      "category": "ai",
+      "summary": "Computer Science > Artificial Intelligence\n  [Submitted on 13 Nov 2026]\nTitle:Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels\nView PDF HTML (experimental)\n            Abstract:Rolling-horizon satellite scheduling for moving vessels requires observati",
+      "importance": 1.6,
+      "matched": [],
+      "published": "Sat, 26 Dec 2026 00:00:00 -0500"
+    }
+  ]
+}
