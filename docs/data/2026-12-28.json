@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:46:47.300961+09:00",
+  "briefing": "오늘 7건이 수집되었습니다. 가장 주목할 항목은 「Vodafone data breach exposes banking details of some UK customers」입니다.",
+  "stats": {
+    "collected": 8,
+    "summarized": 8,
+    "picked": 7,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "7159ae83f9f0dffc",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.\nVodafone is a British telecommunications giant that provides mobile and fixed-line services to approximately 361 milli",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500"
+    },
+    {
+      "id": "5b681e89c940f687",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.\nRogers Communications is one of Canada's largest telecommunications companies, providing wireless, internet, television, ",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 10:37:46 -0500"
+    },
+    {
+      "id": "f3df2abbd9888490",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "27th December 2026 - Link Blog\nPublishing Git repos with a static site generator (via) Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository u",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-27T12:25:25+00:00"
+    },
+    {
+      "id": "c131aa7ec72dd660",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "27th December 2026 - Link Blog\nEndings and Beginnings. Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people wh",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-27T11:54:04+00:00"
+    },
+    {
+      "id": "1f42131e05e11d36",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "27th December 2026\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for p",
+      "why": "",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-27T10:05:56+00:00"
+    },
+    {
+      "id": "9c96e181c4914d1d",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios.\nThe message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement T",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 22:15:00 +0000"
+    },
+    {
+      "id": "8e170930ce66db74",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”\nThe company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.\nEarlier this month, the Nati",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 19:32:22 +0000"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "f3df2abbd9888490",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "27th December 2026 - Link Blog\nPublishing Git repos with a static site generator (via) Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository u",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-27T12:25:25+00:00"
+    },
+    {
+      "id": "c131aa7ec72dd660",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "27th December 2026 - Link Blog\nEndings and Beginnings. Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people wh",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-27T11:54:04+00:00"
+    },
+    {
+      "id": "1f42131e05e11d36",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "27th December 2026\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for p",
+      "importance": 2.6,
+      "matched": [],
+      "published": "2026-12-27T10:05:56+00:00"
+    },
+    {
+      "id": "7159ae83f9f0dffc",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.\nVodafone is a British telecommunications giant that provides mobile and fixed-line services to approximately 361 milli",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500"
+    },
+    {
+      "id": "5b681e89c940f687",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.\nRogers Communications is one of Canada's largest telecommunications companies, providing wireless, internet, television, ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 10:37:46 -0500"
+    },
+    {
+      "id": "9c96e181c4914d1d",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios.\nThe message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement T",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 22:15:00 +0000"
+    },
+    {
+      "id": "8e170930ce66db74",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”\nThe company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.\nEarlier this month, the Nati",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 19:32:22 +0000"
+    },
+    {
+      "id": "27efa4f483e1f51d",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one business suffering losses of hundreds of thousands of dollars.\nThe latest attacks in China mark the first reported cases in the country since a rise in AI-linked c",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Sun, 27 Dec 2026 17:00:00 +0000"
+    }
+  ]
+}
