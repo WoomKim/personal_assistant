@@ -56,15 +56,17 @@ PROVIDERS = [
         "key_env": "CEREBRAS_API_KEY",
         "model": "gpt-oss-120b",
         "ctx": 8000,          # 무료 티어 컨텍스트 제한
+        "extra": {"reasoning_effort": "low"},
         "rpm": 30,            # 분당 요청 제한
     },
     {
         "name": "groq",
         "base_url": "https://api.groq.com/openai/v1",
         "key_env": "GROQ_API_KEY",
-        "model": "llama-3.3-70b-versatile",
+        "model": "openai/gpt-oss-120b",  # llama-3.3-70b-versatile은 2026-08-16 종료
         "ctx": 32000,
-        "rpm": 30,
+        "rpm": 2.5,           # 무료 한도: 분당 8K 토큰, 하루 100회·200K 토큰
+        "extra": {"reasoning_effort": "low"},
     },
     {
         "name": "ollama",   # 집 PC가 켜져 있을 때만 (선택)
@@ -227,6 +229,9 @@ class LLM:
             return
 
         for p in PROVIDERS:
+            # Ollama는 주소를 직접 지정했을 때만 사용 (Actions에는 로컬 서버가 없음)
+            if p["name"] == "ollama" and not os.getenv("OLLAMA_URL"):
+                continue
             key = os.getenv(p["key_env"], "") if p["key_env"] else "local"
             if not key:
                 continue
@@ -240,7 +245,7 @@ class LLM:
             names = ", ".join(p["name"] for p, _ in self.clients)
             log(f"LLM 폴백 체인: {names}")
 
-    def _throttle(self, rpm: int) -> None:
+    def _throttle(self, rpm: float) -> None:
         gap = 60.0 / max(rpm, 1)
         wait = gap - (time.time() - self._last_call)
         if wait > 0:
@@ -261,8 +266,12 @@ class LLM:
                     ],
                     temperature=0.3,
                     max_tokens=max_tokens,
+                    **provider.get("extra", {}),
                 )
-                return resp.choices[0].message.content
+                content = resp.choices[0].message.content
+                if content and content.strip():
+                    return content
+                log(f"  ! {provider['name']} 빈 응답 → 폴백")
             except Exception as e:
                 log(f"  ! {provider['name']} 실패 ({type(e).__name__}) → 폴백")
                 continue
@@ -292,12 +301,13 @@ MAP_SYSTEM = """너는 AI/보안 뉴스 분석가다. 반드시 아래 규칙을
 
 규칙:
 1. 제공된 본문에 명시된 내용만 사용한다. 본문에 없는 사실, 수치, 인용은 절대 만들어내지 않는다.
-2. 요약은 한국어로 쓴다. 고유명사·제품명·CVE 번호는 원문 그대로 둔다.
+2. title_ko와 summary_ko, why는 한국어로, summary_en은 영어로 쓴다. 고유명사·제품명·CVE 번호는 원문 그대로 둔다.
+   두 요약은 같은 내용이어야 하고, 본문 문장을 그대로 옮기지 말고 새로 쓴다.
 3. 정보가 부족하면 importance를 1로 준다.
 4. JSON 객체 하나만 출력한다. 설명이나 코드펜스를 붙이지 않는다.
 
 출력 형식:
-{"summary": "2문장 이내 한국어 요약", "importance": 1-5, "why": "왜 중요한지 한 문장"}
+{"title_ko": "한국어 제목", "summary_ko": "2문장 이내 한국어 요약", "summary_en": "the same summary in English, at most 2 sentences", "importance": 1-5, "why": "왜 중요한지 한 문장"}
 
 importance 기준:
 5 = 실제 악용 중인 취약점, 대규모 침해, 판도를 바꾸는 모델/제품 출시
@@ -316,11 +326,15 @@ def summarize_one(llm: LLM, article: dict, char_limit: int, watchlist: list[str]
         f"출처: {article['source']}\n"
         f"본문:\n{body}"
     )
-    raw = llm.chat(MAP_SYSTEM, user, max_tokens=400)
+    raw = llm.chat(MAP_SYSTEM, user, max_tokens=1200)
     parsed = parse_json_loose(raw) if raw else None
 
-    if parsed:
-        article["summary"] = str(parsed.get("summary", ""))[:400]
+    # 사이트에 싣는 번역·요약. 비어 있으면 사이트는 원문 제목만 보여 줍니다.
+    for key in ("title_ko", "summary_ko", "summary_en"):
+        article[key] = str((parsed or {}).get(key) or "").strip()[:400]
+
+    if parsed and article["summary_ko"]:
+        article["summary"] = article["summary_ko"]
         article["why"] = str(parsed.get("why", ""))[:200]
         try:
             base = float(parsed.get("importance", 2))
@@ -360,7 +374,7 @@ def build_briefing(llm: LLM, picked: list[dict]) -> str:
         f"- [{a['category'].upper()}] {a['title']} — {a['summary']}"
         for a in picked
     ]
-    raw = llm.chat(REDUCE_SYSTEM, "\n".join(lines), max_tokens=600)
+    raw = llm.chat(REDUCE_SYSTEM, "\n".join(lines), max_tokens=1200)
     if raw:
         return raw.strip()
     top = picked[0]
@@ -476,13 +490,15 @@ def main() -> int:
             "collected": len(articles),
             "summarized": len(summarized),
             "picked": len(picked),
-            "llm": "dry-run" if llm.dry_run else "live",
+            # 요약이 하나도 안 나왔으면 live라고 적지 않습니다
+            "llm": "live" if any(a["summary_ko"] for a in summarized) else "dry-run",
         },
         "items": [
             {
                 k: a[k]
                 for k in (
                     "id", "title", "url", "source", "category",
+                    "title_ko", "summary_ko", "summary_en",
                     "summary", "why", "importance", "matched", "published",
                 )
             }
@@ -492,6 +508,7 @@ def main() -> int:
             {
                 k: a[k]
                 for k in ("id", "title", "url", "source", "category",
+                          "title_ko", "summary_ko", "summary_en",
                           "summary", "importance", "matched", "published")
             }
             for a in sorted(summarized, key=lambda x: x["importance"], reverse=True)
@@ -512,7 +529,7 @@ def main() -> int:
         reverse=True,
     )
     (DATA_DIR / "index.json").write_text(
-        json.dumps({"dates": dates[:180]}, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps({"dates": dates}, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
     # 8) seen 갱신
