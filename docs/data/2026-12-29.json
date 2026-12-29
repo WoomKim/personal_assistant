@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:03:58.533452+09:00",
+  "briefing": "오늘 8건이 수집되었습니다. 가장 주목할 항목은 「CISA Adds Three Known Exploited Vulnerabilities to Catalog」입니다.",
+  "stats": {
+    "collected": 26,
+    "summarized": 26,
+    "picked": 8,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "538006770148f75b",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds Three Known Exploited Vulnerabilities to Catalog\nCISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability\n- CVE-2026-152654 SonicWall SMA100",
+      "why": "",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 28 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "769f87ec4ab5fc0c",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.\nThe exploit requires no authentication and can lead to remote code execution with SYSTEM privileges. Vendor Halo is urging custo",
+      "why": "",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Mon, 28 Dec 2026 14:59:35 -0500"
+    },
+    {
+      "id": "e8b4068bee216088",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "PaperCut warns of AI-assisted attacks exploiting zero-day vulnerabilities in PaperCut NG/MF as part of complex multi-step exploits identified by Anthropic.\nThe printing software company has not shared technical details on the exploited flaws, but gave customers advance notice that fixes will be roll",
+      "why": "",
+      "importance": 3.0,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Mon, 28 Dec 2026 07:27:09 +0000"
+    },
+    {
+      "id": "02f577df0603354d",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\nThe bug lets anyone read files inside the SOGo container without signing in, and it says the ",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 29 Dec 2026 08:31:25 +0530"
+    },
+    {
+      "id": "7eaa7eb58abd465f",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w",
+      "why": "",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 22:30:39 +0530"
+    },
+    {
+      "id": "a5afb46d3620af15",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs. But looking back, the picture doesn’t scream job apocalypse, at least not yet.\nIt’s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts thr",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 22:30:28 +0000"
+    },
+    {
+      "id": "89a3a6fec92336ef",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.\nYet the two models looked identical by one measure OpenAI now wants to use to pace AI development.\nThat measure, known as perplexity, tracks how well an AI model predicts",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 21:27:00 +0000"
+    },
+    {
+      "id": "c7432ebaf23457e8",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of",
+      "why": "",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 20:33:01 +0000"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "538006770148f75b",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "summary": "CISA Adds Three Known Exploited Vulnerabilities to Catalog\nCISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n- CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability\n- CVE-2026-152654 SonicWall SMA100",
+      "importance": 4.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Mon, 28 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "769f87ec4ab5fc0c",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.\nThe exploit requires no authentication and can lead to remote code execution with SYSTEM privileges. Vendor Halo is urging custo",
+      "importance": 3.4,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Mon, 28 Dec 2026 14:59:35 -0500"
+    },
+    {
+      "id": "e8b4068bee216088",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "PaperCut warns of AI-assisted attacks exploiting zero-day vulnerabilities in PaperCut NG/MF as part of complex multi-step exploits identified by Anthropic.\nThe printing software company has not shared technical details on the exploited flaws, but gave customers advance notice that fixes will be roll",
+      "importance": 3.0,
+      "matched": [
+        "zero-day"
+      ],
+      "published": "Mon, 28 Dec 2026 07:27:09 +0000"
+    },
+    {
+      "id": "02f577df0603354d",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\nThe bug lets anyone read files inside the SOGo container without signing in, and it says the ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Tue, 29 Dec 2026 08:31:25 +0530"
+    },
+    {
+      "id": "7eaa7eb58abd465f",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 22:30:39 +0530"
+    },
+    {
+      "id": "9a1e48027e237cad",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.\nThe activity, detailed by Broadcom's cybers",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 21:57:40 +0530"
+    },
+    {
+      "id": "9b7b9b9f1b1d426c",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\nThe incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 21:39:24 +0530"
+    },
+    {
+      "id": "79314947bbb597b2",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).\nThe malware kit, according to SafeDep, is split across the three packages so that no single pac",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 21:34:50 +0530"
+    },
+    {
+      "id": "ef7a1a5b4d10f7c2",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\nTo that end, the company has updated its Generative AI P",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 21:17:05 +0530"
+    },
+    {
+      "id": "ebbd21dbb85f03d7",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\nThe advisory, published yesterday on th",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 11:16:55 +0530"
+    },
+    {
+      "id": "b8ecf05da1d9f2e9",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 10:04:56 +0530"
+    },
+    {
+      "id": "d98d15f21a0a9bb8",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Japan's Digital Agency on Friday disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of about 300,000 people, including the national ID numbers of about 9,000.\nThe incident was discovered on December 19, after multiple system",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 17:51:08 -0500"
+    },
+    {
+      "id": "4d67993bdc1e92e4",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.\nThe company said the unauthorized access stemmed from a single sign-on (SSO) configuration issue.\nThe service was taken down on December 26 at ",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 16:37:41 -0500"
+    },
+    {
+      "id": "9f189192657b580a",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.\nMistral began emailing affected customers on December 24, urging them to revoke or rotate any secrets or credentials that may have been",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 10:45:22 -0500"
+    },
+    {
+      "id": "90f9ffd6b6044ea2",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.\nThe undocumented component scanned systems for more than 120 data points and was discovered after a Chinese software d",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 10:23:54 -0500"
+    },
+    {
+      "id": "f6608a40dea35568",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.\nBasic authentication (also known as legacy authentication or proxy authentication) is an HTTP-based auth scheme that lets applications send credentials in plain te",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 09:39:18 -0500"
+    },
+    {
+      "id": "3f75a46227254573",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.\nThis comes as an update to Weaponizable File Protection, a Teams messaging safety feature that blocks chat or channel messages with dang",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 08:28:56 -0500"
+    },
+    {
+      "id": "c16969f7c5b6dd55",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.\nSpringer Nature publishes Nature, one of the world's most prestigious weekly peer-reviewed science journals, along with academic books, database",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 07:23:41 -0500"
+    },
+    {
+      "id": "a5afb46d3620af15",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs. But looking back, the picture doesn’t scream job apocalypse, at least not yet.\nIt’s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts thr",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 22:30:28 +0000"
+    },
+    {
+      "id": "89a3a6fec92336ef",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.\nYet the two models looked identical by one measure OpenAI now wants to use to pace AI development.\nThat measure, known as perplexity, tracks how well an AI model predicts",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 21:27:00 +0000"
+    },
+    {
+      "id": "c7432ebaf23457e8",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 20:33:01 +0000"
+    },
+    {
+      "id": "1ebbb40dc6036e1b",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "French artificial intelligence company Mistral AI has disclosed a security breach that may have exposed customers’ source code, files, and AI session histories.\nMistral started notifying affected customers on December 24 and confirmed the incident to AFP on Sunday.\nThe intrusion affected some of the",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 12:15:22 +0000"
+    },
+    {
+      "id": "d95980e376c1c740",
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "British telecommunications company Vodafone said Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected.\nThe company said “limited information” about some customers was accessed and that affected users were told by ",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 09:57:23 +0000"
+    },
+    {
+      "id": "c15e472621d7673b",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Education technology company Blackboard has begun restoring its learning platform after taking it offline worldwide in response to a cyberattack.\nThe outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.\nAccordin",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 09:04:53 +0000"
+    },
+    {
+      "id": "61e4b3dd6f8e3389",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.\nMeta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ba",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 07:50:08 +0000"
+    },
+    {
+      "id": "92107bb764cffad2",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "summary": "Canadian telecom giant Rogers Communications notified some customers on December 26 that their personal information may have been compromised in a cyberattack. This is the second data breach the company has publicly disclosed in 2026.\nRogers detected an intrusion on December 20. The attackers gained",
+      "importance": 2.0,
+      "matched": [],
+      "published": "Mon, 28 Dec 2026 05:41:08 +0000"
+    }
+  ]
+}
