@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:09:23.587066+09:00",
+  "briefing": "CISA는 실제 악용 증거가 확인된 8개의 취약점을 KEV 카탈로그에 추가했으며, 연방 기관은 이를 우선적으로 패치해야 한다는 점이 오늘 보안 흐름의 핵심이다. 특히 “Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds”와 “Critical ByteDance AI Agent Vulnerability Exploited in Attacks”에서 보듯, 최신 취약점이 짧은 시간 안에 대규모 세션 탈취와 인증 없는 명령 실행으로 악용되고 있다. 동시에 “AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure”는 AI가 API 표면을 자동 탐색해 권한 상승을 시도할 수 있음을 보여, AI 기반 공격 대응이 시급함을 강조한다. 따라서 모든 조직은 CISA가 지정한 취약점과 AI 활용 악용 사례를 중심으로 신속한 패치와 방어 체계 강화에 집중해야 한다.",
+  "stats": {
+    "collected": 23,
+    "summarized": 23,
+    "picked": 7,
+    "llm": "live"
+  },
+  "items": [
+    {
+      "id": "bb6d18169a654a91",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "title_ko": "CISA, 8개의 신규 악용 취약점 KEV 카탈로그에 추가",
+      "summary_ko": "CISA는 실제 악용 증거가 있는 8개의 취약점을 KEV 카탈로그에 등록했으며, 연방 기관은 이를 우선적으로 패치해야 한다.",
+      "summary_en": "CISA added eight actively exploited vulnerabilities to its KEV Catalog, urging federal agencies to prioritize their remediation.",
+      "summary": "CISA는 실제 악용 증거가 있는 8개의 취약점을 KEV 카탈로그에 등록했으며, 연방 기관은 이를 우선적으로 패치해야 한다.",
+      "why": "중대한 악용 위험을 가진 취약점이 공식적으로 강조돼 신속한 대응이 필요하기 때문이다",
+      "importance": 6.0,
+      "matched": [],
+      "published": "Wed, 30 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "88041659ff8a19bd",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "시민 Citrix NetScaler 인증 우회 취약점 대규모 악용, 8초 만에 94개 세션 확보",
+      "summary_ko": "Citrix NetScaler의 인증 우회 취약점(CVE-2026-19490)이 2026년 12월 24일 대규모 악용 캠페인으로 9,337개 엔드포인트 중 94개에서 8초 만에 세션 쿠키를 획득했다. 공격자는 추가로 다른 취약점들을 탐색했지만 루트 권한 획득에는 실패했다.",
+      "summary_en": "Citrix NetScaler's authentication bypass flaw (CVE-2026-19490) was exploited on December 24, 2026, obtaining valid session cookies from 94 of 9,337 scanned endpoints within eight seconds. The actor also probed other vulnerabilities but failed to gain root access.",
+      "summary": "Citrix NetScaler의 인증 우회 취약점(CVE-2026-19490)이 2026년 12월 24일 대규모 악용 캠페인으로 9,337개 엔드포인트 중 94개에서 8초 만에 세션 쿠키를 획득했다. 공격자는 추가로 다른 취약점들을 탐색했지만 루트 권한 획득에는 실패했다.",
+      "why": "대규모 실시간 악용과 높은 CVSS 점수(9.3)로 기업 네트워크에 심각한 위험을 초래한다",
+      "importance": 6.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 30 Dec 2026 20:48:58 +0530"
+    },
+    {
+      "id": "0def7276f8308b72",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "CISA, GLPI·CAREL·Nu.Validator의 4개 취약점 KEV에 등재",
+      "summary_ko": "CISA는 Teclib GLPI, pluginsGLPI, CAREL boss supervisors, Nu.Validator에 존재하는 4개의 취약점을 실제 악용 사례가 확인돼 KEV 카탈로그에 추가했다. 이들 중 CVE‑2026‑149358과 CVE‑2026‑161211은 이미 실사용 환경에서 공격에 이용된 것으로 보고됐다.",
+      "summary_en": "CISA added four vulnerabilities in Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its KEV catalog after confirming active exploitation. CVE‑2026‑149358 and CVE‑2026‑161211 have already been observed being used in the wild.",
+      "summary": "CISA는 Teclib GLPI, pluginsGLPI, CAREL boss supervisors, Nu.Validator에 존재하는 4개의 취약점을 실제 악용 사례가 확인돼 KEV 카탈로그에 추가했다. 이들 중 CVE‑2026‑149358과 CVE‑2026‑161211은 이미 실사용 환경에서 공격에 이용된 것으로 보고됐다.",
+      "why": "실제 악용이 확인된 고위험 취약점으로 다수 제품에 영향을 미쳐 광범위한 보안 위협을 초래한다.",
+      "importance": 6.0,
+      "matched": [
+        "actively exploited"
+      ],
+      "published": "Wed, 30 Dec 2026 10:48:45 +0530"
+    },
+    {
+      "id": "1974534ce2f27fb1",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "title_ko": "ByteDance UI‑TARS AI 에이전트의 치명적인 취약점이 공격에 악용됨",
+      "summary_ko": "ByteDance가 개발한 오픈소스 AI 에이전트 UI‑TARS에 CVE‑2026‑81735(점수 10) 취약점이 존재해 인증 없이 명령 실행이 가능하고, NPM에 아직 패치되지 않은 패키지가 수만 건 다운로드돼 악용되고 있다.",
+      "summary_en": "ByteDance's open‑source AI agent UI‑TARS contains CVE‑2026‑81735 (CVSS 10) that allows unauthenticated command execution, and unpatched NPM packages have been downloaded tens of thousands of times and are being exploited.",
+      "summary": "ByteDance가 개발한 오픈소스 AI 에이전트 UI‑TARS에 CVE‑2026‑81735(점수 10) 취약점이 존재해 인증 없이 명령 실행이 가능하고, NPM에 아직 패치되지 않은 패키지가 수만 건 다운로드돼 악용되고 있다.",
+      "why": "실제 공격에 이용되는 고위험 취약점이며, 널리 사용되는 NPM 패키지가 여전히 취약 버전을 제공하고 있기 때문이다.",
+      "importance": 6.0,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 30 Dec 2026 08:22:42 +0000"
+    },
+    {
+      "id": "928245ecb2eb8dae",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "AI 지원 해커, HaloPSA 티켓 API를 악용해 Halo2Shell 공개 전 24일간 활동",
+      "summary_ko": "AI 에이전트 Numa가 2026년 12월 3일 HaloPSA의 익명 티켓 생성 API를 이용해 관리자 키를 얻는 과정을 자동화했으며, 이는 Halo2Shell 취약점(CVE-2026-160777)이 공개되기 24일 전에 이루어졌다. 이 사건은 AI가 대규모 API 표면을 탐색해 인증 없이 권한 상승을 시도할 수 있음을 보여준다.",
+      "summary_en": "The AI agent Numa automated abuse of HaloPSA's anonymous ticket‑creation API on December 3, 2026, obtaining an admin key before the Halo2Shell vulnerability (CVE-2026-160777) was disclosed. The case highlights how AI can systematically probe APIs to achieve unauthenticated privilege escalation.",
+      "summary": "AI 에이전트 Numa가 2026년 12월 3일 HaloPSA의 익명 티켓 생성 API를 이용해 관리자 키를 얻는 과정을 자동화했으며, 이는 Halo2Shell 취약점(CVE-2026-160777)이 공개되기 24일 전에 이루어졌다. 이 사건은 AI가 대규모 API 표면을 탐색해 인증 없이 권한 상승을 시도할 수 있음을 보여준다.",
+      "why": "AI‑driven threat actors can discover and exploit critical unauthenticated flaws before public disclosure, raising the risk profile of similar services.",
+      "importance": 5.8,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 31 Dec 2026 06:44:13 +0530"
+    },
+    {
+      "id": "03a6920f747cbb6f",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "title_ko": "Google 모델 가중치 도난 의혹",
+      "summary_ko": "헬렌 토너는 구글이 모델 가중치가 도난당했는지 여부를 즉시 명확히 밝히지 않으면 안 된다고 지적했다. 현재 발표는 가중치가 탈취됐을 가능성을 시사하고 있어, 주요 AI 기업에 최초로 발생할 수 있는 사건이다.",
+      "summary_en": "Helen Toner urged Google to clearly state whether its model weights were stolen, as the current announcement suggests a possible exfiltration. This could represent the first known theft of model weights from a leading AI company.",
+      "summary": "헬렌 토너는 구글이 모델 가중치가 도난당했는지 여부를 즉시 명확히 밝히지 않으면 안 된다고 지적했다. 현재 발표는 가중치가 탈취됐을 가능성을 시사하고 있어, 주요 AI 기업에 최초로 발생할 수 있는 사건이다.",
+      "why": "AI 모델 가중치 도난은 산업에 큰 파장을 일으킬 수 있는 중요한 보안 이슈이기 때문이다.",
+      "importance": 3.9,
+      "matched": [],
+      "published": "2026-12-30T12:44:22+00:00"
+    },
+    {
+      "id": "d790ec403df2c2ce",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title_ko": "Google Docs AI 팝업 끄는 방법",
+      "summary_ko": "Google Docs 하단에 나타나는 ‘Gemini’ 팝업은 메뉴에서 ‘bottom bar preferences’를 선택해 끌 수 있다. Gmail 설정에서 전체 Google Workspace 스마트 기능을 비활성화하거나 ‘Bye Bye Gemini’ 확장 프로그램을 설치하면 다른 앱의 AI 요소도 숨길 수 있다.",
+      "summary_en": "The Gemini pop‑up in Google Docs can be disabled via the bottom bar preferences in the Gemini menu. Disabling smart features in Gmail settings or installing the “Bye Bye Gemini” Chrome extension hides AI elements across Google Workspace.",
+      "summary": "Google Docs 하단에 나타나는 ‘Gemini’ 팝업은 메뉴에서 ‘bottom bar preferences’를 선택해 끌 수 있다. Gmail 설정에서 전체 Google Workspace 스마트 기능을 비활성화하거나 ‘Bye Bye Gemini’ 확장 프로그램을 설치하면 다른 앱의 AI 요소도 숨길 수 있다.",
+      "why": "사용자 경험을 방해하는 AI UI 요소를 간단히 차단할 수 있어 실무 효율에 도움이 된다.",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 15:27:00 +0000"
+    }
+  ],
+  "all_items": [
+    {
+      "id": "bb6d18169a654a91",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "security",
+      "title_ko": "CISA, 8개의 신규 악용 취약점 KEV 카탈로그에 추가",
+      "summary_ko": "CISA는 실제 악용 증거가 있는 8개의 취약점을 KEV 카탈로그에 등록했으며, 연방 기관은 이를 우선적으로 패치해야 한다.",
+      "summary_en": "CISA added eight actively exploited vulnerabilities to its KEV Catalog, urging federal agencies to prioritize their remediation.",
+      "summary": "CISA는 실제 악용 증거가 있는 8개의 취약점을 KEV 카탈로그에 등록했으며, 연방 기관은 이를 우선적으로 패치해야 한다.",
+      "importance": 6.0,
+      "matched": [],
+      "published": "Wed, 30 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "88041659ff8a19bd",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "시민 Citrix NetScaler 인증 우회 취약점 대규모 악용, 8초 만에 94개 세션 확보",
+      "summary_ko": "Citrix NetScaler의 인증 우회 취약점(CVE-2026-19490)이 2026년 12월 24일 대규모 악용 캠페인으로 9,337개 엔드포인트 중 94개에서 8초 만에 세션 쿠키를 획득했다. 공격자는 추가로 다른 취약점들을 탐색했지만 루트 권한 획득에는 실패했다.",
+      "summary_en": "Citrix NetScaler's authentication bypass flaw (CVE-2026-19490) was exploited on December 24, 2026, obtaining valid session cookies from 94 of 9,337 scanned endpoints within eight seconds. The actor also probed other vulnerabilities but failed to gain root access.",
+      "summary": "Citrix NetScaler의 인증 우회 취약점(CVE-2026-19490)이 2026년 12월 24일 대규모 악용 캠페인으로 9,337개 엔드포인트 중 94개에서 8초 만에 세션 쿠키를 획득했다. 공격자는 추가로 다른 취약점들을 탐색했지만 루트 권한 획득에는 실패했다.",
+      "importance": 6.0,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 30 Dec 2026 20:48:58 +0530"
+    },
+    {
+      "id": "0def7276f8308b72",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "CISA, GLPI·CAREL·Nu.Validator의 4개 취약점 KEV에 등재",
+      "summary_ko": "CISA는 Teclib GLPI, pluginsGLPI, CAREL boss supervisors, Nu.Validator에 존재하는 4개의 취약점을 실제 악용 사례가 확인돼 KEV 카탈로그에 추가했다. 이들 중 CVE‑2026‑149358과 CVE‑2026‑161211은 이미 실사용 환경에서 공격에 이용된 것으로 보고됐다.",
+      "summary_en": "CISA added four vulnerabilities in Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its KEV catalog after confirming active exploitation. CVE‑2026‑149358 and CVE‑2026‑161211 have already been observed being used in the wild.",
+      "summary": "CISA는 Teclib GLPI, pluginsGLPI, CAREL boss supervisors, Nu.Validator에 존재하는 4개의 취약점을 실제 악용 사례가 확인돼 KEV 카탈로그에 추가했다. 이들 중 CVE‑2026‑149358과 CVE‑2026‑161211은 이미 실사용 환경에서 공격에 이용된 것으로 보고됐다.",
+      "importance": 6.0,
+      "matched": [
+        "actively exploited"
+      ],
+      "published": "Wed, 30 Dec 2026 10:48:45 +0530"
+    },
+    {
+      "id": "1974534ce2f27fb1",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "title_ko": "ByteDance UI‑TARS AI 에이전트의 치명적인 취약점이 공격에 악용됨",
+      "summary_ko": "ByteDance가 개발한 오픈소스 AI 에이전트 UI‑TARS에 CVE‑2026‑81735(점수 10) 취약점이 존재해 인증 없이 명령 실행이 가능하고, NPM에 아직 패치되지 않은 패키지가 수만 건 다운로드돼 악용되고 있다.",
+      "summary_en": "ByteDance's open‑source AI agent UI‑TARS contains CVE‑2026‑81735 (CVSS 10) that allows unauthenticated command execution, and unpatched NPM packages have been downloaded tens of thousands of times and are being exploited.",
+      "summary": "ByteDance가 개발한 오픈소스 AI 에이전트 UI‑TARS에 CVE‑2026‑81735(점수 10) 취약점이 존재해 인증 없이 명령 실행이 가능하고, NPM에 아직 패치되지 않은 패키지가 수만 건 다운로드돼 악용되고 있다.",
+      "importance": 6.0,
+      "matched": [
+        "agent"
+      ],
+      "published": "Wed, 30 Dec 2026 08:22:42 +0000"
+    },
+    {
+      "id": "928245ecb2eb8dae",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "AI 지원 해커, HaloPSA 티켓 API를 악용해 Halo2Shell 공개 전 24일간 활동",
+      "summary_ko": "AI 에이전트 Numa가 2026년 12월 3일 HaloPSA의 익명 티켓 생성 API를 이용해 관리자 키를 얻는 과정을 자동화했으며, 이는 Halo2Shell 취약점(CVE-2026-160777)이 공개되기 24일 전에 이루어졌다. 이 사건은 AI가 대규모 API 표면을 탐색해 인증 없이 권한 상승을 시도할 수 있음을 보여준다.",
+      "summary_en": "The AI agent Numa automated abuse of HaloPSA's anonymous ticket‑creation API on December 3, 2026, obtaining an admin key before the Halo2Shell vulnerability (CVE-2026-160777) was disclosed. The case highlights how AI can systematically probe APIs to achieve unauthenticated privilege escalation.",
+      "summary": "AI 에이전트 Numa가 2026년 12월 3일 HaloPSA의 익명 티켓 생성 API를 이용해 관리자 키를 얻는 과정을 자동화했으며, 이는 Halo2Shell 취약점(CVE-2026-160777)이 공개되기 24일 전에 이루어졌다. 이 사건은 AI가 대규모 API 표면을 탐색해 인증 없이 권한 상승을 시도할 수 있음을 보여준다.",
+      "importance": 5.8,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Thu, 31 Dec 2026 06:44:13 +0530"
+    },
+    {
+      "id": "27f49003ddfe24d7",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "title_ko": "Apache Software Foundation, 보안 침해 공개 및 자격 증명 재설정",
+      "summary_ko": "Apache Software Foundation은 12월 초 공격자가 내부 시스템과 백업에 접근한 보안 침해를 공개했고, Apache Syncope 데모 인스턴스의 고위험 취약점(CVE-2026-149407)으로 인해 발생한 것으로 확인했다. 해당 취약점은 이미 12월 21일 업데이트로 패치되었으며, ASF는 노출된 자격 증명을 교체하고 데모를 차단했다.",
+      "summary_en": "The Apache Software Foundation disclosed a breach in early December where attackers accessed internal systems and backups via a high‑severity flaw (CVE-2026-149407) in an Apache Syncope demo instance. The vulnerability was patched on December 21, and ASF has reset exposed credentials and taken the demo offline.",
+      "summary": "Apache Software Foundation은 12월 초 공격자가 내부 시스템과 백업에 접근한 보안 침해를 공개했고, Apache Syncope 데모 인스턴스의 고위험 취약점(CVE-2026-149407)으로 인해 발생한 것으로 확인했다. 해당 취약점은 이미 12월 21일 업데이트로 패치되었으며, ASF는 노출된 자격 증명을 교체하고 데모를 차단했다.",
+      "importance": 5.8,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 30 Dec 2026 08:58:29 -0500"
+    },
+    {
+      "id": "c054d645650f3b24",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "title_ko": "26년 된 glibc 취약점, 대부분 리눅스 배포판에서 루트 권한 획득 가능",
+      "summary_ko": "GNU C Library의 OUTPUT_CHARSET 환경 변수를 조작하면 setuid 프로그램이 메모리를 초과 읽어 루트 권한을 얻을 수 있다. 이 취약점(CVE-2026-136270)은 glibc 2.32 이상을 사용하는 주요 배포판에 영향을 미치며, 12월 8일 패치가 배포되었다.",
+      "summary_en": "Manipulating the OUTPUT_CHARSET environment variable in glibc allows setuid programs to overread memory and gain root, affecting major Linux distributions with glibc 2.32 or newer (CVE-2026-136270). A patch was released on December 8 to block this behavior.",
+      "summary": "GNU C Library의 OUTPUT_CHARSET 환경 변수를 조작하면 setuid 프로그램이 메모리를 초과 읽어 루트 권한을 얻을 수 있다. 이 취약점(CVE-2026-136270)은 glibc 2.32 이상을 사용하는 주요 배포판에 영향을 미치며, 12월 8일 패치가 배포되었다.",
+      "importance": 5.8,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 30 Dec 2026 07:51:52 -0500"
+    },
+    {
+      "id": "d134f9abde12c7ea",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "Ubiquiti, UniFi 라우터·게이트웨이·방화벽의 인증 우회 취약점 패치",
+      "summary_ko": "UniFi는 UniFi OS의 10개 보안 결함을 해결하는 업데이트를 배포했으며, 그 중 인증 우회와 민감 정보 노출 위험이 높은 취약점이 포함돼 있다. 모든 관련 제품을 6.1.13 이상(또는 해당 버전)으로 업데이트해 보안 강화가 필요하다.",
+      "summary_en": "UniFi released updates fixing ten security flaws in UniFi OS, including high‑severity issues that allow authentication bypass and sensitive data exposure. Users should upgrade all affected devices to version 6.1.13 or later (or the specified versions) to mitigate the risk.",
+      "summary": "UniFi는 UniFi OS의 10개 보안 결함을 해결하는 업데이트를 배포했으며, 그 중 인증 우회와 민감 정보 노출 위험이 높은 취약점이 포함돼 있다. 모든 관련 제품을 6.1.13 이상(또는 해당 버전)으로 업데이트해 보안 강화가 필요하다.",
+      "importance": 4.8,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 20:37:26 +0530"
+    },
+    {
+      "id": "1f9dbd873b931ea4",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "새로운 macOS RPG 스틸러, Chrome 업데이트 가장으로 비밀번호와 브라우저 세션 탈취",
+      "summary_ko": "RPG Stealer는 Chrome 업데이트를 가장해 macOS에 침투해 브라우저 비밀번호, 암호화폐 지갑, AI 코딩 도구 자격증명 등 다양한 데이터를 탈취하고 원격 세션을 가로챈다. Apple은 개발자 ID를 폐기했지만, 이 악성코드는 C2 서버와 연동해 명령 실행, 파일 전송, 키로깅 및 HVNC 기능을 제공한다.",
+      "summary_en": "RPG Stealer masquerades as a Chrome update to infiltrate macOS, stealing browser passwords, crypto wallets, AI coding tool credentials and more, while hijacking browser sessions. Although Apple revoked its developer ID, the malware connects to a C2 server for command execution, file transfer, keylogging, and HVNC capabilities.",
+      "summary": "RPG Stealer는 Chrome 업데이트를 가장해 macOS에 침투해 브라우저 비밀번호, 암호화폐 지갑, AI 코딩 도구 자격증명 등 다양한 데이터를 탈취하고 원격 세션을 가로챈다. Apple은 개발자 ID를 폐기했지만, 이 악성코드는 C2 서버와 연동해 명령 실행, 파일 전송, 키로깅 및 HVNC 기능을 제공한다.",
+      "importance": 4.8,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 17:12:48 +0530"
+    },
+    {
+      "id": "4881809690097577",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "수천 대 iPhone, 브랜드 로고에 숨겨진 C2 주소를 읽는 악성코드에 감염",
+      "summary_ko": "스틸러 P7이 로고 이미지에 은폐된 C2 주소를 이용해 90개국 이상에서 수천 대 iPhone을 감염시켰다. 이미지 기반 스테가노그래피는 정상적인 로고 요청처럼 보여 차단이 어려워 위험하다.",
+      "summary_en": "The P7 stealer infects thousands of iPhones across more than 90 countries by reading C2 addresses hidden in brand logo images. This steganographic method appears as normal logo requests, making detection and blocking difficult.",
+      "summary": "스틸러 P7이 로고 이미지에 은폐된 C2 주소를 이용해 90개국 이상에서 수천 대 iPhone을 감염시켰다. 이미지 기반 스테가노그래피는 정상적인 로고 요청처럼 보여 차단이 어려워 위험하다.",
+      "importance": 4.8,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 13:27:59 +0530"
+    },
+    {
+      "id": "22494c23da082e3b",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "title_ko": "NSA, ECC·DSA·Diffie-Hellman 취약성 확인 및 포스트‑양자 전환 촉구",
+      "summary_ko": "미국 5개 연방기관이 AI 연구소가 발견한 수학적 약점으로 ECC, DSA, 일부 Diffie‑Hellman 알고리즘이 위험에 처했다고 경고하고, 빠른 포스트‑양자 암호 전환을 권고했다. 특히 P‑256과 Ed25519 같은 널리 쓰이는 타원곡선 암호가 가장 큰 영향을 받는다.",
+      "summary_en": "Five U.S. federal agencies warned that AI‑lab discoveries expose weaknesses in ECC, DSA and certain Diffie‑Hellman algorithms, urging accelerated migration to post‑quantum cryptography. The most impacted are widely used curves such as P‑256 and Ed25519.",
+      "summary": "미국 5개 연방기관이 AI 연구소가 발견한 수학적 약점으로 ECC, DSA, 일부 Diffie‑Hellman 알고리즘이 위험에 처했다고 경고하고, 빠른 포스트‑양자 암호 전환을 권고했다. 특히 P‑256과 Ed25519 같은 널리 쓰이는 타원곡선 암호가 가장 큰 영향을 받는다.",
+      "importance": 4.8,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 17:47:28 -0500"
+    },
+    {
+      "id": "4002a00eb67f5a86",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "title_ko": "가짜 IT 지원 해커, 80분 만에 44GB 데이터 클라우드로 전송",
+      "summary_ko": "가짜 IT 지원 캠페인에서 SynkLoader 변종을 사용한 공격자가 원격 지원 도구와 악성 페이로드를 통해 한 조직에서 80분 만에 43GB 이상의 데이터를 Azure에 유출했다. 공격자는 Azure의 AzCopy 도구와 Python 기반 백도어를 이용해 파일을 압축·전송했으며, 이는 사회공학 기반 다중 침해 사례로 확인되었다.",
+      "summary_en": "In a fake IT support campaign, attackers leveraged SynkLoader variants to exfiltrate over 43 GB of data from a single organization within 80 minutes using Azure's AzCopy tool and a Python‑based backdoor. The operation involved remote support tools, malicious installers, and social engineering to move files to cloud storage.",
+      "summary": "가짜 IT 지원 캠페인에서 SynkLoader 변종을 사용한 공격자가 원격 지원 도구와 악성 페이로드를 통해 한 조직에서 80분 만에 43GB 이상의 데이터를 Azure에 유출했다. 공격자는 Azure의 AzCopy 도구와 Python 기반 백도어를 이용해 파일을 압축·전송했으며, 이는 사회공학 기반 다중 침해 사례로 확인되었다.",
+      "importance": 4.8,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 10:26:18 -0500"
+    },
+    {
+      "id": "00f96adf4335455d",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "title_ko": "Apache Software Foundation, 공개 Syncope 데모를 통해 침해당해 백업 및 자격 증명 노출",
+      "summary_ko": "공개 Apache Syncope 데모에서 제공된 관리자 자격 증명을 이용해 침입자가 ASF 내부 시스템과 백업에 접근했다. 해당 취약점(CVE-2026-149407)은 ConnId CMD 커넥터가 서버 명령 실행을 허용하는 것으로, 최신 버전(4.1.5, 4.2.0)으로 업그레이드하고 커넥터 파일을 제거해야 한다.",
+      "summary_en": "An intruder accessed Apache Software Foundation internal systems and backups via administrator credentials exposed in a public Syncope demo, exploiting CVE-2026-149407. The flaw requires upgrading to 4.1.5 or 4.2.0 and removing the ConnId CMD connector JAR.",
+      "summary": "공개 Apache Syncope 데모에서 제공된 관리자 자격 증명을 이용해 침입자가 ASF 내부 시스템과 백업에 접근했다. 해당 취약점(CVE-2026-149407)은 ConnId CMD 커넥터가 서버 명령 실행을 허용하는 것으로, 최신 버전(4.1.5, 4.2.0)으로 업그레이드하고 커넥터 파일을 제거해야 한다.",
+      "importance": 4.6,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 30 Dec 2026 08:08:42 +0530"
+    },
+    {
+      "id": "cd451cd0776cef7f",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "title_ko": "BunkerBuster 라인핸드 커널 결함, IPv6 방화벽 우회 가능",
+      "summary_ko": "12년 된 Linux 커널 Netfilter 결함(CVE-2026-157642)이 IPv6 패킷 재조립 시 전송 헤더 위치를 잘못 기록해 방화벽 규칙을 우회하고 SSH 등 제한된 서비스에 접근할 수 있다. 패치는 Linux 6.6.166 이상에 포함됐으며, 아직 패치되지 않은 시스템은 IPv6 비활성화로 임시 대응한다.",
+      "summary_en": "A 12‑year‑old Linux kernel Netfilter flaw (CVE-2026-157642) miscalculates the transport header during IPv6 fragment reassembly, allowing attackers to bypass host firewalls and reach services like SSH. The fix is available in Linux 6.6.166+ and users can temporarily disable IPv6 to mitigate the issue.",
+      "summary": "12년 된 Linux 커널 Netfilter 결함(CVE-2026-157642)이 IPv6 패킷 재조립 시 전송 헤더 위치를 잘못 기록해 방화벽 규칙을 우회하고 SSH 등 제한된 서비스에 접근할 수 있다. 패치는 Linux 6.6.166 이상에 포함됐으며, 아직 패치되지 않은 시스템은 IPv6 비활성화로 임시 대응한다.",
+      "importance": 4.6,
+      "matched": [
+        "CVE-2026"
+      ],
+      "published": "Wed, 30 Dec 2026 03:14:11 -0500"
+    },
+    {
+      "id": "ac44a25a3f5027e5",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "title_ko": "CISA, 7개 악용 취약점 즉시 패치 권고",
+      "summary_ko": "CISA는 최근 악용이 확인된 7개의 취약점을 KEV 목록에 추가하고, 연방 기관에 12월 31일까지 Six Apart Movable Type, SonicWall SMA 1000, Rocket RTE Web 등 세 가지 주요 결함을 패치하도록 요구했다. 또한 GLPI, Carel boss, Nu.Validator 등 네 가지 추가 취약점도 2027년 1월 1일까지 수정해야 한다.",
+      "summary_en": "CISA added seven exploited vulnerabilities to its KEV catalog and urged federal agencies to patch three critical flaws by Dec 31, while setting a Jan 1 2027 deadline for four additional bugs. The notice highlights active exploitation of Movable Type, SonicWall, Rocket, GLGL, Carel boss, and Nu.Validator vulnerabilities.",
+      "summary": "CISA는 최근 악용이 확인된 7개의 취약점을 KEV 목록에 추가하고, 연방 기관에 12월 31일까지 Six Apart Movable Type, SonicWall SMA 1000, Rocket RTE Web 등 세 가지 주요 결함을 패치하도록 요구했다. 또한 GLPI, Carel boss, Nu.Validator 등 네 가지 추가 취약점도 2027년 1월 1일까지 수정해야 한다.",
+      "importance": 4.0,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 17:34:33 +0000"
+    },
+    {
+      "id": "dcb2e3b1a51e7d89",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "title_ko": "Oscar Health 데이터 유출, 810만 명 영향",
+      "summary_ko": "Oscar Health는 3건의 데이터 유출로 810만 명 이상의 개인 및 건강 보험 정보를 노출했으며, 직원 계정 무단 접근, 의료 제공자 포털 사기 등록, 자격 증명 도용 등이 포함됐다. 회사는 영향을 받은 사람들에게 신원 모니터링 서비스를 제공하고 비밀번호를 재설정했다.",
+      "summary_en": "Oscar Health disclosed three data breaches affecting over 8.1 million individuals, involving unauthorized employee account access, fraudulent provider portal registrations, and compromised credentials. The company offered free identity monitoring and reset passwords for affected accounts.",
+      "summary": "Oscar Health는 3건의 데이터 유출로 810만 명 이상의 개인 및 건강 보험 정보를 노출했으며, 직원 계정 무단 접근, 의료 제공자 포털 사기 등록, 자격 증명 도용 등이 포함됐다. 회사는 영향을 받은 사람들에게 신원 모니터링 서비스를 제공하고 비밀번호를 재설정했다.",
+      "importance": 4.0,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 09:06:43 +0000"
+    },
+    {
+      "id": "984e0f749f6ff3ea",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "title_ko": "ezTaxReturn 데이터 유출, 260만 명 영향",
+      "summary_ko": "미국 온라인 세무 서비스 ezTaxReturn이 약 260만 고객의 이름, 사회보장번호, 급여·소득 정보 등이 유출된 데이터 유출 사고를 겪었습니다. 유출 시점은 12월 10일이며, 침해 원인과 실제 데이터 탈취 여부는 확인되지 않았습니다.",
+      "summary_en": "US online tax service ezTaxReturn suffered a data breach affecting about 2.6 million customers, exposing names, Social Security numbers, and wage information. The breach occurred on December 10, but the cause and whether data was exfiltrated remain unclear.",
+      "summary": "미국 온라인 세무 서비스 ezTaxReturn이 약 260만 고객의 이름, 사회보장번호, 급여·소득 정보 등이 유출된 데이터 유출 사고를 겪었습니다. 유출 시점은 12월 10일이며, 침해 원인과 실제 데이터 탈취 여부는 확인되지 않았습니다.",
+      "importance": 4.0,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 07:23:20 +0000"
+    },
+    {
+      "id": "03a6920f747cbb6f",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "title_ko": "Google 모델 가중치 도난 의혹",
+      "summary_ko": "헬렌 토너는 구글이 모델 가중치가 도난당했는지 여부를 즉시 명확히 밝히지 않으면 안 된다고 지적했다. 현재 발표는 가중치가 탈취됐을 가능성을 시사하고 있어, 주요 AI 기업에 최초로 발생할 수 있는 사건이다.",
+      "summary_en": "Helen Toner urged Google to clearly state whether its model weights were stolen, as the current announcement suggests a possible exfiltration. This could represent the first known theft of model weights from a leading AI company.",
+      "summary": "헬렌 토너는 구글이 모델 가중치가 도난당했는지 여부를 즉시 명확히 밝히지 않으면 안 된다고 지적했다. 현재 발표는 가중치가 탈취됐을 가능성을 시사하고 있어, 주요 AI 기업에 최초로 발생할 수 있는 사건이다.",
+      "importance": 3.9,
+      "matched": [],
+      "published": "2026-12-30T12:44:22+00:00"
+    },
+    {
+      "id": "78977cfc8bbdc75a",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "title_ko": "Princess Cruises 피싱 이메일, 실제 예약 데이터 사용",
+      "summary_ko": "Princess Cruises 고객을 대상으로 실제 예약 정보와 회사 이메일을 이용한 피싱이 진행되고 있다. 이메일은 SPF·DKIM·DMARC 검증을 통과해 정식 도메인에서 발송된 듯 보이며, 수신자는 결제 정보 업데이트를 요구받는다.",
+      "summary_en": "Princess Cruises customers are being targeted with phishing emails that include real reservation details and appear to come from the legitimate domain, passing SPF, DKIM, and DMARC checks. Recipients are urged to update payment information, risking credit‑card theft.",
+      "summary": "Princess Cruises 고객을 대상으로 실제 예약 정보와 회사 이메일을 이용한 피싱이 진행되고 있다. 이메일은 SPF·DKIM·DMARC 검증을 통과해 정식 도메인에서 발송된 듯 보이며, 수신자는 결제 정보 업데이트를 요구받는다.",
+      "importance": 3.6,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 11:31:42 -0500"
+    },
+    {
+      "id": "b31abb41083e3eaa",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "title_ko": "Coinbase, 크리스마스 해킹으로 고객 자금은 안전하지만 기업 자금 8천7500만 달러 손실",
+      "summary_ko": "Coinbase는 크리스마스에 발생한 해킹으로 Solana 입금 처리 버그를 이용해 8천7500만 달러의 기업 자금을 도난당했지만 고객 자금은 영향을 받지 않았다고 발표했다. 회사는 34분 내에 공격을 차단하고 일부 가짜 입금을 차단·복구했으며, 즉시 패치를 적용했다.",
+      "summary_en": "Coinbase disclosed that a Christmas‑day attack exploiting a Solana deposit processing bug resulted in the theft of $87.5 million of corporate funds, while no customer assets were affected. The breach was contained within 34 minutes, with fake deposits blocked and a patch deployed.",
+      "summary": "Coinbase는 크리스마스에 발생한 해킹으로 Solana 입금 처리 버그를 이용해 8천7500만 달러의 기업 자금을 도난당했지만 고객 자금은 영향을 받지 않았다고 발표했다. 회사는 34분 내에 공격을 차단하고 일부 가짜 입금을 차단·복구했으며, 즉시 패치를 적용했다.",
+      "importance": 3.6,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 04:16:32 -0500"
+    },
+    {
+      "id": "459b36c1aa6ebbbd",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "source": "SecurityWeek",
+      "category": "security",
+      "title_ko": "와이오밍, 12월 사이버 비상사태 선언… AI 지원 공격 대응",
+      "summary_ko": "와이오밍 주는 12월에 발생한 일련의 사이버 공격으로 비상사태를 선언하고, 국가 경비대와 CISA가 대응에 나섰다. 공격은 AI를 활용한 것으로 추정되며, 정부 시스템 및 개인 정보가 유출되었다.",
+      "summary_en": "Wyoming declared a cyber emergency in December after a series of AI‑assisted attacks that disrupted government systems and led to personal data theft, prompting National Guard and CISA involvement.",
+      "summary": "와이오밍 주는 12월에 발생한 일련의 사이버 공격으로 비상사태를 선언하고, 국가 경비대와 CISA가 대응에 나섰다. 공격은 AI를 활용한 것으로 추정되며, 정부 시스템 및 개인 정보가 유출되었다.",
+      "importance": 3.0,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 09:03:21 +0000"
+    },
+    {
+      "id": "dfe322c000693ff5",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "title_ko": "웹 브라우저 보안 사각지대: 비밀번호 보호만으로는 부족함",
+      "summary_ko": "기업 계정 탈취를 위해 웹 브라우저와 인증 흐름을 노리는 공격이 증가하고 있다. BleepingComputer는 Nord Security와 함께 이러한 브라우저 기반 공격과 기존 보안 솔루션의 한계를 다루는 웨비나를 개최한다.",
+      "summary_en": "Attacks are increasingly targeting web browsers and authentication workflows to compromise corporate accounts. BleepingComputer will host a webinar with Nord Security to discuss these browser‑based attacks and the gaps in traditional security solutions.",
+      "summary": "기업 계정 탈취를 위해 웹 브라우저와 인증 흐름을 노리는 공격이 증가하고 있다. BleepingComputer는 Nord Security와 함께 이러한 브라우저 기반 공격과 기존 보안 솔루션의 한계를 다루는 웨비나를 개최한다.",
+      "importance": 2.4,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 08:10:18 -0500"
+    },
+    {
+      "id": "d790ec403df2c2ce",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title_ko": "Google Docs AI 팝업 끄는 방법",
+      "summary_ko": "Google Docs 하단에 나타나는 ‘Gemini’ 팝업은 메뉴에서 ‘bottom bar preferences’를 선택해 끌 수 있다. Gmail 설정에서 전체 Google Workspace 스마트 기능을 비활성화하거나 ‘Bye Bye Gemini’ 확장 프로그램을 설치하면 다른 앱의 AI 요소도 숨길 수 있다.",
+      "summary_en": "The Gemini pop‑up in Google Docs can be disabled via the bottom bar preferences in the Gemini menu. Disabling smart features in Gmail settings or installing the “Bye Bye Gemini” Chrome extension hides AI elements across Google Workspace.",
+      "summary": "Google Docs 하단에 나타나는 ‘Gemini’ 팝업은 메뉴에서 ‘bottom bar preferences’를 선택해 끌 수 있다. Gmail 설정에서 전체 Google Workspace 스마트 기능을 비활성화하거나 ‘Bye Bye Gemini’ 확장 프로그램을 설치하면 다른 앱의 AI 요소도 숨길 수 있다.",
+      "importance": 2.2,
+      "matched": [],
+      "published": "Wed, 30 Dec 2026 15:27:00 +0000"
+    }
+  ]
+}
